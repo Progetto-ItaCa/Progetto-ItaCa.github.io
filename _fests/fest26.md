@@ -226,7 +226,7 @@ data:
             fullname: Zeinab Galal
             home: https://zgalal.github.io/
             affiliation: Kyoto University
-          youtube: https://youtu.be/0PAOgfsZisk?si=x8nfU6xqDAT5Vnht
+          youtube: 
           slides: 
       - time: "10:10"
         msg: "Questions Time"
@@ -258,7 +258,7 @@ data:
             fullname: Ryuya Hora
             home: https://ryuyahora.jp/index.html
             affiliation: ZEN University
-          youtube: 
+          youtube: https://youtu.be/0PAOgfsZisk?si=x8nfU6xqDAT5Vnht
           slides: 
       - time: "11:30"
         msg: "Questions Time"
@@ -282,7 +282,7 @@ data:
             fullname: Félix Loubaton
             home: https://felix-loubaton.perso.math.cnrs.fr//
             affiliation: Université Aix-Marseille
-          youtube: 
+          youtube: https://youtu.be/wE99MayeNHU?si=GgyKSJUsC_I6eTxZ
           slides: 
       - time: "15:30"
         msg: "Questions Time"
@@ -297,7 +297,7 @@ data:
             fullname: Valentina Zapata Castro
             home: https://sites.google.com/virginia.edu/valentinazapatacastro
             affiliation: University of Massachussets
-          youtube: 
+          youtube: https://youtu.be/v4I8nurskj8?si=xrOoXEnNHvgYp4WH
           slides: 
       - time: "16:10"
         msg: "Questions Time"
@@ -312,7 +312,7 @@ data:
             fullname: Peter Haine
             home: https://peterjhaine.github.io/
             affiliation: University of Southern California
-          youtube: 
+          youtube: https://youtu.be/US4fpGLDBEc?si=4SL--k9NGqrFmlMd
           slides: 
       - time: "16:50"
         msg: "Questions Time"
