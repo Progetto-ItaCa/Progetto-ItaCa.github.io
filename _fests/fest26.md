@@ -338,8 +338,9 @@ data:
       - time: "15:40"
         talk:
           id: roman
-          title: ""
-          abstract: ""
+          title: Normalized probabilistic semantics is not associative 
+          abstract: |
+            We introduce a normalized-by-construction semantics for probabilistic inference: the non-associative monad - or, magmad - of normalized distributions. Non-associativity allows us to declaratively solve problems in causal probabilistic inference and enables a zoo of belief update modes. This is joint work with Elena Di Lavore and Márk Széles (https://arxiv.org/pdf/2510.01131).
           speaker:
             name: M. Román
             fullname: Mario Román
@@ -352,8 +353,9 @@ data:
       - time: "16:20"
         talk:
           id: gonda
-          title: ""
-          abstract: ""
+          title: Ergodic Theory, categorically
+          abstract: |
+            In recent years, categorical treatments of famous theorems about the properties of invariant measures have emerged. Among them are the de Finetti Theorem, the strong law of large numbers and ergodic decompositions. Here, we synthesize these developments by introducing the concept of a mixing morphism for an abstract dynamical system in a Markov category. It axiomatizes the idea of finding an average of the dynamics that is itself invariant, which is closely tied to the Pointwise Ergodic Theorem. In this talk, we will explore the abstract consequences of having a mixing morphism as well as several concrete instantiations in familiar Markov categories - for general probabilistic systems, linear systems with Gaussian noise, and possibilistic uncertainty.
           speaker:
             name: T. Gonda
             fullname: Tomáš Gonda
