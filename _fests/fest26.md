@@ -324,8 +324,9 @@ data:
       - time: "15:00"
         talk:
           id: gadducci
-          title: ""
-          abstract: ""
+          title: An extended taxonomy of categories for relations
+          abstract: |
+            The study of categories that abstract the structural properties of relations has been extensively developed over the years, resulting in a rich and diverse body of work. This seminar provides a modern presentation of these "categories for relations", possibly including their enriched versions, and further shows how they arise as Kleisli categories of symmetric monoidal monads. The resulting taxonomy extends the current landscape and brings clarity and organisation to the many related concepts and frameworks occurring in the literature.
           speaker:
             name: F. Gadducci
             fullname: Fabio Gadducci
