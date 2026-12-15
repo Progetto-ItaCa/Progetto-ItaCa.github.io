@@ -8,15 +8,15 @@ elephant: true
 </div>
 
 <div id="itaca-story" markdown="1">
-<p tabindex="-1"><span id="itaca-line"><strong>ItaCa</strong> <span>is</span> <span>the</span> <span><strong>Ita</strong>lian</span> <span>community</span> <span>of</span> <span><strong>Ca</strong>tegory theorists.</span></span> <span id="itaca-next">Our name also alludes to the island to which Odysseus strove so hard to return.</span></p>
+<p tabindex="-1"><span id="itaca-line"><strong>ItaCa</strong> <span>is</span> <span>the</span> <span><strong>Ita</strong>lian</span> <span>community</span> <span>of</span> <span><strong>Ca</strong>tegory theorists.</span></span></p>
 
-During the [Category Theory 2019](http://conferences.inf.ed.ac.uk/ct2019/) conference in Scotland, it became clear just how many Italians are part of the category theory community. Some of us proposed creating an official network in which we could grow together. **ItaCa** was born from this idea: a group of mathematicians scattered across the world, united by a shared love for category theory and their Italian background. Despite its origins, the community we aim to build is as open and inclusive as possible. The island of **ItaCa** is open to mathematicians of all kinds, regardless of nationality or background.
+At [Category Theory 2019](http://conferences.inf.ed.ac.uk/ct2019/) in Scotland, we were struck by how many of the category theorists in the room were Italian. Could we keep meeting and learning from one another, even as our work took us to different parts of the world? That question gave rise to **ItaCa**. Everyone with an interest in category theory is welcome, wherever they come from. The island of ItaCa is open to mathematicians of all kinds, regardless of nationality or background: Odysseus values *hospitality*.
 
-Over the past few years, **ItaCa** has grown beyond our expectations. We have organized [conferences](pages/workshop.html) in Milan, Genoa, Pisa, Turin, and Padua. Our sixth workshop, held in December 2025, hosted nearly 80 participants. Alongside our annual in-person workshops, we run an online seminar series, [ItaCa Fest](pages/fest.html), which usually takes place monthly, from April to November. We have also published a freely available [introductory course](pages/course.html) on basic category theory on YouTube.
+Our [workshops](pages/workshop.html) have taken us to Florence, Milan, Genoa, Pisa, Turin and Padua. We now consistently welcome around 80 participants per edition. Between workshops we meet online for [ItaCa Fest](pages/fest.html), a series of seminars that usually runs monthly from April through November. If you are new to category theory, our [introductory lectures](pages/course.html) are freely available on YouTube.
+ 
 
-You are very welcome to **join us** and help the community grow. Subscribe to our [mailing list](mailto:progettoitaca+subscribe@googlegroups.com) by sending a subscription email (the subject and body can be left blank).
+To join us and help the community grow, send an empty email to our [mailing list](mailto:progettoitaca+subscribe@googlegroups.com).
 
-**New**: We are in the process of legally establishing ItaCa as a scientific association. [More details here](/pages/association.html)
 </div>
 
 <div class="elephant-lower">
