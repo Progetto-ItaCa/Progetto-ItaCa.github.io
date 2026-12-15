@@ -1516,7 +1516,7 @@
       }
     ],
     "position": 15,
-    "teacher": null,
+    "teacher": "Jacopo Emmenegger",
     "duration": "1:14:42",
     "chapter_source": "captions"
   },
@@ -1632,7 +1632,7 @@
       }
     ],
     "position": 16,
-    "teacher": null,
+    "teacher": "Jacopo Emmenegger",
     "duration": "1:06:01",
     "chapter_source": "captions"
   },
@@ -1713,7 +1713,7 @@
       }
     ],
     "position": 17,
-    "teacher": null,
+    "teacher": "Paolo Perrone",
     "duration": "1:08:27",
     "chapter_source": "description"
   },
@@ -1804,7 +1804,7 @@
       }
     ],
     "position": 18,
-    "teacher": null,
+    "teacher": "Paolo Perrone",
     "duration": "1:16:46",
     "chapter_source": "description"
   },
@@ -1875,7 +1875,7 @@
       }
     ],
     "position": 19,
-    "teacher": null,
+    "teacher": "Paolo Perrone",
     "duration": "1:00:58",
     "chapter_source": "description"
   },
@@ -1991,7 +1991,7 @@
       }
     ],
     "position": 20,
-    "teacher": null,
+    "teacher": "Paolo Perrone",
     "duration": "1:05:11",
     "chapter_source": "captions"
   },
@@ -2062,7 +2062,7 @@
       }
     ],
     "position": 21,
-    "teacher": null,
+    "teacher": "Enrico Ghiorzi",
     "duration": "1:03:57",
     "chapter_source": "description"
   },
@@ -2148,7 +2148,7 @@
       }
     ],
     "position": 22,
-    "teacher": null,
+    "teacher": "Enrico Ghiorzi",
     "duration": "1:16:11",
     "chapter_source": "description"
   },
@@ -2234,7 +2234,7 @@
       }
     ],
     "position": 23,
-    "teacher": null,
+    "teacher": "Enrico Ghiorzi",
     "duration": "1:11:12",
     "chapter_source": "description"
   },
@@ -2370,7 +2370,7 @@
       }
     ],
     "position": 24,
-    "teacher": null,
+    "teacher": "Fosco Loregian",
     "duration": "1:03:30",
     "chapter_source": "captions"
   },
@@ -2481,7 +2481,7 @@
       }
     ],
     "position": 25,
-    "teacher": null,
+    "teacher": "Fosco Loregian",
     "duration": "44:58",
     "chapter_source": "captions"
   },
@@ -2637,7 +2637,7 @@
       }
     ],
     "position": 26,
-    "teacher": null,
+    "teacher": "Fosco Loregian",
     "duration": "1:02:40",
     "chapter_source": "captions"
   }

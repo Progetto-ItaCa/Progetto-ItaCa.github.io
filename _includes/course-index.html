@@ -1,0 +1,57 @@
+<link rel="stylesheet" href="{{ '/assets/css/course-index.css' | relative_url }}">
+<section class="course-index" id="lezioni" lang="it" aria-label="Lezioni e argomenti">
+  <div class="course-search" hidden>
+    <label class="course-sr" for="cerca-lezione">
+      Cerca nelle lezioni e negli argomenti
+    </label>
+    <div class="course-field">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="10" cy="10" r="7"></circle>
+        <path d="M15 15L21 21"></path>
+      </svg>
+      <input id="cerca-lezione" type="search" placeholder="Cerca nelle lezioni e negli argomenti" aria-controls="elenco-lezioni" autocomplete="off">
+    </div>
+    <p role="status" aria-atomic="true"></p>
+  </div>
+  <ul id="elenco-lezioni" role="list">
+    {% for lesson in site.data.course %}
+    <li class="course-lesson" id="lezione-{{ lesson.position }}">
+      <div class="course-row">
+        <a class="course-video" href="{{ lesson.url | escape }}">
+          {% if lesson.position == 0 %}
+          <span class="course-number" aria-hidden="true">▷</span>
+          {% else %}
+          <span class="course-number"><span class="course-sr">Lezione </span>{{ lesson.position }}</span>
+          {% endif %}
+          <span class="course-title">{{ lesson.title | strip | split: ': ' | last | escape }}</span>
+          {% if lesson.teacher %}
+            <span class="course-teacher">
+              {{ lesson.teacher | escape }}
+            </span>
+          {% endif %}
+        </a>
+        <span class="course-duration"><span class="course-sr">Durata </span>{{ lesson.duration }}</span>
+      </div>
+      {% if lesson.sections.size > 0 %}
+      <details>
+        <summary>Argomenti<span class="course-sr">{% if lesson.position == 0 %} dell’introduzione{% else %} della lezione {{ lesson.position }}{% endif %}</span> <span class="course-total">({{ lesson.sections.size }})</span></summary>
+        {% if lesson.chapter_source == 'captions' %}
+        <p class="course-note">Tempi indicativi ricavati dai sottotitoli automatici.</p>
+        {% endif %}
+        <ul role="list">
+          {% for chapter in lesson.sections %}
+          <li>
+            <a href="{{ chapter.url | escape }}">
+              <span class="course-time">{{ chapter.stamp | escape }}</span>
+              <span>{{ chapter.label | escape }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<script src="{{ '/assets/js/course-index.js' | relative_url }}" defer></script>
