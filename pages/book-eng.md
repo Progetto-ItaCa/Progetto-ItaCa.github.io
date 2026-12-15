@@ -21,5 +21,5 @@ The project is collaborative in nature: the [source](https://github.com/Progetto
 </a>
 
 Thanks to {{ site.data.credits.book | join: ", " }},
-and the entire ItaCa community for making this book possible!
+and everyone else who has contributed to the book!
 {: .page-credits lang="en"}

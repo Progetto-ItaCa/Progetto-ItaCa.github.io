@@ -21,5 +21,5 @@ with a study of presheaves and the density theorem.
 
 
 Thanks to {{ site.data.credits.course | join: ", " }},
-and everyone else who has contributed to the book.
+and the entire ItaCa community for making this course possible!
 {: .page-credits lang="en"}
