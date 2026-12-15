@@ -2,14 +2,14 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 22vw, 6rem);
   align-items: center;
-  gap: 1.25rem .75rem;
+  column-gap: .75rem;
   margin: 1.5rem 0 2rem;
   text-align: left;
 }
 
 .teaching-intro h1 {
   grid-column: 1 / -1;
-  margin: 0;
+  margin: 0 0 1.25rem;
   font-size: clamp(1.5rem, 7.25vw, 2rem);
   line-height: 1.2;
   text-wrap: balance;
@@ -45,6 +45,36 @@
 
 .teaching-intro > a:is(:hover, :focus-visible) {
   color: #70331f;
+}
+
+.book-intro p {
+  align-self: end;
+}
+
+.book-intro > a {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+}
+
+.book-intro > small {
+  align-self: start;
+  font-family: 'Open Sans', sans-serif;
+}
+
+@media (max-width: 34rem) {
+  .book-intro {
+    display: block;
+  }
+
+  .book-intro > a {
+    width: min(6rem, 28vw);
+    margin: 1rem auto 0;
+  }
+
+  .book-intro > small {
+    margin-top: .5rem;
+    text-align: center;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

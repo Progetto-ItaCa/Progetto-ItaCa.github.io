@@ -1,19 +1,33 @@
 <link rel="stylesheet" href="{{ '/assets/css/teaching-intro.css' | relative_url }}">
-<div class="teaching-intro book-intro">
-  <h1>Libro di teoria delle categorie</h1>
-  <p>
+{%- if include.lang == "en" or page.name == "book-eng.md" %}
+  {%- assign book_lang = "en" %}
+  {%- assign book_heading = "A book on category theory" %}
+  {%- assign book_label = "Read the latest draft of ItaCa’s book on category theory (PDF in Italian, opens in a new tab)" %}
+  {%- assign book_title = "Open the PDF in a new tab" %}
+  {%- capture book_text -%}
+    Written entirely in Italian, this book grew out of <a href="course-eng.html">ItaCa’s course on category theory</a>, and it aims to provide an introduction to category theory and its applications.
+  {%- endcapture %}
+{%- else %}
+  {%- assign book_lang = "it" %}
+  {%- assign book_heading = "Libro di teoria delle categorie" %}
+  {%- assign book_label = "Leggi l’ultima bozza del libro di teoria delle categorie di ItaCa" %}
+  {%- assign book_title = "Apri il PDF in una nuova scheda" %}
+  {%- capture book_text -%}
     Nato dal <a href="course.html">corso di teoria delle categorie</a>
     di ItaCa, il nostro libro punta a offrire un’introduzione alla teoria delle
     categorie e alle sue applicazioni, interamente in italiano.
-    <small class="book-hint">
-      Clicca sulla copertina per leggere l’ultima bozza.
-    </small>
+  {%- endcapture %}
+{%- endif %}
+<div class="teaching-intro book-intro" lang="{{ book_lang }}">
+  <h1>{{ book_heading }}</h1>
+  <p>
+    {{ book_text }}
   </p>
   <a class="book-cover"
      href="https://progetto-itaca.github.io/libro/teoria-delle-categorie.pdf"
-     target="_blank" rel="noopener"
-     aria-label="Leggi l’ultima bozza del libro di teoria delle categorie di ItaCa"
-     title="Apri il PDF in una nuova scheda">
+     hreflang="it" target="_blank" rel="noopener"
+     aria-label="{{ book_label }}"
+     title="{{ book_title }}">
     <svg viewBox="0 0 176 172" width="176" height="172" fill="currentColor"
          aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
       <g transform="matrix(.9 .32 -.395 .82 78 5)">
@@ -28,4 +42,11 @@
       </g>
     </svg>
   </a>
+  <small class="book-hint">
+    {%- if book_lang == "en" -%}
+      Click the cover to read the latest draft.
+    {%- else -%}
+    Clicca sulla copertina per leggere l’ultima bozza.
+    {%- endif -%}
+  </small>
 </div>
