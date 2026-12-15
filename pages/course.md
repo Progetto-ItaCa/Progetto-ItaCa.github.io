@@ -18,25 +18,9 @@ Nelle università italiane si incontra spesso il [linguaggio funtoriale](https:/
 
 Con questo corso abbiamo voluto offrire quell'occasione, mettendo a frutto la varietà delle nostre formazioni e dei nostri interessi matematici. Abbiamo scelto di farlo in italiano, inoltre, anche per contribuire a costruire un lessico condiviso con cui *fare teoria delle categorie in italiano*.
 
-## Struttura del corso
+<h2 id="programma">Indice delle lezioni</h2>
 
-Le lezioni verranno pubblicate sul [canale youtube](https://www.youtube.com/channel/UCKdVVjPg_dHhbIiuzLh4Llg/videos) di ItaCa a cadenza settimanale (ogni giovedì).
-
-## Programma
-
-Questo un programma di massima del corso:
-
-- Concetti fondamentali: categorie, funtori, trasformazioni naturali.
-- Classi di morfismi in una categoria: epi, mono, ed isomorfismi; funtori pienamente fedeli; esempi di varia natura.
-- Limiti e colimiti, oggetti universali; oggetti iniziali, terminali, co/prodotti, co/equalizzatori, pullback, pushout.
-- il lemma di Yoneda; proprietà dei funtori rappresentabili.
-- Funtori aggiunti e loro proprietà; teoremi del funtore aggiunto, categorie cartesiane chiuse.
-- Monadi; proprietà delle monadi; algebre e teorema di Beck.
-- Categorie monoidali; definizioni, esempi, usi.
-- Strutture chiuse e monoidali chiuse, funtori monoidali, simmetria.
-- un'altra volta Yoneda: cocompletamento libero, fibrazioni, teorema di densità.
-
-Il corso si è concluso a giugno 2022 con grande successo. Grazie a tutti, studenti e docenti, di avere partecipato!
+{% include course-index.html %}
 
 ---
 

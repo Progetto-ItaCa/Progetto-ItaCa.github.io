@@ -1,1016 +1,2644 @@
 [
   {
-    "title": " Introduzione al corso",
+    "title": "Introduzione al corso",
     "published_at": "2021-10-06T17:22:57Z",
-    "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=0",
-    "sections": [
-
-    ],
-    "position": 0,
-    "teacher": null
-  },
-  {
-    "title": " Lezione 1: Categorie",
-    "published_at": "2021-10-13T15:02:11Z",
-    "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1",
+    "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1",
     "sections": [
       {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=0s"
+        "stamp": "00:00",
+        "label": "Beppe Metere racconta come è nata ItaCa",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=0s"
       },
       {
-        "stamp": "0:25",
-        "label": "Definizione: Categoria",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=25s"
+        "stamp": "00:35",
+        "label": "Perché un corso di teoria delle categorie in italiano?",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=35s"
+      },
+      {
+        "stamp": "02:12",
+        "label": "Paolo Perrone presenta categorie, funtori e monadi",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=132s"
+      },
+      {
+        "stamp": "03:13",
+        "label": "Enrico Ghiorzi presenta mono, epi e categorie monoidali",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=193s"
+      },
+      {
+        "stamp": "04:17",
+        "label": "Jacopo Emmenegger presenta limiti, colimiti e aggiunzioni",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=257s"
+      },
+      {
+        "stamp": "05:05",
+        "label": "Fosco Loregian presenta il lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=DIXypXx8-DE&t=305s"
+      }
+    ],
+    "position": 0,
+    "teacher": null,
+    "duration": "6:28",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 1: Categorie",
+    "published_at": "2021-10-13T15:02:11Z",
+    "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione alle categorie",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=0s"
+      },
+      {
+        "stamp": "00:25",
+        "label": "Definizione di categoria",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=25s"
       },
       {
         "stamp": "11:00",
         "label": "Primi esempi di categorie",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=660s"
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=660s"
       },
       {
         "stamp": "15:45",
-        "label": "Esempio: Monoidi",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=945s"
+        "label": "Monoidi come categorie con un solo oggetto",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=945s"
       },
       {
         "stamp": "20:27",
-        "label": "Esempio: Preordini",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=1227s"
+        "label": "Preordini come categorie",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=1227s"
       },
       {
         "stamp": "25:10",
-        "label": "Esempio non standard: Markov kernels",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=1510s"
+        "label": "La categoria dei nuclei di Markov (Markov kernels)",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=1510s"
       },
       {
         "stamp": "28:38",
-        "label": "Considerazioni insiemistiche",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=1718s"
+        "label": "Questioni di taglia in teoria delle categorie",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=1718s"
       },
       {
         "stamp": "31:27",
-        "label": "Definizione: Categoria (localmente) piccola",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=1887s"
+        "label": "Categorie piccole e localmente piccole",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=1887s"
       },
       {
         "stamp": "34:23",
-        "label": "Definizione/Notazione: Insieme dei morfismi C(X,Y)",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=2063s"
+        "label": "L’insieme dei morfismi e la notazione C(X, Y)",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=2063s"
       },
       {
         "stamp": "37:25",
-        "label": "Diagrammi, informalmente",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=2245s"
+        "label": "Come leggere un diagramma",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=2245s"
       },
       {
         "stamp": "49:04",
-        "label": "Definizione: Isomorfismo",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=2944s"
+        "label": "Definizione di isomorfismo",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=2944s"
       },
       {
         "stamp": "51:10",
-        "label": "Esempi e non-esempi di isomorfismi",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=3070s"
+        "label": "Come riconoscere un isomorfismo",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=3070s"
       },
       {
         "stamp": "54:07",
-        "label": "Definizione: Gruppoide",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=3247s"
+        "label": "Definizione di gruppoide",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=3247s"
       },
       {
         "stamp": "57:57",
-        "label": "Definizione: Categoria opposta",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=3477s"
+        "label": "La categoria opposta",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=3477s"
       },
       {
         "stamp": "1:00:45",
-        "label": "Esempio: (R,≤)",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=3645s"
+        "label": "L’ordine dei numeri reali e il suo opposto",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=3645s"
       },
       {
         "stamp": "1:04:30",
-        "label": "Saluti finali",
-        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=1&t=3870s"
+        "label": "Conclusione",
+        "url": "https://www.youtube.com/watch?v=2kSgmgo1GO8&t=3870s"
       }
     ],
     "position": 1,
-    "teacher": "Paolo Perrone"
+    "teacher": "Paolo Perrone",
+    "duration": "1:04:49",
+    "chapter_source": "description"
   },
   {
-    "title": " Lezione 2: Funtori",
+    "title": "Lezione 2: Funtori",
     "published_at": "2021-10-20T19:23:22Z",
-    "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2",
+    "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3",
     "sections": [
       {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=0s"
+        "stamp": "00:00",
+        "label": "Introduzione ai funtori",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=0s"
       },
       {
-        "stamp": "0:55",
-        "label": "Definizione: Funtore",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=55s"
+        "stamp": "00:55",
+        "label": "Definizione di funtore",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=55s"
       },
       {
-        "stamp": "7:40",
-        "label": "Esempio: Relazioni e ordini parziali",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=460s"
+        "stamp": "07:40",
+        "label": "Relazioni e ordini parziali",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=460s"
       },
       {
         "stamp": "12:38",
-        "label": "Esempio: Monoidi e gruppi",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=758s"
+        "label": "Funtori fra monoidi e fra gruppi",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=758s"
       },
       {
         "stamp": "17:35",
-        "label": "Esempio: Azioni di gruppi",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=1055s"
+        "label": "Azioni di gruppo come funtori",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=1055s"
       },
       {
         "stamp": "22:56",
-        "label": "Esempio: Funzioni indotte",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=1376s"
+        "label": "Funzioni indotte",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=1376s"
       },
       {
         "stamp": "28:00",
-        "label": "Esempio: Insieme delle curve",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=1680s"
+        "label": "Il funtore che associa a uno spazio l’insieme delle sue curve",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=1680s"
       },
       {
         "stamp": "32:35",
-        "label": "Esempio: Gruppo fondamentale",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=1955s"
+        "label": "Il gruppo fondamentale",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=1955s"
       },
       {
         "stamp": "39:28",
-        "label": "Esempio: Funtore \"dimenticante\" o \"smemorato\"",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=2368s"
+        "label": "Funtori dimenticanti o smemorati",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=2368s"
       },
       {
         "stamp": "43:42",
-        "label": "Esempio: Derivata",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=2622s"
+        "label": "La funtorialità della derivata",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=2622s"
       },
       {
         "stamp": "56:02",
-        "label": "Definizione: Funtore controvariante",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=3362s"
+        "label": "Funtori controvarianti",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=3362s"
       },
       {
         "stamp": "59:54",
-        "label": "Esempio: Topologia",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=3594s"
+        "label": "Un esempio di controvarianza in topologia",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=3594s"
       },
       {
         "stamp": "1:03:00",
-        "label": "Esempio: Spazio vettoriale duale",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=3780s"
+        "label": "Lo spazio vettoriale duale",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=3780s"
       },
       {
         "stamp": "1:07:40",
-        "label": "Precisazioni sulla notazione",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=4060s"
+        "label": "Notazione per i funtori controvarianti",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=4060s"
       },
       {
         "stamp": "1:09:28",
-        "label": "Definizione: La categoria Cat",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=4168s"
+        "label": "Cat, la categoria delle categorie piccole",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=4168s"
       },
       {
         "stamp": "1:12:30",
-        "label": "Saluti finali",
-        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=2&t=4350s"
+        "label": "Conclusione",
+        "url": "https://www.youtube.com/watch?v=M6iAJO0T-vs&t=4350s"
       }
     ],
     "position": 2,
-    "teacher": "Paolo Perrone"
+    "teacher": "Paolo Perrone",
+    "duration": "1:12:51",
+    "chapter_source": "description"
   },
   {
-    "title": " Lezione 3: Trasformazioni naturali",
+    "title": "Lezione 3: Trasformazioni naturali",
     "published_at": "2021-10-27T18:36:48Z",
-    "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3",
+    "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4",
     "sections": [
       {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=0s"
+        "stamp": "00:00",
+        "label": "Introduzione alle trasformazioni naturali",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=0s"
       },
       {
-        "stamp": "0:15",
-        "label": "Definizione: Trasformazione naturale",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=15s"
+        "stamp": "00:15",
+        "label": "Definizione di trasformazione naturale",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=15s"
       },
       {
-        "stamp": "4:42",
-        "label": "Esempio: Relazioni e ordini parziali",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=282s"
+        "stamp": "04:42",
+        "label": "Naturalità fra relazioni e ordini parziali",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=282s"
       },
       {
-        "stamp": "8:08",
-        "label": "Esempio: Mappe equivarianti",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=488s"
+        "stamp": "08:08",
+        "label": "Applicazioni equivarianti fra azioni di gruppo",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=488s"
       },
       {
         "stamp": "13:55",
-        "label": "Intuizione per trasformazioni naturali",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=835s"
+        "label": "Che cosa esprime la condizione di naturalità?",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=835s"
       },
       {
         "stamp": "16:05",
-        "label": "Esempio: Insieme delle parti",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=965s"
+        "label": "L’insieme delle parti",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=965s"
       },
       {
         "stamp": "23:18",
-        "label": "Esempio/esercizio: Insieme delle curve",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=1398s"
+        "label": "Esercizio sull’insieme delle curve",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=1398s"
       },
       {
         "stamp": "26:32",
-        "label": "Esempio e non-esempio: Duale e doppio duale",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=1592s"
+        "label": "Duale e doppio duale a confronto",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=1592s"
       },
       {
         "stamp": "36:42",
-        "label": "Definizione: Isomorfismo naturale",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=2202s"
+        "label": "Isomorfismi naturali",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=2202s"
       },
       {
         "stamp": "38:38",
-        "label": "Esercizi",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=2318s"
+        "label": "Esercizi sulla naturalità",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=2318s"
       },
       {
         "stamp": "41:20",
         "label": "La categoria dei funtori",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=2480s"
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=2480s"
       },
       {
         "stamp": "49:50",
-        "label": "Definizione: Diagramma (commutativo)",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=2990s"
+        "label": "Diagrammi e diagrammi commutativi",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=2990s"
       },
       {
         "stamp": "54:50",
-        "label": "Whiskering",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=3290s"
+        "label": "Composizione con un funtore (whiskering)",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=3290s"
       },
       {
         "stamp": "1:05:40",
-        "label": "Definizione: Composizione orizzontale",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=3940s"
+        "label": "Composizione orizzontale di trasformazioni naturali",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=3940s"
       },
       {
         "stamp": "1:08:30",
-        "label": "Curiosità: La 2-categoria Cat e n-categorie",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=4110s"
+        "label": "La 2-categoria Cat e le n-categorie",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=4110s"
       },
       {
         "stamp": "1:12:25",
-        "label": "Saluti finali",
-        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=3&t=4345s"
+        "label": "Conclusione",
+        "url": "https://www.youtube.com/watch?v=pgRWfh25x7M&t=4345s"
       }
     ],
     "position": 3,
-    "teacher": "Paolo Perrone"
+    "teacher": "Paolo Perrone",
+    "duration": "1:12:39",
+    "chapter_source": "description"
   },
   {
-    "title": " Lezione 4: Epimorfismi, monomorfismi",
+    "title": "Lezione 4: Epimorfismi, monomorfismi",
     "published_at": "2021-11-03T19:25:59Z",
-    "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=0s"
-      },
-      {
-        "stamp": "1:00",
-        "label": "Definizione: Monomorfismo",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=60s"
-      },
-      {
-        "stamp": "3:04",
-        "label": "Definizione: Epimorfismo",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=184s"
-      },
-      {
-        "stamp": "6:12",
-        "label": "Esempio: Epi e mono in Set",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=372s"
-      },
-      {
-        "stamp": "12:15",
-        "label": "Esempio: Preordini",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=735s"
-      },
-      {
-        "stamp": "14:04",
-        "label": "Esempio: Monoidi",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=844s"
-      },
-      {
-        "stamp": "16:02",
-        "label": "Proposizione: Composizione di epi/mono",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=962s"
-      },
-      {
-        "stamp": "22:40",
-        "label": "Definizione: Sezione e retrazione",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=1360s"
-      },
-      {
-        "stamp": "24:44",
-        "label": "Proposizione: Sezioni sono mono",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=1484s"
-      },
-      {
-        "stamp": "28:58",
-        "label": "Esempio: Ordini parziali",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=1738s"
-      },
-      {
-        "stamp": "34:00",
-        "label": "Esempio: Il monoide dei naturali",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2040s"
-      },
-      {
-        "stamp": "37:05",
-        "label": "Esempio: Set + assioma di scelta",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2225s"
-      },
-      {
-        "stamp": "40:08",
-        "label": "Esempio: Epi e mono in Ring",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2408s"
-      },
-      {
-        "stamp": "45:08",
-        "label": "Notazione: Epi e mono spezzanti",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2708s"
-      },
-      {
-        "stamp": "46:50",
-        "label": "Esempio: Spezzanti in Set",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2810s"
-      },
-      {
-        "stamp": "47:58",
-        "label": "Proposizione: Spezzanti e iso",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=2878s"
-      },
-      {
-        "stamp": "53:33",
-        "label": "Saluti finali",
-        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=4&t=3213s"
-      }
-    ],
-    "position": 4,
-    "teacher": "Enrico Ghiorzi"
-  },
-  {
-    "title": " Lezione 5: Epi e mono, parte 2",
-    "published_at": "2021-11-10T18:29:19Z",
-    "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=0s"
-      },
-      {
-        "stamp": "0:28",
-        "label": "Proposizione: Funtori preservano spezzanti",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=28s"
-      },
-      {
-        "stamp": "4:55",
-        "label": "Controesempi: Epi e mono non preservati da funtori",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=295s"
-      },
-      {
-        "stamp": "10:38",
-        "label": "Esempio: Rivestimento universale di S^1",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=638s"
-      },
-      {
-        "stamp": "17:10",
-        "label": "Definizione: Categoria bilanciata",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=1030s"
-      },
-      {
-        "stamp": "19:32",
-        "label": "Esempi e controesempi di categorie bilanciate",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=1172s"
-      },
-      {
-        "stamp": "20:53",
-        "label": "Teorema (di punto fisso di Brouwer)",
-        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5&t=1253s"
-      }
-    ],
-    "position": 5,
-    "teacher": "Enrico Ghiorzi"
-  },
-  {
-    "title": " Lezione 6: Funtori pieni e fedeli",
-    "published_at": "2021-11-18T00:17:01Z",
-    "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=0s"
-      },
-      {
-        "stamp": "1:55",
-        "label": "Definizione: Equivalenza di categorie",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=115s"
-      },
-      {
-        "stamp": "4:03",
-        "label": "Lemma: Equivalenza di categorie è relazione di equivalenza",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=243s"
-      },
-      {
-        "stamp": "7:22",
-        "label": "Definizione: Funtore pieno/fedele/ess.surg.s.o.",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=442s"
-      },
-      {
-        "stamp": "12:35",
-        "label": "Esempio: N+N in N",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=755s"
-      },
-      {
-        "stamp": "15:30",
-        "label": "Definizione: Immersione, sottocategoria piena",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=930s"
-      },
-      {
-        "stamp": "17:50",
-        "label": "Proposizione: Funtore pieno e fedele riflette iso",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=1070s"
-      },
-      {
-        "stamp": "24:14",
-        "label": "Teorema (di caratterizzazione delle equivalenze)",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=1454s"
-      },
-      {
-        "stamp": "43:35",
-        "label": "Esempio: Matrici e spazi vettoriali a dim. finita",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=2615s"
-      },
-      {
-        "stamp": "54:22",
-        "label": "Definizione: Categoria connessa",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=3262s"
-      },
-      {
-        "stamp": "55:40",
-        "label": "Esempio: Gruppoide connesso e gruppo degli automorfismi di un suo oggetto",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=3340s"
-      },
-      {
-        "stamp": "59:58",
-        "label": "Esercizio: Invarianza del gruppo fondamentale di un connesso",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=3598s"
-      },
-      {
-        "stamp": "1:01:36",
-        "label": "Definizione: Scheletro, categoria scheletrica",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=3696s"
-      },
-      {
-        "stamp": "1:06:54",
-        "label": "Esempio: Scheletro di un gruppoide/di un preordine/di Vect_f",
-        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6&t=4014s"
-      }
-    ],
-    "position": 6,
-    "teacher": "Enrico Ghiorzi"
-  },
-  {
-    "title": " Lezione 7: (co)Prodotti, iniziali e terminali",
-    "published_at": "2021-12-01T20:55:14Z",
-    "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=0s"
-      },
-      {
-        "stamp": "4:06",
-        "label": "Definizione: Prodotto",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=246s"
-      },
-      {
-        "stamp": "10:18",
-        "label": "Esempio: Prodotto cartesiano ",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=618s"
-      },
-      {
-        "stamp": "12:42",
-        "label": "Esempio: Topologia prodotto",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=762s"
-      },
-      {
-        "stamp": "15:16",
-        "label": "Esempio: Somma diretta di spazi vettoriali",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=916s"
-      },
-      {
-        "stamp": "16:20",
-        "label": "Esempio: Meet in un preordine",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=980s"
-      },
-      {
-        "stamp": "18:24",
-        "label": "Esempio: Prodotto di categorie piccole",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=1104s"
-      },
-      {
-        "stamp": "20:26",
-        "label": "Proposizione: I prodotti sono unici a meno di isomorfismo",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=1226s"
-      },
-      {
-        "stamp": "27:22",
-        "label": "Non-esempio: Prodotto tensore",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=1642s"
-      },
-      {
-        "stamp": "28:24",
-        "label": "Definizione: Prodotto di un numero arbitrario di oggetti",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=1704s"
-      },
-      {
-        "stamp": "31:36",
-        "label": "Definizione: Categoria con prodotti",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=1896s"
-      },
-      {
-        "stamp": "34:28",
-        "label": "Definizione: Oggetto terminale",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=2068s"
-      },
-      {
-        "stamp": "36:20",
-        "label": "Esempi: Oggetti terminali in Set, preordini e monoidi",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=2180s"
-      },
-      {
-        "stamp": "41:20",
-        "label": "Definizione: Coprodotto",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=2480s"
-      },
-      {
-        "stamp": "44:45",
-        "label": "Definizione: Oggetto iniziale",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=2685s"
-      },
-      {
-        "stamp": "45:34",
-        "label": "Esempio: Oggetti iniziali in Set, Vect, Grp e preordini",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=2734s"
-      },
-      {
-        "stamp": "51:28",
-        "label": "Non-esempio: La categoria dei campi",
-        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7&t=3088s"
-      }
-    ],
-    "position": 7,
-    "teacher": "Jacopo Emmenegger"
-  },
-  {
-    "title": " Lezione 8: (co)Limiti",
-    "published_at": "2021-12-02T01:45:19Z",
-    "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione ",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=0s"
-      },
-      {
-        "stamp": "3:36",
-        "label": "Definizione: Equalizzatore",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=216s"
-      },
-      {
-        "stamp": "13:44",
-        "label": "Definizione: Cono sopra un funtore",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=824s"
-      },
-      {
-        "stamp": "15:40",
-        "label": "Esempio: Equalizzatore",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=940s"
-      },
-      {
-        "stamp": "17:50",
-        "label": "Definizione: Limite, cono universale",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=1070s"
-      },
-      {
-        "stamp": "20:45",
-        "label": "Definizione: Categoria con limiti",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=1245s"
-      },
-      {
-        "stamp": "22:34",
-        "label": "Definizione: Categoria dei coni sopra F",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=1354s"
-      },
-      {
-        "stamp": "25:55",
-        "label": "Lemma: I limiti sono unici a meno di unico iso",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=1555s"
-      },
-      {
-        "stamp": "28:40",
-        "label": "Limiti particolari: Prodotti, equalizzatori, pullback",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=1720s"
-      },
-      {
-        "stamp": "35:05",
-        "label": "Esempi: Vari limiti in Set, Top, Grp, Vect, Cat",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=2105s"
-      },
-      {
-        "stamp": "42:28",
-        "label": "Proposizione: Una categoria con prodotti (piccoli) ed equalizzatori ha limiti (piccoli)",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=2548s"
-      },
-      {
-        "stamp": "55:30",
-        "label": "Corollario: Una categoria con terminale e pullback ha limiti finiti",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3330s"
-      },
-      {
-        "stamp": "59:58",
-        "label": "Definizione: Cono sotto un funtore",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3598s"
-      },
-      {
-        "stamp": "1:01:58",
-        "label": "Definizione: Categoria dei coni sotto F",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3718s"
-      },
-      {
-        "stamp": "1:04:14",
-        "label": "Definizione: Colimite",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3854s"
-      },
-      {
-        "stamp": "1:04:50",
-        "label": "Lemma: I colimiti sono unici a meno di unico iso",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3890s"
-      },
-      {
-        "stamp": "1:05:58",
-        "label": "Definizione: Categoria con colimiti",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=3958s"
-      },
-      {
-        "stamp": "1:07:20",
-        "label": "Colimiti particolari: Coprodotti, coequalizzatori, pushout",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=4040s"
-      },
-      {
-        "stamp": "1:14:18",
-        "label": "Esempi: Vari pushout in Top - Bouquet di circonferenze, toro, prodotto schiacciato",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=4458s"
-      },
-      {
-        "stamp": "1:21:36",
-        "label": "Proposizione: Una categoria con coprodotti e coequalizzatori ha colimiti (piccoli)",
-        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8&t=4896s"
-      }
-    ],
-    "position": 8,
-    "teacher": "Jacopo Emmenegger"
-  },
-  {
-    "title": " Lezione 9: Preservazione/riflessione dei limiti",
-    "published_at": "2021-12-09T05:46:06Z",
-    "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=9",
-    "sections": [
-
-    ],
-    "position": 9,
-    "teacher": "Jacopo Emmenegger"
-  },
-  {
-    "title": " Lezione 10: Funtori rappresentabili",
-    "published_at": "2022-01-13T08:32:16Z",
-    "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10",
-    "sections": [
-      {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=0s"
-      },
-      {
-        "stamp": "0:25",
-        "label": "Intuizione su Yoneda, I: estensionalità",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=25s"
-      },
-      {
-        "stamp": "7:50",
-        "label": "Definizione: prefascio, prefascio rappresentabile",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=470s"
-      },
-      {
-        "stamp": "10:12",
-        "label": "Intuizione su Yoneda, II: lanciamo cose",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=612s"
-      },
-      {
-        "stamp": "14:45",
-        "label": "Definizione: rappresentabilità",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=885s"
-      },
-      {
-        "stamp": "19:40",
-        "label": "Esempio: id di Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=1180s"
-      },
-      {
-        "stamp": "24:20",
-        "label": "Esempi: U,V da Cat a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=1460s"
-      },
-      {
-        "stamp": "30:03",
-        "label": "Esercizio: V_n e categoria dei simplessi",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=1803s"
-      },
-      {
-        "stamp": "36:13",
-        "label": "Esempio: O da Top^op a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=2173s"
-      },
-      {
-        "stamp": "43:00",
-        "label": "Esercizio: Sierpinski è oggetto rappresentante",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=2580s"
-      },
-      {
-        "stamp": "43:40",
-        "label": "Esempio: Disconn da Top^op a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=2620s"
-      },
-      {
-        "stamp": "46:26",
-        "label": "Teorema: connessione come proprietà geometrica v categoriale",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=2786s"
-      },
-      {
-        "stamp": "48:04",
-        "label": "Esempio: U da Ring a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=2884s"
-      },
-      {
-        "stamp": "52:23",
-        "label": "Esempio: U da cat di strutture algebriche a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=3143s"
-      },
-      {
-        "stamp": "57:46",
-        "label": "Esempio: Sub da cat con pullback a Set",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=3466s"
-      },
-      {
-        "stamp": "1:06:50",
-        "label": "Esempio: GL_2 da Ring a Grp",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=4010s"
-      },
-      {
-        "stamp": "1:15:20",
-        "label": "Funtori non rappresentabili",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=4520s"
-      },
-      {
-        "stamp": "1:16:28",
-        "label": "Teorema: condizione necessaria per rappresentabilità",
-        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10&t=4588s"
-      }
-    ],
-    "position": 10,
-    "teacher": "Fosco Loregian"
-  },
-  {
-    "title": " Lezione 11: Lemma di Yoneda",
-    "published_at": "2022-01-19T22:29:22Z",
-    "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=11",
-    "sections": [
-
-    ],
-    "position": 11,
-    "teacher": "Fosco Loregian"
-  },
-  {
-    "title": " Lezione 12: Yoneda - Esempi e applicazioni",
-    "published_at": "2022-01-27T01:12:24Z",
-    "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12",
+    "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=5",
     "sections": [
       {
         "stamp": "00:00",
-        "label": "Introduzione e recap",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=0s"
+        "label": "Introduzione ai monomorfismi e agli epimorfismi",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=0s"
+      },
+      {
+        "stamp": "01:00",
+        "label": "Definizione di monomorfismo",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=60s"
+      },
+      {
+        "stamp": "03:04",
+        "label": "Definizione di epimorfismo",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=184s"
+      },
+      {
+        "stamp": "06:12",
+        "label": "Iniezioni e suriezioni in Set",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=372s"
+      },
+      {
+        "stamp": "12:15",
+        "label": "Mono ed epi nei preordini",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=735s"
+      },
+      {
+        "stamp": "14:04",
+        "label": "Mono ed epi in un monoide",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=844s"
+      },
+      {
+        "stamp": "16:02",
+        "label": "Composizione di monomorfismi ed epimorfismi",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=962s"
+      },
+      {
+        "stamp": "22:40",
+        "label": "Sezioni e retrazioni",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=1360s"
+      },
+      {
+        "stamp": "24:44",
+        "label": "Perché le sezioni sono monomorfismi",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=1484s"
+      },
+      {
+        "stamp": "28:58",
+        "label": "Sezioni e retrazioni negli ordini parziali",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=1738s"
+      },
+      {
+        "stamp": "34:00",
+        "label": "Il monoide dei numeri naturali",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2040s"
+      },
+      {
+        "stamp": "37:05",
+        "label": "Suriezioni in Set e assioma della scelta",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2225s"
+      },
+      {
+        "stamp": "40:08",
+        "label": "Epimorfismi e monomorfismi nella categoria degli anelli",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2408s"
+      },
+      {
+        "stamp": "45:08",
+        "label": "Notazione per epi e mono spezzanti",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2708s"
+      },
+      {
+        "stamp": "46:50",
+        "label": "Morfismi spezzanti in Set",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2810s"
+      },
+      {
+        "stamp": "47:58",
+        "label": "Quando un morfismo spezzante è un isomorfismo?",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=2878s"
+      },
+      {
+        "stamp": "53:33",
+        "label": "Conclusione",
+        "url": "https://www.youtube.com/watch?v=YDr_SMoTuCY&t=3213s"
+      }
+    ],
+    "position": 4,
+    "teacher": "Enrico Ghiorzi",
+    "duration": "53:50",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 5: Epi e mono, parte 2",
+    "published_at": "2021-11-10T18:29:19Z",
+    "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=6",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo su sezioni e retrazioni",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=0s"
+      },
+      {
+        "stamp": "00:28",
+        "label": "I funtori preservano i morfismi spezzanti",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=28s"
+      },
+      {
+        "stamp": "04:55",
+        "label": "Funtori che non preservano epi o mono",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=295s"
+      },
+      {
+        "stamp": "10:38",
+        "label": "Il rivestimento universale della circonferenza",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=638s"
+      },
+      {
+        "stamp": "17:10",
+        "label": "Definizione di categoria bilanciata",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=1030s"
+      },
+      {
+        "stamp": "19:32",
+        "label": "Quali categorie sono bilanciate?",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=1172s"
+      },
+      {
+        "stamp": "20:53",
+        "label": "Il teorema del punto fisso di Brouwer",
+        "url": "https://www.youtube.com/watch?v=KmrSR3ecCPE&t=1253s"
+      }
+    ],
+    "position": 5,
+    "teacher": "Enrico Ghiorzi",
+    "duration": "28:24",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 6: Funtori pieni e fedeli",
+    "published_at": "2021-11-18T00:17:01Z",
+    "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=7",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione alle equivalenze di categorie",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=0s"
+      },
+      {
+        "stamp": "01:55",
+        "label": "Definizione di equivalenza di categorie",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=115s"
+      },
+      {
+        "stamp": "04:03",
+        "label": "Perché l’equivalenza di categorie è una relazione di equivalenza",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=243s"
+      },
+      {
+        "stamp": "07:22",
+        "label": "Funtori pieni, fedeli ed essenzialmente suriettivi",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=442s"
+      },
+      {
+        "stamp": "12:35",
+        "label": "Un esempio con due copie dei numeri naturali",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=755s"
+      },
+      {
+        "stamp": "15:30",
+        "label": "Immersioni e sottocategorie piene",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=930s"
+      },
+      {
+        "stamp": "17:50",
+        "label": "I funtori pienamente fedeli riflettono gli isomorfismi",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=1070s"
+      },
+      {
+        "stamp": "24:14",
+        "label": "Come riconoscere un’equivalenza di categorie",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=1454s"
+      },
+      {
+        "stamp": "43:35",
+        "label": "Matrici e spazi vettoriali di dimensione finita",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=2615s"
+      },
+      {
+        "stamp": "54:22",
+        "label": "Definizione di categoria connessa",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=3262s"
+      },
+      {
+        "stamp": "55:40",
+        "label": "Un gruppoide connesso e il gruppo degli automorfismi di un oggetto",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=3340s"
+      },
+      {
+        "stamp": "59:58",
+        "label": "Esercizio sul cambiamento del punto base nel gruppo fondamentale",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=3598s"
+      },
+      {
+        "stamp": "1:01:36",
+        "label": "Scheletri e categorie scheletriche",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=3696s"
+      },
+      {
+        "stamp": "1:06:54",
+        "label": "Esempi di scheletri per gruppoidi, preordini e spazi vettoriali",
+        "url": "https://www.youtube.com/watch?v=VYHqaSKqnh4&t=4014s"
+      }
+    ],
+    "position": 6,
+    "teacher": "Enrico Ghiorzi",
+    "duration": "1:08:52",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 7: (co)Prodotti, iniziali e terminali",
+    "published_at": "2021-12-01T20:55:14Z",
+    "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=8",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione ai prodotti",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=0s"
+      },
+      {
+        "stamp": "04:06",
+        "label": "Proprietà universale del prodotto",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=246s"
+      },
+      {
+        "stamp": "10:18",
+        "label": "Il prodotto cartesiano di insiemi",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=618s"
+      },
+      {
+        "stamp": "12:42",
+        "label": "La topologia prodotto",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=762s"
+      },
+      {
+        "stamp": "15:16",
+        "label": "La somma diretta di due spazi vettoriali",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=916s"
+      },
+      {
+        "stamp": "16:20",
+        "label": "L’infimo di due elementi in un preordine",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=980s"
+      },
+      {
+        "stamp": "18:24",
+        "label": "Il prodotto di categorie piccole",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=1104s"
+      },
+      {
+        "stamp": "20:26",
+        "label": "Unicità del prodotto a meno di isomorfismo",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=1226s"
+      },
+      {
+        "stamp": "27:22",
+        "label": "Perché il prodotto tensoriale non è un prodotto categoriale",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=1642s"
+      },
+      {
+        "stamp": "28:24",
+        "label": "Prodotti di famiglie arbitrarie di oggetti",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=1704s"
+      },
+      {
+        "stamp": "31:36",
+        "label": "Categorie con prodotti",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=1896s"
+      },
+      {
+        "stamp": "34:28",
+        "label": "Definizione di oggetto terminale",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=2068s"
+      },
+      {
+        "stamp": "36:20",
+        "label": "Oggetti terminali in Set, nei preordini e nei monoidi",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=2180s"
+      },
+      {
+        "stamp": "41:20",
+        "label": "Proprietà universale del coprodotto",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=2480s"
+      },
+      {
+        "stamp": "44:45",
+        "label": "Definizione di oggetto iniziale",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=2685s"
+      },
+      {
+        "stamp": "45:34",
+        "label": "Oggetti iniziali in Set, Vect, Grp e nei preordini",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=2734s"
+      },
+      {
+        "stamp": "51:28",
+        "label": "Perché la categoria dei campi non ha un oggetto iniziale",
+        "url": "https://www.youtube.com/watch?v=KQBvmxgV65Y&t=3088s"
+      }
+    ],
+    "position": 7,
+    "teacher": "Jacopo Emmenegger",
+    "duration": "53:04",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 8: (co)Limiti",
+    "published_at": "2021-12-02T01:45:19Z",
+    "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=9",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione ai limiti e ai colimiti",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=0s"
+      },
+      {
+        "stamp": "03:36",
+        "label": "Equalizzatori",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=216s"
+      },
+      {
+        "stamp": "13:44",
+        "label": "Coni su un diagramma",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=824s"
+      },
+      {
+        "stamp": "15:40",
+        "label": "L’equalizzatore come cono",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=940s"
+      },
+      {
+        "stamp": "17:50",
+        "label": "Il limite come cono universale",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=1070s"
+      },
+      {
+        "stamp": "20:45",
+        "label": "Categorie complete",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=1245s"
+      },
+      {
+        "stamp": "22:34",
+        "label": "La categoria dei coni",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=1354s"
+      },
+      {
+        "stamp": "25:55",
+        "label": "Unicità dei limiti a meno di unico isomorfismo di coni",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=1555s"
+      },
+      {
+        "stamp": "28:40",
+        "label": "Prodotti, equalizzatori e pullback",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=1720s"
+      },
+      {
+        "stamp": "35:05",
+        "label": "Esempi di limiti in Set, Top, Grp, Vect e Cat",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=2105s"
+      },
+      {
+        "stamp": "42:28",
+        "label": "Costruire i limiti con prodotti ed equalizzatori",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=2548s"
+      },
+      {
+        "stamp": "55:30",
+        "label": "Limiti finiti a partire da un oggetto terminale e dai pullback",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3330s"
+      },
+      {
+        "stamp": "59:58",
+        "label": "Coconi su un diagramma",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3598s"
+      },
+      {
+        "stamp": "1:01:58",
+        "label": "La categoria dei coconi",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3718s"
+      },
+      {
+        "stamp": "1:04:14",
+        "label": "Definizione di colimite",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3854s"
+      },
+      {
+        "stamp": "1:04:50",
+        "label": "Unicità dei colimiti a meno di unico isomorfismo di coconi",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3890s"
+      },
+      {
+        "stamp": "1:05:58",
+        "label": "Categorie cocomplete",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=3958s"
+      },
+      {
+        "stamp": "1:07:20",
+        "label": "Coprodotti, coequalizzatori e pushout",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=4040s"
+      },
+      {
+        "stamp": "1:14:18",
+        "label": "Pushout in Top, bouquet di circonferenze, toro e prodotto schiacciato",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=4458s"
+      },
+      {
+        "stamp": "1:21:36",
+        "label": "Costruire i colimiti con coprodotti e coequalizzatori",
+        "url": "https://www.youtube.com/watch?v=BNncsu1lsCI&t=4896s"
+      }
+    ],
+    "position": 8,
+    "teacher": "Jacopo Emmenegger",
+    "duration": "1:23:22",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 9: Preservazione/riflessione dei limiti",
+    "published_at": "2021-12-09T05:46:06Z",
+    "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=10",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Preservare e riflettere i limiti",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=0s"
+      },
+      {
+        "stamp": "00:40",
+        "label": "L’immagine di un cono sotto un funtore",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=40s"
+      },
+      {
+        "stamp": "03:13",
+        "label": "Il funtore dimenticante da Ab a Set e le somme dirette",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=193s"
+      },
+      {
+        "stamp": "05:45",
+        "label": "Perché il dimenticante da Ab a Set preserva e riflette i prodotti",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=345s"
+      },
+      {
+        "stamp": "08:40",
+        "label": "Le due direzioni dell’universalità",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=520s"
+      },
+      {
+        "stamp": "09:29",
+        "label": "Preservazione e riflessione per una classe di diagrammi",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=569s"
+      },
+      {
+        "stamp": "12:36",
+        "label": "Funtori continui e cocontinui",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=756s"
+      },
+      {
+        "stamp": "14:34",
+        "label": "Il dimenticante da Top a Set preserva i prodotti ma non li riflette",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=874s"
+      },
+      {
+        "stamp": "18:32",
+        "label": "Infimi e supremi per le funzioni monotone",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=1112s"
+      },
+      {
+        "stamp": "20:07",
+        "label": "Monoidi come categorie con un solo oggetto",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=1207s"
+      },
+      {
+        "stamp": "25:35",
+        "label": "Quando riflettere gli isomorfismi basta per riflettere i limiti?",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=1535s"
+      },
+      {
+        "stamp": "27:25",
+        "label": "Dimostrazione mediante il cono limite",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=1645s"
+      },
+      {
+        "stamp": "32:38",
+        "label": "Funtori pienamente fedeli ed equivalenze",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=1958s"
+      },
+      {
+        "stamp": "34:13",
+        "label": "Preservare i limiti tramite prodotti ed equalizzatori",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=2053s"
+      },
+      {
+        "stamp": "39:52",
+        "label": "Il criterio duale con coprodotti e coequalizzatori",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=2392s"
+      },
+      {
+        "stamp": "41:33",
+        "label": "Un criterio per riflettere i limiti",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=2493s"
+      },
+      {
+        "stamp": "43:23",
+        "label": "Perché i funtori rappresentabili covarianti preservano i limiti",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=2603s"
+      },
+      {
+        "stamp": "51:43",
+        "label": "I rappresentabili controvarianti mandano colimiti in limiti",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=3103s"
+      },
+      {
+        "stamp": "55:53",
+        "label": "Perché occorre tenere conto delle proiezioni",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=3353s"
+      },
+      {
+        "stamp": "57:46",
+        "label": "Il controesempio del funtore che aggiunge un punto",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=3466s"
+      },
+      {
+        "stamp": "59:31",
+        "label": "Il caso degli insiemi infiniti numerabili",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=3571s"
+      },
+      {
+        "stamp": "1:04:07",
+        "label": "Il criterio della freccia canonica di confronto",
+        "url": "https://www.youtube.com/watch?v=YJ7J5fCi_5c&t=3847s"
+      }
+    ],
+    "position": 9,
+    "teacher": "Jacopo Emmenegger",
+    "duration": "1:09:59",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 10: Funtori rappresentabili",
+    "published_at": "2022-01-13T08:32:16Z",
+    "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=11",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione ai funtori rappresentabili",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=0s"
+      },
+      {
+        "stamp": "00:25",
+        "label": "L’idea di Yoneda e il principio di estensionalità",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=25s"
+      },
+      {
+        "stamp": "07:50",
+        "label": "Prefasci e prefasci rappresentabili",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=470s"
+      },
+      {
+        "stamp": "10:12",
+        "label": "L’idea di Yoneda attraverso le frecce in arrivo",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=612s"
+      },
+      {
+        "stamp": "14:45",
+        "label": "Che cosa significa rappresentare un funtore?",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=885s"
+      },
+      {
+        "stamp": "19:40",
+        "label": "Il funtore identità di Set",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=1180s"
+      },
+      {
+        "stamp": "24:20",
+        "label": "I funtori da Cat a Set che estraggono oggetti e frecce",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=1460s"
+      },
+      {
+        "stamp": "30:03",
+        "label": "Esercizio sulla categoria dei simplessi",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=1803s"
+      },
+      {
+        "stamp": "36:13",
+        "label": "Il funtore degli aperti di uno spazio topologico",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=2173s"
+      },
+      {
+        "stamp": "43:00",
+        "label": "Esercizio sullo spazio di Sierpiński come oggetto rappresentante",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=2580s"
+      },
+      {
+        "stamp": "43:40",
+        "label": "Il funtore delle disconnessioni",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=2620s"
+      },
+      {
+        "stamp": "46:26",
+        "label": "Due caratterizzazioni della connessione di uno spazio",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=2786s"
+      },
+      {
+        "stamp": "48:04",
+        "label": "Il funtore dimenticante dagli anelli agli insiemi",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=2884s"
+      },
+      {
+        "stamp": "52:23",
+        "label": "Rappresentabilità dei funtori dimenticanti in algebra",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=3143s"
+      },
+      {
+        "stamp": "57:46",
+        "label": "Il funtore dei sottoggetti in una categoria con pullback",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=3466s"
+      },
+      {
+        "stamp": "1:06:50",
+        "label": "Il funtore GL₂ delle matrici invertibili",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=4010s"
+      },
+      {
+        "stamp": "1:15:20",
+        "label": "Esempi di funtori non rappresentabili",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=4520s"
+      },
+      {
+        "stamp": "1:16:28",
+        "label": "Una condizione necessaria per la rappresentabilità",
+        "url": "https://www.youtube.com/watch?v=HCipvo3ra9A&t=4588s"
+      }
+    ],
+    "position": 10,
+    "teacher": "Fosco Loregian",
+    "duration": "1:19:53",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 11: Lemma di Yoneda",
+    "published_at": "2022-01-19T22:29:22Z",
+    "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo sui funtori rappresentabili",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=0s"
+      },
+      {
+        "stamp": "01:44",
+        "label": "Il prodotto tensoriale rappresenta le applicazioni bilineari",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=104s"
+      },
+      {
+        "stamp": "07:14",
+        "label": "Applicazioni bilineari alternanti e quadrato esterno",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=434s"
+      },
+      {
+        "stamp": "12:19",
+        "label": "La categoria omotopica degli spazi topologici",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=739s"
+      },
+      {
+        "stamp": "15:29",
+        "label": "Rappresentare la coomologia con gli spazi di Eilenberg–Mac Lane",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=929s"
+      },
+      {
+        "stamp": "17:48",
+        "label": "Il teorema di rappresentabilità di Brown",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=1068s"
+      },
+      {
+        "stamp": "22:11",
+        "label": "Perché un rappresentabile covariante preserva i limiti",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=1331s"
+      },
+      {
+        "stamp": "32:49",
+        "label": "Come dimostrare che un funtore non è rappresentabile",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=1969s"
+      },
+      {
+        "stamp": "33:55",
+        "label": "Un criterio necessario e sufficiente di rappresentabilità",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2035s"
+      },
+      {
+        "stamp": "35:00",
+        "label": "La categoria degli elementi di un funtore",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2100s"
+      },
+      {
+        "stamp": "37:21",
+        "label": "La categoria degli elementi di un rappresentabile",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2241s"
+      },
+      {
+        "stamp": "38:01",
+        "label": "Dall’oggetto iniziale all’elemento universale",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2281s"
+      },
+      {
+        "stamp": "43:22",
+        "label": "Enunciato del lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2602s"
+      },
+      {
+        "stamp": "45:28",
+        "label": "Naturalità nell’oggetto e nel funtore",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2728s"
+      },
+      {
+        "stamp": "49:21",
+        "label": "Dimostrazione del lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=2961s"
+      },
+      {
+        "stamp": "51:28",
+        "label": "Valutazione sull’identità e iniettività",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=3088s"
+      },
+      {
+        "stamp": "53:43",
+        "label": "Costruzione della mappa inversa",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=3223s"
+      },
+      {
+        "stamp": "56:38",
+        "label": "Il determinante come trasformazione naturale su GL₂",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=3398s"
+      },
+      {
+        "stamp": "1:04:07",
+        "label": "La versione controvariante del lemma",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=3847s"
+      },
+      {
+        "stamp": "1:05:23",
+        "label": "Trasformazioni naturali fra due rappresentabili",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=3923s"
+      },
+      {
+        "stamp": "1:08:22",
+        "label": "Richiamo sui funtori pienamente fedeli",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=4102s"
+      },
+      {
+        "stamp": "1:09:22",
+        "label": "L’immersione di Yoneda è pienamente fedele",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=4162s"
+      },
+      {
+        "stamp": "1:11:40",
+        "label": "Come riconoscere oggetti isomorfi dai loro rappresentabili",
+        "url": "https://www.youtube.com/watch?v=xebcO7f3ExI&t=4300s"
+      }
+    ],
+    "position": 11,
+    "teacher": "Fosco Loregian",
+    "duration": "1:16:03",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 12: Yoneda - Esempi e applicazioni",
+    "published_at": "2022-01-27T01:12:24Z",
+    "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo sul lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=0s"
       },
       {
         "stamp": "08:26",
         "label": "Funtori rappresentabili e limiti",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=506s"
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=506s"
       },
       {
         "stamp": "14:04",
-        "label": "Definizione: diagramma che ammette limite",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=844s"
+        "label": "Quando un diagramma ammette limite?",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=844s"
       },
       {
         "stamp": "15:05",
-        "label": "Proposizione: ammettere limite v avere un limite",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=905s"
+        "label": "Dalla rappresentabilità del funtore dei coni al limite",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=905s"
       },
       {
         "stamp": "19:51",
-        "label": "Esercizio: dualizzare tutto",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=1191s"
+        "label": "Esercizio di dualità sui colimiti",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=1191s"
       },
       {
         "stamp": "20:58",
-        "label": "Idea: definire lim e colim tramite rappresentabili",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=1258s"
+        "label": "Definire limiti e colimiti tramite la rappresentabilità",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=1258s"
       },
       {
         "stamp": "24:08",
-        "label": "Idea: prefasci come completamento formale",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=1448s"
+        "label": "I prefasci come completamento formale",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=1448s"
       },
       {
         "stamp": "27:15",
-        "label": "Esempio: Yoneda per un poset",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=1635s"
+        "label": "Yoneda per un insieme parzialmente ordinato (poset)",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=1635s"
       },
       {
         "stamp": "37:55",
-        "label": "Esempio: Yoneda v teorema di Cayley",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=2275s"
+        "label": "Yoneda e il teorema di Cayley",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=2275s"
       },
       {
         "stamp": "42:10",
-        "label": "Esercizio: prefasci come azioni",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=2530s"
+        "label": "Esercizio sui prefasci come azioni",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=2530s"
       },
       {
         "stamp": "53:38",
-        "label": "Esercizio: Yoneda per monoidi",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=3218s"
+        "label": "Esercizio sul lemma di Yoneda per i monoidi",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=3218s"
       },
       {
         "stamp": "55:29",
-        "label": "Esempio: la categoria dei grafi",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=3329s"
+        "label": "La categoria dei grafi",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=3329s"
       },
       {
         "stamp": "1:05:27",
-        "label": "Preview prossimo argomento ed esempio: funtore aggiungibile a destra",
-        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=12&t=3927s"
+        "label": "Verso le aggiunzioni e gli aggiunti destri",
+        "url": "https://www.youtube.com/watch?v=1ua6CV4KXow&t=3927s"
       }
     ],
     "position": 12,
-    "teacher": "Fosco Loregian"
+    "teacher": "Fosco Loregian",
+    "duration": "1:10:08",
+    "chapter_source": "description"
   },
   {
-    "title": " Lezione 13: Aggiunzioni",
+    "title": "Lezione 13: Aggiunzioni",
     "published_at": "2022-02-03T01:59:53Z",
-    "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13",
+    "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=14",
     "sections": [
       {
-        "stamp": "0:00",
-        "label": "Introduzione",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=0s"
+        "stamp": "00:00",
+        "label": "Introduzione alle aggiunzioni",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=0s"
       },
       {
-        "stamp": "0:35",
-        "label": "Esempio: Aggiunzione libero-dimenticante per spazi vettoriali",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=35s"
+        "stamp": "00:35",
+        "label": "Spazi vettoriali liberi e funtore dimenticante",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=35s"
       },
       {
-        "stamp": "7:00",
-        "label": "Definizione: Aggiunzione",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=420s"
+        "stamp": "07:00",
+        "label": "Definizione di aggiunzione",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=420s"
       },
       {
         "stamp": "11:55",
-        "label": "Esempio: Aggiunzione discreto-dimenticante per spazi topologici",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=715s"
+        "label": "La topologia discreta e il funtore dimenticante",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=715s"
       },
       {
         "stamp": "14:42",
-        "label": "Esempio: Aggiunzione discreto-oggetti per categorie",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=882s"
+        "label": "La categoria discreta e il funtore degli oggetti",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=882s"
       },
       {
         "stamp": "17:04",
-        "label": "Esempio: Aggiunzione oggetti-codiscreto per categorie",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=1024s"
+        "label": "Il funtore degli oggetti e la categoria codiscreta",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=1024s"
       },
       {
         "stamp": "18:58",
-        "label": "Esempio: Aggiunzione libero-dimenticante per varie categorie di oggetti algebrici",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=1138s"
+        "label": "Costruzioni libere in algebra",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=1138s"
       },
       {
         "stamp": "25:45",
-        "label": "Esempio: Aggiunzione libero-dimenticante tra Cat e Graph",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=1545s"
+        "label": "La categoria libera su un grafo",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=1545s"
       },
       {
         "stamp": "30:08",
-        "label": "Non-esempio: Funtori dimenticante che non hanno aggiunti",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=1808s"
+        "label": "Funtori dimenticanti privi di aggiunti",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=1808s"
       },
       {
         "stamp": "33:28",
-        "label": "Osservazione: Naturalità",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=2008s"
+        "label": "Naturalità della biiezione di aggiunzione",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=2008s"
       },
       {
         "stamp": "37:54",
-        "label": "Lemma: Condizioni equivalenti alla naturalità",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=2274s"
+        "label": "Condizioni equivalenti alla naturalità",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=2274s"
       },
       {
         "stamp": "41:45",
-        "label": "Osservazione/Definizione: (co)unità",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=2505s"
+        "label": "Unità e counità di un’aggiunzione",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=2505s"
       },
       {
         "stamp": "47:45",
-        "label": "Osservazione: Naturalità di unità ",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=2865s"
+        "label": "Naturalità dell’unità",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=2865s"
       },
       {
         "stamp": "50:45",
-        "label": "Osservazione: Proprietà universale della (co)unità",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=3045s"
+        "label": "Proprietà universali dell’unità e della counità",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=3045s"
       },
       {
         "stamp": "56:26",
-        "label": "Proposizione: Definizioni equivalenti di aggiunzione",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=3386s"
+        "label": "Definizioni equivalenti di aggiunzione",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=3386s"
       },
       {
         "stamp": "1:07:25",
-        "label": "Esempio: Equivalenze inducono aggiunzioni",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=4045s"
+        "label": "Come un’equivalenza induce un’aggiunzione",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=4045s"
       },
       {
         "stamp": "1:12:25",
-        "label": "Lemma: Aggiunzioni inducono equivalenze",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=4345s"
+        "label": "Restringere un’aggiunzione a un’equivalenza fra sottocategorie piene",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=4345s"
       },
       {
         "stamp": "1:14:38",
-        "label": "Esempio: Aggiunzioni tra monoidi",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=4478s"
+        "label": "Aggiunzioni fra monoidi",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=4478s"
       },
       {
         "stamp": "1:21:20",
-        "label": "Esempio: Aggiunzioni tra preordini/poset - Immagine diretta/inversa ",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=4880s"
-      },
-      {
-        "stamp": "1:21:20",
-        "label": "Esempio: Aggiunzioni tra preordini/poset - Immagine diretta/inversa",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=4880s"
+        "label": "Immagine diretta e immagine inversa come aggiunti fra poset",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=4880s"
       },
       {
         "stamp": "1:25:28",
-        "label": "Esempio: Nullstellensatz",
-        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=13&t=5128s"
+        "label": "Il Nullstellensatz",
+        "url": "https://www.youtube.com/watch?v=EvPNURtD5HY&t=5128s"
       }
     ],
     "position": 13,
-    "teacher": "Jacopo Emmenegger"
+    "teacher": "Jacopo Emmenegger",
+    "duration": "1:33:52",
+    "chapter_source": "description"
   },
   {
-    "title": " Lezione 14: Proprietà delle aggiunzioni",
+    "title": "Lezione 14: Proprietà delle aggiunzioni",
     "published_at": "2022-02-10T02:06:57Z",
-    "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=14",
+    "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=15",
     "sections": [
-
+      {
+        "stamp": "00:00",
+        "label": "Quattro formulazioni equivalenti di un’aggiunzione",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=0s"
+      },
+      {
+        "stamp": "02:51",
+        "label": "Le proprietà universali dell’unità e della counità",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=171s"
+      },
+      {
+        "stamp": "06:15",
+        "label": "Come si compongono le aggiunzioni",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=375s"
+      },
+      {
+        "stamp": "07:17",
+        "label": "Composizione delle biiezioni di aggiunzione e naturalità",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=437s"
+      },
+      {
+        "stamp": "11:46",
+        "label": "Quando si possono comporre due aggiunzioni?",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=706s"
+      },
+      {
+        "stamp": "13:02",
+        "label": "Unicità degli aggiunti a meno di isomorfismo canonico",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=782s"
+      },
+      {
+        "stamp": "15:21",
+        "label": "Costruzione dell’isomorfismo fra due aggiunti sinistri",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=921s"
+      },
+      {
+        "stamp": "22:44",
+        "label": "Definire una struttura libera tramite un’aggiunzione",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=1364s"
+      },
+      {
+        "stamp": "23:57",
+        "label": "Spazi discreti e proprietà universale dell’unità",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=1437s"
+      },
+      {
+        "stamp": "26:47",
+        "label": "L’anello dei polinomi e gli anelli puntati",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=1607s"
+      },
+      {
+        "stamp": "31:35",
+        "label": "In che senso un oggetto è libero?",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=1895s"
+      },
+      {
+        "stamp": "34:28",
+        "label": "Il caso degli insiemi puntati",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=2068s"
+      },
+      {
+        "stamp": "36:58",
+        "label": "Limiti come aggiunti destri del funtore diagonale",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=2218s"
+      },
+      {
+        "stamp": "38:30",
+        "label": "Coni come trasformazioni naturali",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=2310s"
+      },
+      {
+        "stamp": "44:48",
+        "label": "Dagli oggetti rappresentanti alla costruzione di un funtore",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=2688s"
+      },
+      {
+        "stamp": "51:56",
+        "label": "Colimiti come aggiunti sinistri del diagonale",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=3116s"
+      },
+      {
+        "stamp": "54:08",
+        "label": "Il prodotto binario e le proiezioni come counità",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=3248s"
+      },
+      {
+        "stamp": "59:26",
+        "label": "Coni e coconi universali nelle due aggiunzioni",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=3566s"
+      },
+      {
+        "stamp": "1:01:44",
+        "label": "Pienezza e fedeltà degli aggiunti in termini di unità e counità",
+        "url": "https://www.youtube.com/watch?v=NT7SwvHRSnU&t=3704s"
+      }
     ],
     "position": 14,
-    "teacher": "Jacopo Emmenegger"
+    "teacher": "Jacopo Emmenegger",
+    "duration": "1:05:22",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 15: Aggiunzioni e (co)Limiti",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=vUW-x28FFds&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=16",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Aggiunzioni, limiti e colimiti",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=0s"
+      },
+      {
+        "stamp": "00:29",
+        "label": "Esponenziali, valutazione e proprietà universale",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=29s"
+      },
+      {
+        "stamp": "03:54",
+        "label": "Categorie cartesiane chiuse",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=234s"
+      },
+      {
+        "stamp": "04:39",
+        "label": "Gli esponenziali in Set",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=279s"
+      },
+      {
+        "stamp": "05:39",
+        "label": "Categorie di funtori come esponenziali in Cat",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=339s"
+      },
+      {
+        "stamp": "06:48",
+        "label": "Esponenziali nelle categorie di prefasci",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=408s"
+      },
+      {
+        "stamp": "10:46",
+        "label": "Preordini e algebre di Heyting",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=646s"
+      },
+      {
+        "stamp": "14:51",
+        "label": "L’implicazione nelle algebre di Boole",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=891s"
+      },
+      {
+        "stamp": "15:42",
+        "label": "L’algebra di Heyting degli aperti di uno spazio",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=942s"
+      },
+      {
+        "stamp": "18:27",
+        "label": "Una digressione sulla dualità di Stone",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=1107s"
+      },
+      {
+        "stamp": "21:12",
+        "label": "L’aggiunzione fra prodotto ed esponenziale",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=1272s"
+      },
+      {
+        "stamp": "27:06",
+        "label": "Come varia l’esponenziale al variare dell’esponente?",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=1626s"
+      },
+      {
+        "stamp": "28:41",
+        "label": "Perché Ab non è cartesiana chiusa",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=1721s"
+      },
+      {
+        "stamp": "34:18",
+        "label": "L’aggiunzione tensore–Hom nei gruppi abeliani",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=2058s"
+      },
+      {
+        "stamp": "37:16",
+        "label": "Aggiunzioni fra categorie di diagrammi e funtore diagonale",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=2236s"
+      },
+      {
+        "stamp": "42:52",
+        "label": "Gli aggiunti destri preservano i limiti e i sinistri i colimiti",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=2572s"
+      },
+      {
+        "stamp": "45:28",
+        "label": "Dimostrazione tramite trasposizione dei coni",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=2728s"
+      },
+      {
+        "stamp": "52:11",
+        "label": "Immagini e controimmagini di unioni e intersezioni",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=3131s"
+      },
+      {
+        "stamp": "56:11",
+        "label": "Distributività e leggi delle potenze nelle categorie cartesiane chiuse",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=3371s"
+      },
+      {
+        "stamp": "58:31",
+        "label": "Coprodotti all’esponente",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=3511s"
+      },
+      {
+        "stamp": "1:02:02",
+        "label": "Prodotti tensoriali e somme dirette",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=3722s"
+      },
+      {
+        "stamp": "1:04:15",
+        "label": "Successioni esatte e aggiunzione tensore–Hom",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=3855s"
+      },
+      {
+        "stamp": "1:07:13",
+        "label": "Come escludere l’esistenza di un aggiunto",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=4033s"
+      },
+      {
+        "stamp": "1:07:44",
+        "label": "La topologia discreta, i prodotti infiniti e lo spazio di Cantor",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=4064s"
+      },
+      {
+        "stamp": "1:10:46",
+        "label": "Calcolare limiti e colimiti tramite aggiunti pienamente fedeli",
+        "url": "https://www.youtube.com/watch?v=vUW-x28FFds&t=4246s"
+      }
+    ],
+    "position": 15,
+    "teacher": null,
+    "duration": "1:14:42",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 16: Teorema del Funtore Aggiunto",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=17",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Il teorema del funtore aggiunto di Freyd",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=0s"
+      },
+      {
+        "stamp": "00:46",
+        "label": "Quando un funtore che preserva i limiti ha un aggiunto sinistro?",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=46s"
+      },
+      {
+        "stamp": "01:43",
+        "label": "Trovare un aggiunto come problema di rappresentabilità",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=103s"
+      },
+      {
+        "stamp": "03:27",
+        "label": "La categoria degli elementi e le frecce fra soluzioni",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=207s"
+      },
+      {
+        "stamp": "04:52",
+        "label": "L’esempio del funtore dimenticante da Grp a Set",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=292s"
+      },
+      {
+        "stamp": "06:32",
+        "label": "Un primo tentativo di costruzione mediante un limite",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=392s"
+      },
+      {
+        "stamp": "13:02",
+        "label": "Il problema di taglia nella categoria degli elementi",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=782s"
+      },
+      {
+        "stamp": "14:42",
+        "label": "Ogni categoria piccola e completa è un preordine",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=882s"
+      },
+      {
+        "stamp": "18:09",
+        "label": "Il teorema nel caso dei preordini",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1089s"
+      },
+      {
+        "stamp": "19:29",
+        "label": "Come restringersi a un insieme di soluzioni",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1169s"
+      },
+      {
+        "stamp": "20:17",
+        "label": "La condizione dell’insieme di soluzioni",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1217s"
+      },
+      {
+        "stamp": "22:46",
+        "label": "Famiglie debolmente iniziali",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1366s"
+      },
+      {
+        "stamp": "24:30",
+        "label": "Verifica della condizione per il dimenticante da Grp a Set",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1470s"
+      },
+      {
+        "stamp": "30:44",
+        "label": "Enunciato del teorema generale del funtore aggiunto",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=1844s"
+      },
+      {
+        "stamp": "34:38",
+        "label": "Il lemma di Freyd sull’esistenza di un oggetto iniziale",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=2078s"
+      },
+      {
+        "stamp": "39:17",
+        "label": "Da un oggetto debolmente iniziale a un oggetto iniziale",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=2357s"
+      },
+      {
+        "stamp": "42:46",
+        "label": "Funtorialità della scelta degli oggetti rappresentanti",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=2566s"
+      },
+      {
+        "stamp": "47:17",
+        "label": "Applicazione alla costruzione del gruppo libero",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=2837s"
+      },
+      {
+        "stamp": "54:20",
+        "label": "Perché la condizione dell’insieme di soluzioni è necessaria",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=3260s"
+      },
+      {
+        "stamp": "57:08",
+        "label": "Il criterio di rappresentabilità di Freyd",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=3428s"
+      },
+      {
+        "stamp": "1:01:53",
+        "label": "Il caso delle categorie localmente presentabili",
+        "url": "https://www.youtube.com/watch?v=CClvi3GJm3c&t=3713s"
+      }
+    ],
+    "position": 16,
+    "teacher": null,
+    "duration": "1:06:01",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 17: Monadi",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=18",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Definizione di monade",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=0s"
+      },
+      {
+        "stamp": "05:26",
+        "label": "Unità e moltiplicazione di una monade",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=326s"
+      },
+      {
+        "stamp": "07:21",
+        "label": "La monade delle liste e il monoide libero",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=441s"
+      },
+      {
+        "stamp": "18:45",
+        "label": "Monoidi commutativi liberi",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=1125s"
+      },
+      {
+        "stamp": "22:58",
+        "label": "Azioni di un monoide o di un gruppo e writer monad",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=1378s"
+      },
+      {
+        "stamp": "27:50",
+        "label": "Distribuzioni di probabilità e spazi convessi",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=1670s"
+      },
+      {
+        "stamp": "31:02",
+        "label": "Che cos’è un’algebra per una monade?",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=1862s"
+      },
+      {
+        "stamp": "38:26",
+        "label": "Algebre per le monadi degli esempi precedenti",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=2306s"
+      },
+      {
+        "stamp": "46:12",
+        "label": "Morfismi di algebre",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=2772s"
+      },
+      {
+        "stamp": "49:55",
+        "label": "Esempi di morfismi di algebre",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=2995s"
+      },
+      {
+        "stamp": "53:20",
+        "label": "Algebre libere e morfismi liberi",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=3200s"
+      },
+      {
+        "stamp": "58:31",
+        "label": "Esempi di algebre libere",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=3511s"
+      },
+      {
+        "stamp": "1:01:25",
+        "label": "Quali morfismi tra algebre libere sono liberi?",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=3685s"
+      },
+      {
+        "stamp": "1:03:21",
+        "label": "Pienezza e fedeltà del funtore libero",
+        "url": "https://www.youtube.com/watch?v=nsD5dHPAs64&t=3801s"
+      }
+    ],
+    "position": 17,
+    "teacher": null,
+    "duration": "1:08:27",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 18: Monadi, parte 2",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=19",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo sulla definizione di monade",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=0s"
+      },
+      {
+        "stamp": "00:38",
+        "label": "Una seconda interpretazione delle monadi",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=38s"
+      },
+      {
+        "stamp": "01:56",
+        "label": "La monade dell’insieme delle parti",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=116s"
+      },
+      {
+        "stamp": "11:08",
+        "label": "Esercizio sulle algebre della monade delle parti",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=668s"
+      },
+      {
+        "stamp": "12:52",
+        "label": "La monade di Giry e le distribuzioni di probabilità",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=772s"
+      },
+      {
+        "stamp": "26:25",
+        "label": "Il completamento di Cauchy come monade su Lip",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=1585s"
+      },
+      {
+        "stamp": "37:53",
+        "label": "Monadi idempotenti",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=2273s"
+      },
+      {
+        "stamp": "42:41",
+        "label": "Perché ogni monade su un preordine è idempotente",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=2561s"
+      },
+      {
+        "stamp": "45:27",
+        "label": "Operatori di chiusura in topologia e in algebra lineare",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=2727s"
+      },
+      {
+        "stamp": "48:53",
+        "label": "L’abelianizzazione e un’unità che non è monica",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=2933s"
+      },
+      {
+        "stamp": "51:50",
+        "label": "Algebre per una monade idempotente",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=3110s"
+      },
+      {
+        "stamp": "53:42",
+        "label": "Morfismi di Kleisli",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=3222s"
+      },
+      {
+        "stamp": "55:51",
+        "label": "Esempi di morfismi di Kleisli",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=3351s"
+      },
+      {
+        "stamp": "1:04:31",
+        "label": "Come si compongono i morfismi di Kleisli",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=3871s"
+      },
+      {
+        "stamp": "1:06:22",
+        "label": "Esempi di composizione di Kleisli",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=3982s"
+      },
+      {
+        "stamp": "1:14:35",
+        "label": "Le leggi di categoria per i morfismi di Kleisli",
+        "url": "https://www.youtube.com/watch?v=5oloJIh_MBw&t=4475s"
+      }
+    ],
+    "position": 18,
+    "teacher": null,
+    "duration": "1:16:46",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 19: Monadi e aggiunzioni",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=20",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Monadi e aggiunzioni",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=0s"
+      },
+      {
+        "stamp": "00:49",
+        "label": "Dalla categoria di Kleisli alla categoria delle algebre",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=49s"
+      },
+      {
+        "stamp": "04:32",
+        "label": "Esercizio sulla funtorialità",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=272s"
+      },
+      {
+        "stamp": "04:44",
+        "label": "Il caso della monade delle parti",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=284s"
+      },
+      {
+        "stamp": "06:28",
+        "label": "Esercizio sulla monade di Giry",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=388s"
+      },
+      {
+        "stamp": "07:13",
+        "label": "L’equivalenza con la categoria delle algebre libere",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=433s"
+      },
+      {
+        "stamp": "10:03",
+        "label": "L’aggiunzione di Eilenberg–Moore",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=603s"
+      },
+      {
+        "stamp": "21:27",
+        "label": "Esempi con monoidi e gruppi liberi",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=1287s"
+      },
+      {
+        "stamp": "23:27",
+        "label": "L’aggiunzione di Kleisli",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=1407s"
+      },
+      {
+        "stamp": "28:01",
+        "label": "L’esempio delle distribuzioni e la monade di Giry",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=1681s"
+      },
+      {
+        "stamp": "32:55",
+        "label": "Come un’aggiunzione induce una monade",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=1975s"
+      },
+      {
+        "stamp": "44:35",
+        "label": "I funtori di confronto per Kleisli ed Eilenberg–Moore",
+        "url": "https://www.youtube.com/watch?v=IkHbkSkNkbo&t=2675s"
+      }
+    ],
+    "position": 19,
+    "teacher": null,
+    "duration": "1:00:58",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 20: Monadicità",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=21",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Riconoscere le categorie di Kleisli e di Eilenberg–Moore",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=0s"
+      },
+      {
+        "stamp": "01:25",
+        "label": "Quando il confronto dalla categoria di Kleisli è un’equivalenza?",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=85s"
+      },
+      {
+        "stamp": "04:58",
+        "label": "Definizione di funtore monadico",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=298s"
+      },
+      {
+        "stamp": "06:21",
+        "label": "Il diagramma canonico associato a un’algebra",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=381s"
+      },
+      {
+        "stamp": "08:26",
+        "label": "Interpretare un coequalizzatore come quoziente",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=506s"
+      },
+      {
+        "stamp": "10:47",
+        "label": "Coequalizzatori assoluti e diagrammi spezzati",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=647s"
+      },
+      {
+        "stamp": "13:23",
+        "label": "Perché i coequalizzatori spezzati sono assoluti",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=803s"
+      },
+      {
+        "stamp": "16:37",
+        "label": "Il coequalizzatore spezzato associato a un’algebra",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=997s"
+      },
+      {
+        "stamp": "21:40",
+        "label": "Coppie di frecce spezzate da un funtore",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=1300s"
+      },
+      {
+        "stamp": "23:22",
+        "label": "Che cosa significa creare questi coequalizzatori?",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=1402s"
+      },
+      {
+        "stamp": "26:26",
+        "label": "Il funtore dimenticante dalla categoria delle algebre",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=1586s"
+      },
+      {
+        "stamp": "28:03",
+        "label": "Costruire la struttura di algebra sul coequalizzatore",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=1683s"
+      },
+      {
+        "stamp": "33:03",
+        "label": "Verifica degli assiomi e dei morfismi di algebre",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=1983s"
+      },
+      {
+        "stamp": "38:44",
+        "label": "Verifica della proprietà universale nelle algebre",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=2324s"
+      },
+      {
+        "stamp": "43:37",
+        "label": "Il teorema di monadicità di Beck",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=2617s"
+      },
+      {
+        "stamp": "45:04",
+        "label": "Dimostrazione della condizione sufficiente",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=2704s"
+      },
+      {
+        "stamp": "46:33",
+        "label": "Il quasi-inverso del confronto sulle algebre libere",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=2793s"
+      },
+      {
+        "stamp": "49:03",
+        "label": "Il passaggio alle algebre arbitrarie",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=2943s"
+      },
+      {
+        "stamp": "54:31",
+        "label": "Verifica delle due composizioni",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=3271s"
+      },
+      {
+        "stamp": "58:40",
+        "label": "Perché il dimenticante da Top a Set non è monadico",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=3520s"
+      },
+      {
+        "stamp": "1:02:02",
+        "label": "Esercizio sulla monadicità del dimenticante dai monoidi agli insiemi",
+        "url": "https://www.youtube.com/watch?v=JBtXRB3roU8&t=3722s"
+      }
+    ],
+    "position": 20,
+    "teacher": null,
+    "duration": "1:05:11",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 21: Categorie monoidali",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=22",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Struttura o proprietà?",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=0s"
+      },
+      {
+        "stamp": "01:50",
+        "label": "Categorie monoidali strette, tensore e unità",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=110s"
+      },
+      {
+        "stamp": "12:56",
+        "label": "Esempi da monoidi e monoidi preordinati",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=776s"
+      },
+      {
+        "stamp": "24:32",
+        "label": "La composizione degli endofuntori come tensore",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=1472s"
+      },
+      {
+        "stamp": "26:51",
+        "label": "Funtori polinomiali su Set",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=1611s"
+      },
+      {
+        "stamp": "32:36",
+        "label": "Funtori monoidali stretti",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=1956s"
+      },
+      {
+        "stamp": "36:49",
+        "label": "La categoria monoidale stretta libera su una categoria",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=2209s"
+      },
+      {
+        "stamp": "43:30",
+        "label": "Esercizio sulla verifica dell’aggiunzione",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=2610s"
+      },
+      {
+        "stamp": "44:35",
+        "label": "Categorie monoidali strette simmetriche",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=2675s"
+      },
+      {
+        "stamp": "46:22",
+        "label": "L’esempio di un semireticolo inferiore",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=2782s"
+      },
+      {
+        "stamp": "48:34",
+        "label": "Perché il prodotto cartesiano non è in generale strettamente associativo",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=2914s"
+      },
+      {
+        "stamp": "54:21",
+        "label": "Che rapporto c’è con le monadi?",
+        "url": "https://www.youtube.com/watch?v=Fj2wpQklpSs&t=3261s"
+      }
+    ],
+    "position": 21,
+    "teacher": null,
+    "duration": "1:03:57",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 22: Coerenza per categorie monoidali",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=23",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo sulle categorie monoidali strette",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=0s"
+      },
+      {
+        "stamp": "01:45",
+        "label": "Definizione di categoria monoidale",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=105s"
+      },
+      {
+        "stamp": "14:36",
+        "label": "Categorie monoidali simmetriche",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=876s"
+      },
+      {
+        "stamp": "20:26",
+        "label": "Il caso stretto come caso particolare",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=1226s"
+      },
+      {
+        "stamp": "23:29",
+        "label": "La scelta dei prodotti finiti in una categoria cartesiana",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=1409s"
+      },
+      {
+        "stamp": "36:40",
+        "label": "Esercizio sulla costruzione degli isomorfismi mancanti",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2200s"
+      },
+      {
+        "stamp": "37:24",
+        "label": "Avere prodotti e scegliere prodotti",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2244s"
+      },
+      {
+        "stamp": "40:01",
+        "label": "La struttura monoidale data dai coprodotti finiti",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2401s"
+      },
+      {
+        "stamp": "41:36",
+        "label": "Il prodotto tensoriale di moduli su un anello commutativo",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2496s"
+      },
+      {
+        "stamp": "46:35",
+        "label": "Spazi vettoriali, gruppi abeliani e bimoduli",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2795s"
+      },
+      {
+        "stamp": "48:54",
+        "label": "Più strutture monoidali sui funtori polinomiali",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=2934s"
+      },
+      {
+        "stamp": "55:20",
+        "label": "Struttura algebrica e proprietà universale",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=3320s"
+      },
+      {
+        "stamp": "59:40",
+        "label": "Il problema della coerenza",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=3580s"
+      },
+      {
+        "stamp": "1:02:22",
+        "label": "Il teorema di coerenza e il caso simmetrico",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=3742s"
+      },
+      {
+        "stamp": "1:05:58",
+        "label": "Il controesempio di Isbell in uno scheletro di Set",
+        "url": "https://www.youtube.com/watch?v=SBUXeKf76Fs&t=3958s"
+      }
+    ],
+    "position": 22,
+    "teacher": null,
+    "duration": "1:16:11",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 23: Monoidi in categorie monoidali",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=24",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Introduzione ai monoidi",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=0s"
+      },
+      {
+        "stamp": "01:36",
+        "label": "Riscrivere gli assiomi di monoide in Set",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=96s"
+      },
+      {
+        "stamp": "07:01",
+        "label": "Monoidi in una categoria monoidale, prodotto e unità",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=421s"
+      },
+      {
+        "stamp": "14:11",
+        "label": "Ritrovare i monoidi ordinari in Set",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=851s"
+      },
+      {
+        "stamp": "15:29",
+        "label": "Gruppi interni e ruolo della struttura cartesiana",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=929s"
+      },
+      {
+        "stamp": "24:01",
+        "label": "Suggerimenti di lettura",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=1441s"
+      },
+      {
+        "stamp": "27:41",
+        "label": "Categorie monoidali strette come monoidi in Cat",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=1661s"
+      },
+      {
+        "stamp": "29:21",
+        "label": "Anelli come monoidi in Ab con il prodotto tensoriale",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=1761s"
+      },
+      {
+        "stamp": "31:53",
+        "label": "Monadi come monoidi nella categoria degli endofuntori",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=1913s"
+      },
+      {
+        "stamp": "35:51",
+        "label": "Funtori monoidali lax",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=2151s"
+      },
+      {
+        "stamp": "48:55",
+        "label": "Funtori monoidali forti, stretti e colax",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=2935s"
+      },
+      {
+        "stamp": "52:48",
+        "label": "La categoria delle categorie monoidali",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=3168s"
+      },
+      {
+        "stamp": "55:38",
+        "label": "Morfismi di monoidi in una categoria monoidale",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=3338s"
+      },
+      {
+        "stamp": "59:16",
+        "label": "Perché i funtori monoidali lax preservano i monoidi",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=3556s"
+      },
+      {
+        "stamp": "1:06:01",
+        "label": "Un’applicazione al funtore dimenticante da Ab a Set",
+        "url": "https://www.youtube.com/watch?v=HtDz0Yro3vo&t=3961s"
+      }
+    ],
+    "position": 23,
+    "teacher": null,
+    "duration": "1:11:12",
+    "chapter_source": "description"
+  },
+  {
+    "title": "Lezione 24: Estensioni di Yoneda",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=25",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "La proprietà universale della categoria dei prefasci",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=0s"
+      },
+      {
+        "stamp": "02:24",
+        "label": "Il caso degli insiemi parzialmente ordinati (poset)",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=144s"
+      },
+      {
+        "stamp": "04:25",
+        "label": "Prefasci a valori nell’ordine a due elementi",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=265s"
+      },
+      {
+        "stamp": "05:55",
+        "label": "I rappresentabili come segmenti iniziali principali",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=355s"
+      },
+      {
+        "stamp": "07:39",
+        "label": "Supremi arbitrari e colimiti calcolati punto per punto",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=459s"
+      },
+      {
+        "stamp": "10:55",
+        "label": "Estendere una funzione monotona preservando i supremi",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=655s"
+      },
+      {
+        "stamp": "14:34",
+        "label": "Costruzione dell’estensione tramite un supremo",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=874s"
+      },
+      {
+        "stamp": "16:36",
+        "label": "Perché l’estensione preserva i supremi",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=996s"
+      },
+      {
+        "stamp": "18:49",
+        "label": "Dai poset alle categorie piccole",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1129s"
+      },
+      {
+        "stamp": "22:10",
+        "label": "Il ruolo dell’ordine a due elementi nell’esempio iniziale",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1330s"
+      },
+      {
+        "stamp": "25:42",
+        "label": "Introduzione alle estensioni di Kan",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1542s"
+      },
+      {
+        "stamp": "27:36",
+        "label": "Il funtore di precomposizione",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1656s"
+      },
+      {
+        "stamp": "28:57",
+        "label": "Estensioni di Kan sinistre e destre",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1737s"
+      },
+      {
+        "stamp": "31:40",
+        "label": "L’estensione sinistra come aggiunto della precomposizione",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=1900s"
+      },
+      {
+        "stamp": "33:26",
+        "label": "La proprietà universale in termini di trasformazioni naturali",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=2006s"
+      },
+      {
+        "stamp": "37:49",
+        "label": "Calcolo puntuale di un’estensione come colimite",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=2269s"
+      },
+      {
+        "stamp": "40:07",
+        "label": "Estendere un funtore lungo l’immersione di Yoneda",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=2407s"
+      },
+      {
+        "stamp": "42:59",
+        "label": "Le due aggiunzioni da dimostrare",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=2579s"
+      },
+      {
+        "stamp": "47:38",
+        "label": "Quali ipotesi di cocompletezza servono?",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=2858s"
+      },
+      {
+        "stamp": "50:41",
+        "label": "Costruzione dell’estensione sui prefasci",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3041s"
+      },
+      {
+        "stamp": "52:17",
+        "label": "La categoria degli elementi di un prefascio",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3137s"
+      },
+      {
+        "stamp": "54:21",
+        "label": "La formula per l’estensione sugli oggetti",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3261s"
+      },
+      {
+        "stamp": "58:08",
+        "label": "Perché sui rappresentabili si ritrova il funtore di partenza",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3488s"
+      },
+      {
+        "stamp": "1:00:20",
+        "label": "La categoria degli elementi di un rappresentabile è una slice",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3620s"
+      },
+      {
+        "stamp": "1:01:01",
+        "label": "Calcolare un colimite usando l’oggetto terminale degli indici",
+        "url": "https://www.youtube.com/watch?v=BnWBSzmIclQ&t=3661s"
+      }
+    ],
+    "position": 24,
+    "teacher": null,
+    "duration": "1:03:30",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 25: Estensioni di Yoneda II",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=26",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "Richiamo sull’estensione di Kan lungo Yoneda",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=0s"
+      },
+      {
+        "stamp": "02:30",
+        "label": "Restrizione di una trasformazione naturale ai rappresentabili",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=150s"
+      },
+      {
+        "stamp": "04:54",
+        "label": "Come estendere una trasformazione naturale dai rappresentabili",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=294s"
+      },
+      {
+        "stamp": "06:40",
+        "label": "Dalle componenti di una trasformazione naturale ai coconi",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=400s"
+      },
+      {
+        "stamp": "09:00",
+        "label": "Rileggere la categoria degli elementi con il lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=540s"
+      },
+      {
+        "stamp": "12:19",
+        "label": "Costruzione del cocono su un prefascio fissato",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=739s"
+      },
+      {
+        "stamp": "14:39",
+        "label": "Verifica della compatibilità con le frecce",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=879s"
+      },
+      {
+        "stamp": "16:41",
+        "label": "Dal cocono alla componente dell’estensione",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1001s"
+      },
+      {
+        "stamp": "17:22",
+        "label": "Come agisce l’estensione di Kan sui morfismi?",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1042s"
+      },
+      {
+        "stamp": "18:15",
+        "label": "Il funtore indotto fra le categorie degli elementi",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1095s"
+      },
+      {
+        "stamp": "22:19",
+        "label": "Naturalità e verifica delle due corrispondenze inverse",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1339s"
+      },
+      {
+        "stamp": "24:13",
+        "label": "L’aggiunzione fra estensione e restrizione lungo Yoneda",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1453s"
+      },
+      {
+        "stamp": "26:24",
+        "label": "Perché l’estensione è cocontinua?",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1584s"
+      },
+      {
+        "stamp": "28:34",
+        "label": "Il nervo di un funtore",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1714s"
+      },
+      {
+        "stamp": "29:27",
+        "label": "Costruzione del nervo mediante la chiusura cartesiana di Cat",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1767s"
+      },
+      {
+        "stamp": "31:07",
+        "label": "L’aggiunzione fra estensione e nervo",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1867s"
+      },
+      {
+        "stamp": "32:30",
+        "label": "Dai coconi alle trasformazioni naturali verso il nervo",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=1950s"
+      },
+      {
+        "stamp": "36:28",
+        "label": "Verifica della naturalità",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=2188s"
+      },
+      {
+        "stamp": "40:01",
+        "label": "Costruzione inversa con il lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=2401s"
+      },
+      {
+        "stamp": "43:19",
+        "label": "Esercizi per concludere la dimostrazione",
+        "url": "https://www.youtube.com/watch?v=umDZn5R3xdw&t=2599s"
+      }
+    ],
+    "position": 25,
+    "teacher": null,
+    "duration": "44:58",
+    "chapter_source": "captions"
+  },
+  {
+    "title": "Lezione 26: Colimiti di rappresentabili",
+    "published_at": null,
+    "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm&index=27",
+    "sections": [
+      {
+        "stamp": "00:00",
+        "label": "La categoria dei prefasci come cocompletamento libero",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=0s"
+      },
+      {
+        "stamp": "02:14",
+        "label": "L’analogia con il completamento dei razionali",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=134s"
+      },
+      {
+        "stamp": "05:33",
+        "label": "Dai limiti di successioni di Cauchy ai colimiti di rappresentabili",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=333s"
+      },
+      {
+        "stamp": "06:23",
+        "label": "Enunciato del teorema di densità",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=383s"
+      },
+      {
+        "stamp": "08:42",
+        "label": "Quali rappresentabili scegliere per ricostruire un prefascio?",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=522s"
+      },
+      {
+        "stamp": "09:57",
+        "label": "La categoria degli elementi e il funtore dimenticante",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=597s"
+      },
+      {
+        "stamp": "11:24",
+        "label": "Il diagramma canonico dei rappresentabili",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=684s"
+      },
+      {
+        "stamp": "12:45",
+        "label": "Costruzione del cocono tramite il lemma di Yoneda",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=765s"
+      },
+      {
+        "stamp": "15:16",
+        "label": "Compatibilità con i morfismi della categoria degli elementi",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=916s"
+      },
+      {
+        "stamp": "17:01",
+        "label": "Dimostrazione della proprietà universale del colimite",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1021s"
+      },
+      {
+        "stamp": "19:46",
+        "label": "Come costruire la trasformazione naturale indotta",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1186s"
+      },
+      {
+        "stamp": "23:08",
+        "label": "Verifica della naturalità",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1388s"
+      },
+      {
+        "stamp": "26:14",
+        "label": "Ricostruire un prefascio dalla sua categoria degli elementi",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1574s"
+      },
+      {
+        "stamp": "29:45",
+        "label": "Come i rappresentabili determinano i funtori cocontinui",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1785s"
+      },
+      {
+        "stamp": "32:37",
+        "label": "Che cos’è un funtore denso?",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=1957s"
+      },
+      {
+        "stamp": "34:07",
+        "label": "L’estensione di Kan di un funtore lungo se stesso",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2047s"
+      },
+      {
+        "stamp": "36:04",
+        "label": "La comonade di densità",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2164s"
+      },
+      {
+        "stamp": "37:06",
+        "label": "Densità dell’immersione di Yoneda",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2226s"
+      },
+      {
+        "stamp": "39:33",
+        "label": "La proprietà universale dell’identità come estensione di Kan",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2373s"
+      },
+      {
+        "stamp": "41:45",
+        "label": "Restrizione di una trasformazione naturale ai rappresentabili",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2505s"
+      },
+      {
+        "stamp": "43:05",
+        "label": "Estensione di una trasformazione naturale a tutti i prefasci",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2585s"
+      },
+      {
+        "stamp": "47:00",
+        "label": "Dal colimite delle immagini all’immagine del colimite",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2820s"
+      },
+      {
+        "stamp": "49:34",
+        "label": "Verifica della naturalità dell’estensione",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=2974s"
+      },
+      {
+        "stamp": "51:20",
+        "label": "Tre formulazioni della densità di Yoneda",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3080s"
+      },
+      {
+        "stamp": "53:23",
+        "label": "Prefasci e fibrazioni discrete",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3203s"
+      },
+      {
+        "stamp": "55:44",
+        "label": "Completamenti rispetto a classi di colimiti",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3344s"
+      },
+      {
+        "stamp": "57:32",
+        "label": "Il linguaggio delle 2-categorie",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3452s"
+      },
+      {
+        "stamp": "1:00:12",
+        "label": "Teoria formale delle categorie",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3612s"
+      },
+      {
+        "stamp": "1:01:21",
+        "label": "Conclusione del corso",
+        "url": "https://www.youtube.com/watch?v=M2LgD00oWO4&t=3681s"
+      }
+    ],
+    "position": 26,
+    "teacher": null,
+    "duration": "1:02:40",
+    "chapter_source": "captions"
   }
 ]
