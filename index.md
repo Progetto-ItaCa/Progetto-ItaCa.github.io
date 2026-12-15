@@ -8,7 +8,7 @@ elephant: true
 </div>
 
 <div id="itaca-story" markdown="1">
-<p tabindex="-1"><span id="itaca-line"><strong>ItaCa</strong> <span>is</span> <span>the</span> <span>community</span> <span>of</span> <span><strong>Ita</strong>lian</span> <span><strong>Ca</strong>tegory theorists.</span></span> <span id="itaca-next">Our name also alludes to the island to which Odysseus strove so hard to return.</span></p>
+<p tabindex="-1"><span id="itaca-line"><strong>ItaCa</strong> <span>is</span> <span>the</span> <span><strong>Ita</strong>lian</span> <span>community</span> <span>of</span> <span><strong>Ca</strong>tegory theorists.</span></span> <span id="itaca-next">Our name also alludes to the island to which Odysseus strove so hard to return.</span></p>
 
 During the [Category Theory 2019](http://conferences.inf.ed.ac.uk/ct2019/) conference in Scotland, it became clear just how many Italians are part of the category theory community. Some of us proposed creating an official network in which we could grow together. **ItaCa** was born from this idea: a group of mathematicians scattered across the world, united by a shared love for category theory and their Italian background. Despite its origins, the community we aim to build is as open and inclusive as possible. The island of **ItaCa** is open to mathematicians of all kinds, regardless of nationality or background.
 
