@@ -22,17 +22,10 @@ Con questo corso abbiamo voluto offrire quell'occasione, mettendo a frutto la va
 
 {% include course-index.html %}
 
----
-
-Grazie a
-
-- Greta Coraglia
-- Jacopo Emmenegger
-- Enrico Ghiorzi
-- Francesca Guffanti
-- Fosco Loregian
-- Beppe Metere
-- Daniele Palombi
-- Paolo Perrone
-
-e l'intera comunità di ItaCa che ha reso questo possibile!
+<p class="course-note-credits">
+  Grazie a Greta&nbsp;Coraglia, Jacopo&nbsp;Emmenegger,
+  Enrico&nbsp;Ghiorzi, Francesca&nbsp;Guffanti,
+  Fosco&nbsp;Loregian, Beppe&nbsp;Metere,
+  Daniele&nbsp;Palombi, Paolo&nbsp;Perrone,
+  e a tutta la comunità di ItaCa per aver reso possibile questo corso!
+</p>
