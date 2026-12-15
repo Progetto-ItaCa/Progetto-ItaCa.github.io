@@ -1,4 +1,4 @@
-.book-intro {
+.teaching-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 22vw, 6rem);
   align-items: center;
@@ -7,7 +7,7 @@
   text-align: left;
 }
 
-.book-intro h1 {
+.teaching-intro h1 {
   grid-column: 1 / -1;
   margin: 0;
   font-size: clamp(1.5rem, 7.25vw, 2rem);
@@ -15,12 +15,12 @@
   text-wrap: balance;
 }
 
-.book-intro p {
+.teaching-intro p {
   margin: 0;
   text-wrap: pretty;
 }
 
-.book-hint {
+.teaching-intro small {
   display: block;
   margin-top: .6rem;
   color: #654538;
@@ -30,29 +30,29 @@
   text-wrap: balance;
 }
 
-.book-intro .book-cover {
+.teaching-intro > a {
   display: block;
   color: #97492c;
   outline-offset: 4px;
 }
 
-.book-cover svg {
+.teaching-intro > a svg {
   display: block;
   width: 100%;
   height: auto;
   pointer-events: none;
 }
 
-.book-cover:is(:hover, :focus-visible) {
+.teaching-intro > a:is(:hover, :focus-visible) {
   color: #70331f;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .book-cover svg {
+  .teaching-intro > a svg {
     transition: transform .18s ease, color .18s ease;
   }
 
-  .book-cover:is(:hover, :focus-visible) svg {
+  .teaching-intro > a:is(:hover, :focus-visible) svg {
     transform: translateY(-2px) rotate(-4deg);
   }
 }

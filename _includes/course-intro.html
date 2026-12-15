@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="{{ '/assets/css/teaching-intro.css' | relative_url }}">
+<div class="teaching-intro course-intro" lang="{{ include.lang }}">
+  {%- if include.lang == "en" %}
+    {%- assign playlist_label = "Open the course playlist on YouTube" %}
+    <h1 id="a-course-in-category-theory">A course in category theory</h1>
+    <p>
+      Between October 2021 and June 2022, ItaCa organised a course in category
+      theory taught entirely in Italian. All <a href="course.html#programma" hreflang="it">26 lectures</a>
+      are freely available on YouTube.
+      <small>Click the Trojan horse to open the full playlist.</small>
+    </p>
+  {%- else %}
+    {%- assign playlist_label = "Apri la playlist del corso su YouTube" %}
+    <h1 id="corso-di-teoria-delle-categorie">Corso di teoria delle categorie</h1>
+    <p>
+      Tra ottobre 2021 e giugno 2022, ItaCa ha organizzato un corso di teoria
+      delle categorie in italiano. Le <a href="#programma">26 lezioni</a>
+      sono liberamente disponibili su YouTube.
+      <small>Clicca sul cavallo di Troia per aprire la playlist.</small>
+    </p>
+  {%- endif %}
+  <a class="course-horse"
+     href="https://www.youtube.com/playlist?list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm"
+     target="_blank" rel="noopener"
+     aria-label="{{ playlist_label }}" title="{{ playlist_label }}">
+    <svg viewBox="-2 -2 120 118" width="120" height="118" fill="currentColor"
+         aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      {% include itaca-horse.html cutout="#fce8ad" -%}
+    </svg>
+  </a>
+</div>

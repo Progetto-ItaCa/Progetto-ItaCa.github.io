@@ -4,9 +4,7 @@ title: Corso
 
 <div style="text-align: right"><a href="course-eng.html">EN</a>/IT</div>
 
-# Corso di teoria delle categorie
-
-Tra ottobre 2021 e giugno 2022, ItaCa ha organizzato un corso di teoria delle categorie in italiano. Le 26 lezioni sono liberamente disponibili su [YouTube](https://www.youtube.com/playlist?list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm).
+{% include course-intro.html lang="it" %}
 
 ## A chi si rivolge il corso?
 
