@@ -117,3 +117,31 @@
   .course-lesson details a { column-gap: .65rem; }
   .course-lesson .course-note { margin-left: var(--number); }
 }
+
+.course-field input:focus {
+  outline: 2px solid transparent;
+  border-color: #97492c;
+  box-shadow: inset 0 0 0 1px #97492c;
+  background-color: rgba(255,255,255,.55);
+}
+
+.course-video {
+  grid-template-columns: var(--number) minmax(0, 1fr) auto;
+}
+
+.course-teacher {
+  margin-inline: 1rem .5rem;
+  font-size: .88rem;
+  color: #654538;
+}
+
+@media (max-width: 40rem) {
+  .course-video {
+    grid-template-columns: var(--number) minmax(0, 1fr);
+  }
+
+  .course-teacher {
+    grid-column: 2;
+    margin: 0;
+  }
+}
