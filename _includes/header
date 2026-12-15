@@ -31,7 +31,12 @@
             {%- endfor %}
           </div>
         {%- else %}
-          <a href="{{ item.url | relative_url }}" class="nav-link">
+          {%- assign nav_url = item.url %}
+          {%- if item.collection %}
+            {%- assign newest = site[item.collection] | sort: 'url' | last %}
+            {%- assign nav_url = newest.url %}
+          {%- endif %}
+          <a href="{{ nav_url | relative_url }}" class="nav-link">
             {{ item.label }}
           </a>
         {%- endif %}

@@ -6,11 +6,7 @@
     - label: Previous
       url: /pages/workshop.html
 - label: Fest
-  dropdown: 
-    - label: 2026
-      url: /fests/fest26.html 
-    - label: Previous
-      url: /pages/fest.html 
+  collection: fests
 - label: Teaching 
   dropdown: 
     - label: Course

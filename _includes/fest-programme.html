@@ -1,0 +1,75 @@
+{% comment %}Initial view for the static page. The browser checks today's date in Italy again on load.{% endcomment %}
+{% assign built = site.time | date: "%Y-%m-%d" %}
+{% assign featured = page.data | last %}
+{% for day in page.data %}
+  {% assign session_date = day.date | date: "%Y-%m-%d" %}
+  {% if session_date >= built %}
+    {% assign featured = day %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
+<div class="fest-bar">
+  <nav aria-label="Programme by month">
+    {% for day in page.data %}
+      <a href="#{{ day.id }}" aria-label="{{ day.date | date: '%A, %-d %B' }}" aria-controls="{{ day.id }}">
+        <span class="fest-long">{{ day.date | date: "%B" }}</span>
+        <span class="fest-short">{{ day.date | date: "%b" }}</span>
+      </a>
+    {% endfor %}
+  </nav>
+  <a class="fest-all" href="{{ '/pages/fest.html' | relative_url }}" aria-label="All talks">
+    <svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>
+    <span>All talks</span>
+  </a>
+</div>
+
+{% for day in page.data %}
+  {% comment %}Italian daytime sessions use CEST from the last Sunday in March
+  until the last Sunday in October. The build host may use another time zone.{% endcomment %}
+  {% assign month = day.date | date: "%m" | plus: 0 %}
+  {% assign weekday = day.date | date: "%w" | plus: 0 %}
+  {% assign sunday = day.date | date: "%d" | minus: weekday %}
+  {% assign zone = "CET" %}
+  {% if month > 3 and month < 10 %}
+    {% assign zone = "CEST" %}
+  {% elsif month == 3 and sunday >= 25 %}
+    {% assign zone = "CEST" %}
+  {% elsif month == 10 and sunday < 25 %}
+    {% assign zone = "CEST" %}
+  {% endif %}
+
+  <section class="fest-day" id="{{ day.id }}"{% if day.id == featured.id %} data-featured{% endif %}>
+    <div class="fest-date">
+      <h2>
+        <time datetime="{{ day.date | date: '%Y-%m-%d' }}">{{ day.date | date: "%A, %-d %B" }}</time>
+        {% if day.label %}<small> · {{ day.label | escape }}</small>{% endif %}
+      </h2>
+      <p>Times are {{ zone }}</p>
+    </div>
+
+    {% for slot in day.slots %}
+      {% if slot.talk %}
+        {% include fest-talk.html slot=slot day=day edition=page %}
+      {% elsif slot.cancelled %}
+        <p class="fest-cancelled" id="{{ slot.id }}">
+          <time>{{ slot.time }}</time>
+          <em>{{ slot.cancelled | escape }} · Talk cancelled</em>
+        </p>
+      {% elsif slot.msg %}
+        {% assign message = slot.msg | downcase %}
+        {% unless message contains 'question' %}
+          <p class="fest-discussion">
+            {% if message == 'free chat' %}Open discussion{% else %}{{ slot.msg | escape }}{% endif %}
+            at {{ slot.time }}
+          </p>
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  </section>
+{% endfor %}
+
+{% assign credits = content | strip %}
+{% if credits != empty %}
+  <div class="fest-credits">{{ credits }}</div>
+{% endif %}

@@ -214,7 +214,7 @@ data:
         talk:
           id: vanbelle
           title: Algebras of the Giry monad
-          abstract: <a href="../Abstract-RubenVanBelle.pdf">pdf</a>
+          abstract_pdf: /Abstract-RubenVanBelle.pdf
           speaker:
             name: R. Van Belle
             fullname: Ruben Van Belle 
@@ -331,7 +331,7 @@ data:
           speaker: 
             name: U. Tarantino 
             fullname: Umberto Tarantino 
-            home: utarantino.github.io
+            home: https://utarantino.github.io/
             affiliation: IRIF, Université Paris Cité
           youtube: https://youtu.be/Cflcf0VpsCE?si=gdtNqBHjPYZ4Qxdy
           slides: 

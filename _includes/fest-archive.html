@@ -1,0 +1,30 @@
+<form class="fest-filter" role="search" hidden>
+  <label class="fest-query">
+    <svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>
+    <input type="search" name="q" aria-label="Search all talks" placeholder="Search speakers, titles and abstracts">
+  </label>
+  <div class="fest-options">
+    <select name="year" aria-label="Filter by year">
+      <option value="">All years</option>
+      {% for edition in editions %}
+        {% assign year = edition.data.first.date | date: "%Y" %}
+        <option value="{{ year }}" data-url="{{ edition.url | relative_url }}">{{ year }}</option>
+      {% endfor %}
+    </select>
+    <label><input type="checkbox" name="video"> Recordings only</label>
+    <output aria-live="polite"></output>
+  </div>
+</form>
+<p class="fest-empty" hidden>No talks match this search. <button type="button">Clear filters</button></p>
+
+<div class="fest-results">
+  {% for edition in editions %}
+    {% for day in edition.data reversed %}
+      {% for slot in day.slots %}
+        {% if slot.talk %}
+          {% include fest-talk.html slot=slot day=day edition=edition %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endfor %}
+</div>

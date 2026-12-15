@@ -1,95 +1,67 @@
 ---
-layout: default 
+layout: default
 ---
+{% assign editions = site.fests | sort: 'url' | reverse %}
+{% assign latest = editions | first %}
+<link rel="stylesheet" href="{{ '/assets/css/fest.css' | relative_url }}">
+<script defer src="{{ '/assets/js/fest.js' | relative_url }}"></script>
 
-{%- if page.data %} 
+<div class="fest" id="fest">
+  <header class="fest-intro">
+    <svg class="fest-bunting" viewBox="0 0 160 66" width="160" height="66" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <path d="M1 0Q80 66 159 0" fill="none" stroke="#351e24" stroke-width="2.1" stroke-linecap="round"/>
+      <g fill="#97492c">
+        <path d="M-10 0H10L0 23Z" transform="translate(22 15.2) rotate(31)"/>
+        <path d="M-10 0H10V22L0 16L-10 22Z" transform="translate(50 28.1) rotate(17)" fill="#351e24"/>
+        <path d="M69 32.3Q80 33.6 91 32.3L80 59Z"/>
+        <path d="M-10 0H10V22L0 16L-10 22Z" transform="translate(110 28.1) rotate(-17)" fill="#351e24"/>
+        <path d="M-10 0H10L0 23Z" transform="translate(138 15.2) rotate(-31)"/>
+      </g>
+    </svg>
 
-{%- assign slides_url = '/assets/slides/' -%} 
+    {% if page.fest_archive %}
+      <h1>ItaCa Fest <span>Archive</span></h1>
+      <a class="fest-back" href="{{ latest.url | relative_url }}">
+        <span aria-hidden="true">←</span> {{ latest.data.first.date | date: "%Y" }} programme
+      </a>
+    {% else %}
+      <div class="fest-heading">
+        <h1>ItaCa Fest<span class="fest-sr"> {{ page.data.first.date | date: "%Y" }}</span></h1>
+        <details class="fest-years">
+          <summary>
+            <span class="fest-sr">Choose an edition, current year </span>
+            {{ page.data.first.date | date: "%Y" }}
+          </summary>
+          <nav aria-label="Fest editions">
+            {% for edition in editions %}
+              <a href="{{ edition.url | relative_url }}"{% if page.url == edition.url %} aria-current="page"{% endif %}>
+                {{ edition.data.first.date | date: "%Y" }}
+              </a>
+            {% endfor %}
+          </nav>
+        </details>
+      </div>
+      <p>
+        An online seminar series in category theory.
+        {% if page.zoom and page.zoom != empty %}
+          <a class="fest-zoom" href="{{ page.zoom | escape }}" target="_blank" rel="noopener">
+            Join on Zoom
+            <svg aria-hidden="true" viewBox="0 0 16 16" width="13" height="13">
+              <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </a>
+        {% endif %}
+      </p>
+    {% endif %}
+  </header>
 
-<h1> {{ page.title }} </h1> 
-
-<p> ItaCa Fest is an online webinar aimed to gather the community of ItaCa.</p> 
-
-<p> The seminar will be live on <a href="https://zoom.us" target="_blank">Zoom</a> at
-<a href="{{ page.zoom  | escape_url }}">this link</a>. The times are in the Italian timezone (CET or CEST).
-</p> 
-
-<p> Here the list of seminars 
-  <ul>
-  {%- for day in page.data %}
-    <li> <a href="#{{ day.id }}"> {{ day.date }} </a> </li> 
-  {% endfor -%}
-  </ul>
-</p>
-
-<br> 
-
-{% for day in page.data %} 
-
-<br> 
-
-<div id="{{ day.id }}"></div> 
-<h2> {{ day.date }} </h2> 
-
-<a name="fest4"></a>
-<center>
-<table>
-  <thead>
-    <tr>
-      <th>Time</th>
-      <th>Speaker</th>
-      <th>Affiliation</th>
-      <th>Talk</th>
-      <th>Material</th>
-    </tr>
-  </thead>
-  <tbody>
-{% for slot in day.slots %}
-  {% if slot.talk %} 
-    <tr style="background-color:#fbe49d	">
-      <td>{{ slot.time }}</td>
-      <td>
-        {%- if slot.talk.speaker.home -%} <a href="{{ slot.talk.speaker.home | escape_url }}" target="_blank"> {%- endif -%}
-          <strong> {{ slot.talk.speaker.name }} </strong>
-        {%- if slot.talk.speaker.hom -%} </a> {%- endif -%}
-      </td>
-      <td> {{ slot.talk.speaker.affiliation }} </td>
-      <td> <a href="#{{ slot.talk.id }}"> <b>{{ slot.talk.title }} </b> </a> </td>
-      <td>
-        {%- if slot.talk.slides -%} <a href="{{ slot.talk.slides | prepend: slides_url | relative_url  }}">▤</a> {%- endif -%} 
-        {%- if slot.talk.youtube -%} <a href="{{ slot.talk.youtube | escape_url }}" target="_blank">▶</a> {%- endif -%} 
-      </td>
-    </tr>
-  {% else %} 
-    <tr>
-      <td>{{ slot.time }}</td>
-      <td colspan="4">{{ slot.msg }}</td>
-    </tr>
+  {% if page.fest_archive %}
+    {% include fest-archive.html %}
+    <nav class="fest-end" aria-label="Fest shortcuts">
+      <a href="#fest"><span aria-hidden="true">↑</span> Back to search</a>
+      <a class="fest-back" href="{{ latest.url | relative_url }}">{{ latest.data.first.date | date: "%Y" }} programme</a>
+    </nav>
+  {% else %}
+    {% include fest-programme.html %}
   {% endif %}
-{% endfor %} 
-  </tbody>
-</table>
-</center>
-
-{% for slot in day.slots %} 
-  {% if slot.talk %} 
-<div id="{{ slot.talk.id }}"></div>
-<h3> {{ slot.talk.speaker.fullname }} </h3> 
-<h4> {{ slot.talk.title }} </h4> 
-
-<p> {{ slot.talk.abstract | newline_to_br }} </p> 
-{% endif %} 
-
-{% endfor %} 
-
-{% endfor %} 
-
-{%- else %}
-
-{{ content }}
-
-{%- endif %} 
-
-
-
-
+</div>

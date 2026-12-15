@@ -1,0 +1,318 @@
+/* Only loaded by the Fest layout. Keep the months sticky below the site menu. */
+html, body { overflow-x: clip; }
+
+.fest {
+  --ink: #351e24;
+  --clay: #97492c;
+  --muted: #6b493d;
+  --paper: #fce8ad;
+  --body: "Open Sans", sans-serif;
+  --head: Montserrat, sans-serif;
+  --indent: 5.1rem;
+  color: var(--ink);
+  text-align: left;
+  padding-bottom: 2rem;
+  scroll-margin-top: 6rem;
+}
+
+.fest [hidden] { display: none; }
+.fest :where(h1, h2, h3, p) { margin: 0; }
+.fest a { text-decoration: none; }
+.fest a:hover, .fest summary:hover, .fest button:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.fest a:focus:not(:focus-visible) { outline: none; }
+.fest :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.fest-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fest summary { cursor: pointer; list-style: none; width: fit-content; }
+.fest summary::-webkit-details-marker { display: none; }
+.fest summary::after {
+  content: "";
+  width: .43em;
+  height: .43em;
+  border: solid currentColor;
+  border-width: 0 .14em .14em 0;
+  transform: translateY(-.1em) rotate(45deg);
+}
+.fest details[open] > summary::after { transform: translateY(.1em) rotate(225deg); }
+
+/* The year belongs to the heading. The pennants hang from the header rule. */
+.fest-intro { position: relative; padding-top: 1.55rem; margin-bottom: 1.15rem; }
+.fest-bunting {
+  position: absolute;
+  top: -.5px;
+  right: .8rem;
+  width: clamp(6.6rem, 20vw, 10rem);
+  height: auto;
+  pointer-events: none;
+}
+.fest h1, .fest-years summary {
+  font-size: clamp(1.7rem, 5vw, 2rem);
+  line-height: 1.2;
+}
+.fest-heading { display: flex; align-items: baseline; gap: .68rem; flex-wrap: wrap; }
+.fest h1 span, .fest-years summary { color: var(--clay); }
+.fest-years { position: relative; z-index: 3; }
+.fest-years summary { font-weight: bold; display: flex; align-items: center; gap: .3em; padding-right: .18em; }
+.fest-years summary::after { width: .28em; height: .28em; border-width: 0 .075em .075em 0; }
+.fest-years nav {
+  position: absolute;
+  inset: calc(100% + .4rem) 0 auto;
+  min-width: 5rem;
+  max-height: 55vh;
+  overflow-y: auto;
+  padding: .25rem 0;
+  background: var(--paper);
+  box-shadow: 0 3px 12px #351e2426;
+}
+.fest-years a { display: block; padding: .38rem .9rem; }
+.fest-years a[aria-current], .fest-years a:hover { color: var(--ink); background: #351e240c; }
+.fest-years a:focus-visible { outline-offset: -3px; }
+.fest-intro p { margin-top: .62rem; font-size: 1.02rem; line-height: 1.5; color: #432e2b; }
+.fest-zoom {
+  display: inline-block;
+  margin-left: .65rem;
+  white-space: nowrap;
+  font-size: .95rem;
+}
+.fest-zoom svg { vertical-align: -.04em; }
+
+/* Programme navigation */
+.fest-bar, .fest-end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+.fest-bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  border-bottom: var(--thin-rule);
+}
+.fest-bar nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 1.8rem); }
+.fest-bar a, .fest-back, .fest-end a {
+  display: inline-flex;
+  align-items: center;
+  gap: .43rem;
+  min-height: 2.95rem;
+  color: var(--clay);
+  font: 400 .88rem/1.3 var(--head);
+}
+.fest-bar nav a { position: relative; font-weight: 600; }
+.fest-bar a[aria-current] { color: var(--ink); text-decoration: none; }
+.fest-bar a[aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 2px;
+  background: currentColor;
+}
+.fest-short { display: none; }
+.fest-all { white-space: nowrap; }
+.fest-all svg, .fest-query svg, .fest-slides svg {
+  width: 1.2em;
+  height: 1.2em;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.fest-end { margin-top: 2.25rem; padding-top: .45rem; border-top: var(--thin-rule); }
+.fest-end span, .fest-back span { font-size: 1.1rem; }
+
+/* Sessions and talks */
+.fest-day { padding-top: 2rem; scroll-margin-top: 3rem; }
+/* Before the script runs, prefer a linked session over the build-time choice.
+   This also keeps the month links usable when JavaScript is disabled. */
+@supports selector(:has(:target)) {
+  .fest:not([data-ready]):has(.fest-day:target, .fest-day :target) .fest-day:not(:target):not(:has(:target)),
+  .fest:not([data-ready]):not(:has(.fest-day:target, .fest-day :target)) .fest-day:not([data-featured]) {
+    display: none;
+  }
+}
+.fest-date, .fest-who { display: flex; align-items: baseline; flex-wrap: wrap; }
+.fest-date { justify-content: space-between; gap: .25rem .75rem; }
+.fest-date h2 { font-size: clamp(1.24rem, 3.8vw, 1.44rem); line-height: 1.3; }
+.fest-date p { font: 400 .86rem/1.5 var(--body); color: var(--muted); }
+.fest-talk, .fest-cancelled {
+  display: grid;
+  grid-template-columns: var(--indent) minmax(0, 1fr);
+  align-items: baseline;
+  margin-top: 1.48rem;
+  scroll-margin-top: 4.25rem;
+}
+.fest-anchor { display: block; scroll-margin-top: 4.25rem; }
+.fest-time, .fest-cancelled time {
+  color: var(--clay);
+  font: 400 1rem/1.55 var(--head);
+  font-variant-numeric: tabular-nums;
+}
+.fest-text { overflow-wrap: anywhere; min-width: 0; }
+.fest-who { gap: .15rem .62rem; }
+.fest-speaker { font: 600 1.08rem/1.45 var(--head); }
+.fest-who a { color: inherit; }
+.fest-affiliation { font: 400 .905rem/1.4 var(--body); color: var(--muted); }
+.fest-affiliation::before { content: "·"; margin-right: .62rem; color: var(--clay); }
+.fest-topic { font: 400 1.06rem/1.47 var(--body); margin: .15rem 0 0; color: #291e20; text-wrap: pretty; }
+.fest-discussion {
+  margin: 1.35rem 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .95rem;
+  font: italic .92rem/1.52 var(--body);
+  text-align: center;
+  color: var(--muted);
+}
+.fest-discussion::before, .fest-discussion::after {
+  content: "";
+  border-top: var(--thin-rule);
+  width: 3.85rem;
+}
+.fest-credits {
+  max-width: 65ch;
+  margin: 2rem auto 0;
+  text-align: center;
+  font: 400 .9rem/1.6 var(--body);
+  color: var(--muted);
+}
+.fest-credits h2 { font: 400 1rem var(--head); }
+.fest-credits p, .fest-credits img { margin-top: .7rem; }
+
+/* Keep the media links beside the summary even when the abstract is open. */
+.fest-tools { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: .18rem; }
+.fest-tools > * { grid-area: 1 / 1; }
+.fest-material { display: flex; gap: 1.25rem; align-self: start; justify-self: start; }
+.fest-abstract + .fest-material { margin-left: 6.25rem; }
+.fest-pdf + .fest-material { margin-left: 7.8rem; }
+.fest-abstract summary, .fest-material a, .fest-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: .44rem;
+  min-height: 1.8rem;
+  color: var(--clay);
+  font: 400 .86rem/1.4 var(--head);
+  white-space: nowrap;
+}
+.fest-pdf { justify-self: start; }
+.fest-abstract[open] summary { color: var(--ink); }
+.fest-video svg, .fest-slides svg { width: 1em; height: 1em; }
+.fest-video svg { fill: currentColor; }
+.fest-body {
+  border-left: 2px solid #97492c66;
+  margin-top: .45rem;
+  padding: .2rem 0 .2rem 1.13rem;
+  max-width: 70ch;
+  font: 400 1rem/1.63 var(--body);
+}
+.fest-body p + p { margin-top: .7rem; }
+.fest-body a { text-decoration: underline; text-underline-offset: 2px; }
+.fest-body .katex-display { overflow-x: auto; overflow-y: hidden; }
+
+/* Archive */
+.fest-query {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  border-bottom: 1.5px solid var(--ink);
+  padding: .5rem 0;
+  margin: .4rem 0 .8rem;
+}
+.fest-query input {
+  font: 400 1.05rem/1.6 var(--body);
+  color: inherit;
+  border: 0;
+  outline: none;
+  padding: .25rem .1rem;
+  background: transparent;
+  min-width: 0;
+  flex: 1;
+}
+.fest-query:focus-within { border-color: var(--clay); box-shadow: 0 1px var(--clay); }
+.fest-query input::placeholder { color: #765243; opacity: 1; }
+.fest-options { display: flex; align-items: center; gap: .5rem 1.4rem; flex-wrap: wrap; font-size: .885rem; }
+.fest-options select {
+  font: 400 .88rem var(--head);
+  color: var(--clay);
+  border: none;
+  cursor: pointer;
+  background: var(--paper);
+  padding: .4rem 0;
+}
+.fest-options label { display: flex; align-items: center; gap: .4rem; font-family: var(--body); cursor: pointer; }
+.fest-options input { margin: 0; accent-color: var(--clay); width: 1rem; height: 1rem; }
+.fest-options output { margin-left: auto; color: var(--muted); font: italic .94rem var(--body); }
+.fest-empty { padding-top: 2rem; }
+.fest-empty button { background: none; border: 0; cursor: pointer; color: var(--clay); font: 400 .88rem var(--head); }
+.fest-results { margin-top: 1.3rem; --indent: 6.25rem; }
+.fest-results .fest-talk { border-top: var(--thin-rule); padding-top: 1.1rem; margin-top: 1rem; }
+.fest-when { font: 400 .9rem/1.35 var(--head); }
+.fest-when span { display: block; font: 400 .9rem var(--body); margin-top: .15rem; }
+.fest-results .fest-topic { font: 400 1.04rem/1.42 var(--head); margin: 0; letter-spacing: -.008em; }
+.fest-results .fest-who { margin: .3rem 0 .2rem; }
+.fest-results .fest-speaker { font-size: .98rem; line-height: 1.5; }
+
+@media (max-width: 44rem) {
+  .fest, .fest-results { --indent: 4.15rem; }
+  .fest-long { display: none; }
+  .fest-short { display: inline; }
+  .fest-bar nav { gap: 0; justify-content: space-between; flex: 1; }
+  .fest-bar a { min-width: 1.6rem; justify-content: center; min-height: 2.8rem; }
+  .fest-intro { padding-top: 1.25rem; margin-bottom: .75rem; }
+  .fest-bunting { width: clamp(5rem, 24vw, 7.5rem); right: 0; }
+  .fest-heading { gap: .42rem; }
+  .fest-intro p { font-size: .965rem; }
+  .fest-date, .fest-who { display: block; }
+  .fest-date p { margin-top: .3rem; }
+  .fest-talk, .fest-cancelled { margin-top: 1.3rem; }
+  .fest-speaker { font-size: 1.01rem; line-height: 1.32; }
+  .fest-affiliation { display: block; margin: .12rem 0 .25rem; font-size: .87rem; }
+  .fest-affiliation::before { display: none; }
+  .fest-time, .fest-cancelled time { font-size: .92rem; }
+  .fest-topic { font-size: 1rem; }
+  .fest-tools { margin-top: .28rem; }
+  .fest-material { gap: .85rem; }
+  .fest-abstract + .fest-material { margin-left: 5.8rem; }
+  .fest-material a, .fest-pdf, .fest-abstract summary { min-height: 2rem; font-size: .81rem; gap: .35rem; }
+  .fest-body { margin-left: calc(-1 * var(--indent)); max-width: none; padding-left: .8rem; font-size: .965rem; }
+  .fest-day { padding-top: 1.45rem; }
+  .fest-discussion { gap: .7rem; }
+  .fest-discussion::before, .fest-discussion::after { width: 2.2rem; }
+  .fest-when, .fest-when span { font-size: .83rem; }
+  .fest-results .fest-talk { margin-top: .8rem; }
+  .fest-results .fest-topic { font-size: .98rem; }
+  .fest-results .fest-speaker { font-size: .95rem; }
+  .fest-options { gap: .4rem .9rem; font-size: .84rem; }
+}
+
+@media (max-width: 32rem) {
+  .fest-bar a { font-size: .8rem; }
+  .fest-bar { gap: 1.2rem; }
+  .fest-intro p { margin-top: .55rem; }
+  .fest-zoom { display: block; width: fit-content; margin: .25rem 0 0; }
+  .fest h1, .fest-years summary { font-size: clamp(1.26rem, 6.42vw, 1.7rem); }
+  .fest-bunting { width: 23vw; }
+  .fest-query input { font-size: 1rem; }
+}
+
+@media (max-width: 23rem) {
+  .fest-all span { display: none; }
+  .fest-bar { gap: .78rem; }
+  .fest-all { width: 2.4rem; }
+  .fest-all svg { width: 1.25rem; height: 1.25rem; }
+  .fest-options output { flex-basis: 100%; }
+  .fest-discussion { font-size: .86rem; }
+  .fest-tools:has(.fest-slides) { margin-left: calc(-1 * var(--indent)); }
+  .fest-tools:has(.fest-slides) .fest-body { margin-left: 0; }
+}
+
+@media print {
+  .site-header, .fest-bunting, .fest-bar, .fest-end, .fest-filter, .fest-back, .fest-years nav { display: none; }
+  .fest-talk { break-inside: avoid; }
+  body { max-width: none; background: white; }
+}
