@@ -1,0 +1,83 @@
+/* Homepage only. The printed image is 4030 × 2920 in the reference scan.
+   Both windows use the same local reproduction at 1920 × 1391. */
+html { scrollbar-gutter: stable both-edges; }
+.site-header { margin-bottom: 1rem; }
+.site-header .logo img { aspect-ratio: 465 / 82; }
+#itaca-story { display: flow-root; }
+#itaca-line > * { display: inline-block; transform-origin: left center; }
+.elephant-credit { text-align: right; font-size: small; margin-top: .55rem; }
+.elephant-upper, .elephant-lower {
+  position: relative;
+  width: 100%;
+  flex: none;
+  overflow: hidden;
+  overflow: clip;
+}
+.elephant-upper img, .elephant-lower img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: auto;
+  left: 0;
+  top: 0;
+  transform-origin: top left;
+}
+
+/* The original banner and footer, measured in the full scan. Resolve the
+   crop by moving the same image layer that is used for the opening. */
+.elephant-upper { aspect-ratio: 1600 / 320; }
+.elephant-upper img {
+  transform: scale(calc(4030 / 3647)) translate3d(calc(-100% * 192 / 4030), calc(-100% * 1370 / 2920), 0);
+}
+.elephant-lower { aspect-ratio: 1590 / 320; }
+.elephant-lower img {
+  transform: scale(calc(4030 / 3624)) translate3d(calc(-100% * 215 / 4030), calc(-100% * 2058 / 2920), 0);
+}
+
+/* No extra page, scroll lock, or duplicate text. The print meets at y = 2080. */
+.folded .site-header, .folded #itaca-story,
+.folded .elephant-credit, .folded body > p { display: none; }
+.folded main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  width: min(100%, (100svh - 5.25rem) * 1.38);
+  margin-inline: auto;
+  container-type: inline-size;
+}
+.folded .elephant-upper { aspect-ratio: 4030 / 2080; }
+.folded .elephant-lower { aspect-ratio: 4030 / 840; }
+.folded main img { cursor: pointer; }
+.folded .elephant-upper img { transform: translate3d(0, 0, 0); }
+.folded .elephant-lower img { transform: translate3d(0, calc(-100% * 2080 / 2920), 0); }
+#itaca-open {
+  appearance: none;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 400 clamp(1rem, 3.75cqw, 1.55rem)/1.35 'Open Sans', sans-serif;
+  text-align: center;
+  padding: .38em 0;
+  width: 100%;
+  cursor: pointer;
+}
+#itaca-open:focus-visible { outline: 2px solid #351e24; outline-offset: -3px; }
+@container (max-width: 24rem) {
+  #itaca-open { font-size: clamp(1rem, 5.6cqw, 1.25rem); }
+}
+
+/* The animated clipping rectangles can briefly extend beyond their final boxes. */
+.opening .elephant-upper, .opening .elephant-lower { overflow: visible; }
+.opening main { pointer-events: none; overflow-anchor: none; }
+@media (min-width: 640px) {
+  body { min-width: min(100%, 41rem); }
+}
+@media (max-width: 639px) {
+  #itaca-story { text-align: left; }
+}
+@media (min-width: 640px) and (max-width: 680px) {
+  .nav-item { margin-left: .75rem; }
+}
