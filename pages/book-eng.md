@@ -20,14 +20,6 @@ The project is collaborative in nature: the [source](https://github.com/Progetto
   />
 </a>
 
-Contributors so far:
-
-- Fosco Loregian
-- Beppe Metere
-- Paolo Perrone
-- Enrico Ghiorzi
-- Enrico Vitale
-- Paolo Brasolin
-- Jacopo Emmenegger
-
-... and many others who stumbled on the repo!
+Thanks to {{ site.data.credits.book | join: ", " }},
+and the entire ItaCa community for making this book possible!
+{: .page-credits lang="en"}

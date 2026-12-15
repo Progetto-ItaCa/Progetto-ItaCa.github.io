@@ -1,6 +1,5 @@
 .course-index {
   --number: 2.5rem;
-  --line: 1px solid rgba(53, 30, 36, .22);
   font-family: 'Open Sans', sans-serif;
   text-align: left;
   color: #351e24;
@@ -50,8 +49,8 @@
 .course-search [role="status"] { margin: .45rem 0 0; font-size: .9rem; }
 .course-search [role="status"]:empty { margin: 0; }
 .course-index ul { list-style: none; padding: 0; margin: 0; }
-.course-lesson { border-top: var(--line); padding: .62rem 0; }
-.course-lesson:last-child { border-bottom: var(--line); }
+.course-lesson { border-top: var(--thin-rule); padding: .62rem 0; }
+.course-index ~ .page-credits { margin-top: 0; }
 .course-lesson:target { background: rgba(255, 255, 255, .32); }
 .course-row, .course-video, .course-lesson details a {
   display: grid;
@@ -144,13 +143,4 @@
     grid-column: 2;
     margin: 0;
   }
-}
-
-.course-note-credits {
-  text-align: center;
-  margin-top: 1rem;
-  font-family: 'Open Sans', sans-serif;
-  font-size: .86rem;
-  line-height: 1.5;
-  text-wrap: balance;
 }

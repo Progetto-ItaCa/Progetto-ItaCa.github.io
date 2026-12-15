@@ -1,0 +1,19 @@
+# Names are sorted by surname. &nbsp; keeps each name on one line.
+book:
+  - Paolo&nbsp;Brasolin
+  - Jacopo&nbsp;Emmenegger
+  - Enrico&nbsp;Ghiorzi
+  - Fosco&nbsp;Loregian
+  - Beppe&nbsp;Metere
+  - Paolo&nbsp;Perrone
+  - Enrico&nbsp;Vitale
+
+course:
+  - Greta&nbsp;Coraglia
+  - Jacopo&nbsp;Emmenegger
+  - Enrico&nbsp;Ghiorzi
+  - Francesca&nbsp;Guffanti
+  - Fosco&nbsp;Loregian
+  - Beppe&nbsp;Metere
+  - Daniele&nbsp;Palombi
+  - Paolo&nbsp;Perrone

@@ -28,3 +28,7 @@ with a study of presheaves and the density theorem.
 You can [start with the first lecture]({{ site.data.course[1].url }})
 or browse the [searchable lecture index](course.html#programma),
 which includes timestamps for individual topics.
+
+Thanks to {{ site.data.credits.course | join: ", " }},
+and everyone else who has contributed to the book.
+{: .page-credits lang="en"}

@@ -18,16 +18,6 @@ Il libro è un progetto collettivo e ancora in corso di scrittura. Il [codice so
 
 Se durante la lettura trovi un errore, un passaggio poco chiaro o un argomento che vorresti vedere approfondito, puoi [lasciarci una segnalazione](https://github.com/Progetto-ItaCa/libro/issues). Se puoi, indica la pagina e quale versione del libro stai leggendo. Anche le proposte di modifica al testo sono benvenute!
 
-## Chi ha contribuito al libro?
-
-Finora hanno collaborato:
-
-- Fosco Loregian
-- Beppe Metere
-- Paolo Perrone
-- Enrico Ghiorzi
-- Enrico Vitale
-- Paolo Brasolin
-- Jacopo Emmenegger
-
-... e molti altri collaboratori occasionali.
+Grazie a {{ site.data.credits.book | join: ", " }},
+e a tutte le altre persone che hanno contribuito al libro!
+{: .page-credits lang="it"}

@@ -179,6 +179,20 @@ p, tbody, li, ul, table {
 	font-family: 'Open Sans', sans-serif;
 }
 
+main {
+	--thin-rule: 1px solid rgba(53, 30, 36, .22);
+}
+
+.page-credits {
+	text-align: center;
+	margin-top: 1rem;
+	border-top: var(--thin-rule);
+	padding-top: 1rem;
+	font-size: .86rem;
+	line-height: 1.5;
+	text-wrap: balance;
+}
+
 h1, h2 {
 	color: #351E24;
 }
