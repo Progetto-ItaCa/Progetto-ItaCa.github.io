@@ -14,17 +14,22 @@ html, body {
 
 body {
 	font-size: 1rem;
-	line-height: 1.6;
-	background-color: #FCE8AD;
-	color: #272b2e;
-	text-align: justify;
-	max-width: 800px;
-	margin: 0 auto;
-	padding: 0 15px;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    background-color: #FCE8AD;
+    color: #272b2e;
+    text-align: justify;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
 }
 
-.menu-toggle, .sub-toggle {
-	display: none;
+.nav-label {
+    width: 100%;
+    border: 0;
+    background: none;
+    font: inherit;
+    text-align: left;
 }
 
 .site-header {
@@ -50,6 +55,10 @@ body {
 	width: 25px;
 	height: 20px;
 	position: relative;
+	padding: 0;
+    border: 0;
+    background: transparent;
+    text-align: left;
 }
 
 .hamburger-btn span, 
@@ -78,16 +87,16 @@ body {
 	top: 8px;
 }
 
-.menu-toggle:checked ~ .hamburger-btn span {
+.hamburger-btn[aria-expanded="true"] span {
 	background: transparent;
 }
 
-.menu-toggle:checked ~ .hamburger-btn span::before {
+.hamburger-btn[aria-expanded="true"] span::before {
 	top: 0;
 	transform: rotate(45deg);
 }
 
-.menu-toggle:checked ~ .hamburger-btn span::after {
+.hamburger-btn[aria-expanded="true"] span::after {
 	top: 0;
 	transform: rotate(-45deg);
 }
@@ -99,7 +108,7 @@ body {
 	padding-top: 10px;
 }
 
-.menu-toggle:checked ~ .nav-menu {
+.hamburger-btn[aria-expanded="true"] ~ .nav-menu {
 	display: flex;
 }
 
@@ -122,7 +131,7 @@ body {
 
 a:focus, 
 .nav-label:focus, 
-.menu-toggle:focus + .hamburger-btn {
+.hamburger-btn:focus-visible {
 	outline: 2px solid #351E24;
 	outline-offset: 2px;
 }
@@ -132,7 +141,7 @@ a:focus,
 	display: inline-block;
 }
 
-.sub-toggle:checked + .nav-label .arrow {
+.nav-label[aria-expanded="true"] .arrow {
 	transform: rotate(180deg);
 }
 
@@ -142,7 +151,7 @@ a:focus,
 	background: rgba(0,0,0,0.05);
 }
 
-.sub-toggle:checked ~ .submenu {
+.nav-label[aria-expanded="true"] + .submenu {
 	display: flex;
 }
 
@@ -182,12 +191,7 @@ footer {
 	color: #555;
 }
 
-@media (min-width: 640px) {
-	body {
-		width: 55%;
-		font-family: 'Montserrat', sans-serif;
-	}
-
+@media (min-width: 820px) {
 	.hamburger-btn {
 		display: none;
 	}
@@ -229,11 +233,6 @@ footer {
 		z-index: 1000;
 	}
 
-	.nav-item:hover .submenu,
-	.nav-item:focus-within .submenu {
-		display: flex;
-	}
-
 	.submenu a {
 		text-align: right;
 		padding: 8px 15px;
@@ -242,6 +241,12 @@ footer {
 	footer {
 		text-align: right;
 	}
+}
+
+main center:has(> table) {
+    max-width: 100%;
+    overflow-x: auto;
+    text-align: left;
 }
 
 table {

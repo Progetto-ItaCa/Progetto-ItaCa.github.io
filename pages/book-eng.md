@@ -4,7 +4,7 @@ title: ItaCa Libro
 
 <div style="text-align: right">EN/<a href="book.html">IT</a></div>
 
-Following the success of the [course](course.html) on YouTube, some members of ItaCa began writing a book on category theory.
+Following the success of the [course](course-eng.html) on YouTube, some members of ItaCa began writing a book on category theory.
 
 Starting from the initial idea of supporting study during the course, this project has evolved towards producing the most complete possible introduction to the language and applications of category theory.
 

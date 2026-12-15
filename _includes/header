@@ -5,23 +5,25 @@
     </a>
   </div>
 
-  <input type="checkbox" id="menu-toggle" class="menu-toggle">
-  <label for="menu-toggle" class="hamburger-btn" aria-label="Toggle navigation menu">
-    <span></span>
-  </label>
+  <button type="button" class="hamburger-btn"
+          aria-label="Main menu"
+          aria-controls="main-nav"
+          aria-expanded="false">
+    <span aria-hidden="true"></span>
+  </button>
 
-  <nav class="nav-menu" aria-label="Main Navigation">
+  <nav id="main-nav" class="nav-menu" aria-label="Main Navigation">
     {%- for item in site.data.navigation %}
       <div class="nav-item">
         {%- if item.dropdown %}
-          <input type="checkbox" id="sub-{{ forloop.index }}" class="sub-toggle" aria-label="Toggle {{ item.label }} submenu">
-          
-          <label for="sub-{{ forloop.index }}" class="nav-label">
-            {{ item.label }} 
+          <button type="button" class="nav-label"
+                  aria-expanded="false"
+                  aria-controls="submenu-{{ forloop.index }}">
+            {{ item.label }}
             <span class="arrow" aria-hidden="true">▾</span>
-          </label>
+          </button>
 
-          <div class="submenu">
+          <div class="submenu" id="submenu-{{ forloop.index }}">
             {%- for i in item.dropdown %}
               <a href="{{ i.url | relative_url }}" target="{{ i.target }}">
                 {{ i.label }}
@@ -36,4 +38,69 @@
       </div>
     {%- endfor %}
   </nav>
+
+  <script>
+  {
+    const menu = document.querySelector('.hamburger-btn');
+    const nav = document.getElementById('main-nav');
+    const menuOpen = () => menu.getAttribute('aria-expanded') === 'true';
+
+    let active = null;
+    let preview = false;
+
+    function show(button = null, hover = false) {
+      if (active) active.setAttribute('aria-expanded', 'false');
+      active = button;
+      preview = hover;
+      if (active) active.setAttribute('aria-expanded', 'true');
+    }
+
+    menu.addEventListener('click', () => {
+      show();
+      menu.setAttribute('aria-expanded', String(!menuOpen()));
+    });
+
+    for (const button of nav.querySelectorAll('.nav-label')) {
+      const item = button.parentElement;
+
+      button.addEventListener('click', () => {
+        show(active === button && !preview ? null : button);
+      });
+
+      item.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'mouse' && !menu.offsetWidth && !active) {
+          show(button, true);
+        }
+      });
+
+      item.addEventListener('pointerleave', () => {
+        if (preview && active === button &&
+            !item.contains(document.activeElement)) {
+          show();
+        }
+      });
+    }
+
+    function dismiss(e) {
+      if (active && !active.parentElement.contains(e.target)) show();
+    }
+
+    document.addEventListener('click', dismiss);
+    document.addEventListener('focusin', dismiss);
+
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+
+      if (active) {
+        const button = active;
+        const restore = !preview || button.parentElement.contains(e.target);
+        show();
+        if (restore) button.focus();
+      } else if (menu.offsetWidth && menuOpen()) {
+        menu.setAttribute('aria-expanded', 'false');
+        menu.focus();
+      }
+    });
+  }
+  </script>
 </header>

@@ -4,15 +4,19 @@ title: Corso
 
 <div style="text-align: right"><a href="course-eng.html">EN</a>/IT</div>
 
-La comunità di ItaCa ha organizzato un corso di teoria delle categorie rivolto agli studenti italiani; questa pagina ospita un "diario delle lezioni", che settimana per settimana sono apparse sul nostro [canale youtube](https://www.youtube.com/channel/UCKdVVjPg_dHhbIiuzLh4Llg).
+# Corso di teoria delle categorie
 
-Il pubblico ideale è quello di chi, iniziata una laurea magistrale, sta orientandosi verso la propria specializzazione; sia essa in algebra, geometria, logica o analisi, se ha sentito parlare di proprietà universali, limiti e colimiti, e ora vorrebbe saperne di più, questo è il posto dove cercare!
+Tra ottobre 2021 e giugno 2022, ItaCa ha organizzato un corso di teoria delle categorie in italiano. Le 26 lezioni sono liberamente disponibili su [YouTube](https://www.youtube.com/playlist?list=PLwOJoZOlTAm-rQUkbmfyDMsLk7-JDy5Vm).
 
-Con poche eccezioni, agli atenei italiani manca un corso il cui argomento principale sia la teoria delle categorie; solitamente si apprende il [linguaggio funtoriale](https://ncatlab.org/nlab/files/GrothendieckIntroductionLangageFonctoriel1965.pdf) perché esso è necessario a introdurre delle costruzioni in geometria algebrica, algebra omologica, teoria degli anelli (raramente, in analisi). Sebbene valida, questa visione ancillare della materia è molto parziale, e impedisce di fare ciò per cui la teoria delle categorie è stata inventata.
+## A chi si rivolge il corso?
 
-Appurato perciò che manca un corso che "riordini" le nozioni matematiche unificandole sotto i pochi e fondamentali concetti della matematica strutturale, abbiamo deciso di tentare di risolvere il problema.
+Abbiamo pensato questo corso soprattutto per chi, alla fine della laurea triennale o all'inizio della magistrale, abbia già sentito parlare di funtori, proprietà universali, limiti e colimiti e voglia finalmente saperne di più. Non è richiesta alcuna conoscenza preliminare di teoria delle categorie.
 
-La nostra formazione è abbastanza varia: ci siamo riuniti col desiderio di dare a questo corso la forma più interdisciplinare possibile. Il corso verrà insegnato in italiano, per avvicinare proprio gli studenti e le studentesse italiani/e, ma anche per stabilire un precedente, e costruire una nomenclatura adatta a _fare teoria delle categorie in italiano_.
+## Perché questo corso?
+
+Nelle università italiane si incontra spesso il [linguaggio funtoriale](https://ncatlab.org/nlab/files/GrothendieckIntroductionLangageFonctoriel1965.pdf) per introdurre costruzioni in geometria algebrica, algebra omologica o teoria degli anelli. Più raramente, invece, si ha l'occasione di studiare la teoria delle categorie come disciplina a sé stante.
+
+Con questo corso abbiamo voluto offrire quell'occasione, mettendo a frutto la varietà delle nostre formazioni e dei nostri interessi matematici. Abbiamo scelto di farlo in italiano, inoltre, anche per contribuire a costruire un lessico condiviso con cui *fare teoria delle categorie in italiano*.
 
 ## Struttura del corso
 
