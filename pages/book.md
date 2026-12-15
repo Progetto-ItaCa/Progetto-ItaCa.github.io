@@ -1,24 +1,24 @@
 ---
-title: ItaCa Libro
+title: Libro
 ---
 
 <div style="text-align: right"><a href="book-eng.html">EN</a>/IT</div>
 
-Sull'onda del successo del [corso](course.html) su YouTube, alcuni membri di ItaCa hanno iniziato a scrivere un libro di teoria delle categorie.
+{% include book-intro.html %}
 
-Dall'idea iniziale di coadiuvare lo studio durante il corso, questo progetto si è trasformato verso il redarre un testo quanto più completo possibile che introduca il linguaggio e le applicazioni della teoria delle categorie.
+## A chi si rivolge il libro?
 
-L'utente ideale di questo testo è chi, avvicinandosi alla fine di una laurea, per curiosità o necessità deve familiarizzare con le definizioni e i teoremi più importanti, o vuole scoprire applicazioni più di nicchia.
+Abbiamo pensato questo libro soprattutto per chi, verso la fine della laurea triennale o all'inizio della magistrale, si avvicina per la prima volta alla teoria delle categorie. Non occorre aver seguito il corso.
 
-La natura del progetto è collaborativa: il [sorgente](https://github.com/Progetto-ItaCa/libro) è liberamente disponibile (la repo può essere forkata e accettiamo con piacere delle PR); una [copia](https://github.com/Progetto-ItaCa/libro/releases/tag/latest) dell'ultima versione del testo è leggibile senza possedere infrastruttura o conoscenze riguardo il controllo versione; la partecipazione è fortemente incoraggiata (nel dare feedback, nel fare una PR segnalando errori o mancanze, etc).
+Accanto agli argomenti classici, abbiamo voluto dare spazio anche a temi meno frequentemente trattati nei testi introduttivi, dalle categorie arricchite ai nervi e alle realizzazioni.
 
-<a href="https://github.com/Progetto-ItaCa/libro">
-  <img 
-    src="https://opengraph.githubassets.com/383bd6aa6d8fd8497be8305cf820709bb9fe0cfc4792e66de88f4b1e08fe0370/Progetto-ItaCa/libro" 
-    alt="Progetto-ItaCa/libro"
-    style="max-width: 400px; border-radius: 8px;"
-  />
-</a>
+## Come contribuire?
+
+Il libro è un progetto collettivo e ancora in corso di scrittura. Il [codice sorgente](https://github.com/Progetto-ItaCa/libro) è liberamente disponibile su GitHub.
+
+Se durante la lettura trovi un errore, un passaggio poco chiaro o un argomento che vorresti vedere approfondito, puoi [lasciarci una segnalazione](https://github.com/Progetto-ItaCa/libro/issues). Se puoi, indica la pagina e quale versione del libro stai leggendo. Anche le proposte di modifica al testo sono benvenute!
+
+## Chi ha contribuito al libro?
 
 Finora hanno collaborato:
 
