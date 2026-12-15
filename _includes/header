@@ -1,7 +1,8 @@
 <header class="site-header">
   <div class="logo">
-    <a href="/" aria-label="Go to homepage">
-      <img src="../assets/images/itaca_logo.png" alt="Itaca Logo" width="100">
+    <a href="{{ '/' | relative_url }}" aria-label="ItaCa home">
+      <img src="{{ '/assets/images/ItaCa-destra-piccola.svg' | relative_url }}"
+           alt="ItaCa" width="982" height="335">
     </a>
   </div>
 

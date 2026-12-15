@@ -2,7 +2,6 @@
    Both windows use the same local reproduction at 1920 × 1391. */
 html { scrollbar-gutter: stable both-edges; }
 .site-header { margin-bottom: 1rem; }
-.site-header .logo img { aspect-ratio: 465 / 82; }
 #itaca-story { display: flow-root; }
 #itaca-line > * { display: inline-block; transform-origin: left center; }
 .elephant-credit { text-align: right; font-size: small; margin-top: .55rem; }

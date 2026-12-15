@@ -38,15 +38,22 @@ body {
 	justify-content: space-between;
 	align-items: center;
 	border-bottom: 0.2rem solid #351E24;
-	padding: 1rem 0;
+	padding: .625rem 0;
 }
 
-.logo {
-	display: block;
+.logo a {
+	display: flex;
+	align-items: center;
+	height: clamp(2.75rem, 1.25rem + 3.5vw, 3rem);
 }
 
 .logo img {
 	display: block;
+	width: auto;
+	height: clamp(2.25rem, 5vw, 2.5rem);
+	/* Align the lettering with the menu, allowing for the mast. */
+	position: relative;
+	bottom: .125rem;
 }
 
 .hamburger-btn {
