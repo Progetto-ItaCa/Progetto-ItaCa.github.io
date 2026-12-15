@@ -1,4 +1,3 @@
-<link rel="stylesheet" href="{{ '/assets/css/teaching-intro.css' | relative_url }}">
 {%- if include.lang == "en" or page.name == "book-eng.md" %}
   {%- assign book_lang = "en" %}
   {%- assign book_heading = "A book on category theory" %}
@@ -19,7 +18,7 @@
   {%- endcapture %}
 {%- endif %}
 <div class="teaching-intro book-intro" lang="{{ book_lang }}">
-  <h1>{{ book_heading }}</h1>
+  {% include teaching-heading.html section="book" lang=book_lang title=book_heading -%}
   <p>
     {{ book_text }}
   </p>

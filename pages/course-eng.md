@@ -2,8 +2,6 @@
 title: Course
 ---
 
-<div style="text-align: right">EN/<a href="course.html">IT</a></div>
-
 {% include course-intro.html lang="en" %}
 
 ## Who is the course for?

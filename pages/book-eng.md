@@ -2,8 +2,6 @@
 title: Book
 ---
 
-<div style="text-align: right">EN/<a href="book.html" hreflang="it">IT</a></div>
-
 {% include book-intro.html lang="en" %}
 
 ## Who is the book for?

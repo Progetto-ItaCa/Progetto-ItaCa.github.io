@@ -1,8 +1,7 @@
-<link rel="stylesheet" href="{{ '/assets/css/teaching-intro.css' | relative_url }}">
 <div class="teaching-intro course-intro" lang="{{ include.lang }}">
   {%- if include.lang == "en" %}
     {%- assign playlist_label = "Open the course playlist on YouTube" %}
-    <h1 id="a-course-in-category-theory">A course in category theory</h1>
+    {% include teaching-heading.html section="course" lang="en" title="A course in category theory" anchor="a-course-in-category-theory" -%}
     <p>
       Between October 2021 and June 2022, ItaCa organised a course in category
       theory taught entirely in Italian. All <a href="course.html#programma" hreflang="it">26 lectures</a>
@@ -11,7 +10,7 @@
     </p>
   {%- else %}
     {%- assign playlist_label = "Apri la playlist del corso su YouTube" %}
-    <h1 id="corso-di-teoria-delle-categorie">Corso di teoria delle categorie</h1>
+    {% include teaching-heading.html section="course" lang="it" title="Corso di teoria delle categorie" anchor="corso-di-teoria-delle-categorie" -%}
     <p>
       Tra ottobre 2021 e giugno 2022, ItaCa ha organizzato un corso di teoria
       delle categorie in italiano. Le <a href="#programma">26 lezioni</a>
