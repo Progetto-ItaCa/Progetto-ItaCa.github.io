@@ -4,6 +4,7 @@
       #sail { fill: #E5754D; }
     }
   </style>
+  <rect x="128" y="96" width="1040" height="1040" fill="#FCE8AD"/>
   <path id="yo" fill="#271E13" fill-rule="evenodd" d="
     M 416,226
     C 467,199 542,208 586,248
