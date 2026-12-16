@@ -39,22 +39,33 @@
     {% assign zone = "CEST" %}
   {% endif %}
 
+  {% comment %}Use the first scheduled block. Later gaps can include breaks.{% endcomment %}
+  {% assign talk_start = day.slots[0].time | date: "%s" %}
+  {% assign questions_start = day.slots[1].time | date: "%s" %}
+  {% assign next_start = day.slots[2].time | date: "%s" %}
+  {% assign talk_minutes = questions_start | minus: talk_start | divided_by: 60 %}
+  {% assign question_minutes = next_start | minus: questions_start | divided_by: 60 %}
+
   <section class="fest-day" id="{{ day.id }}"{% if day.id == featured.id %} data-featured{% endif %}>
     <div class="fest-date">
       <h2>
         <time datetime="{{ day.date | date: '%Y-%m-%d' }}">{{ day.date | date: "%A, %-d %B" }}</time>
         {% if day.label %}<small> · {{ day.label | escape }}</small>{% endif %}
       </h2>
-      <p>Times are {{ zone }}</p>
+      <p>
+        Times are {{ zone }}
+        {% if day.slots[1].msg and talk_minutes > 0 and question_minutes > 0 %}
+          · {{ talk_minutes }}-minute talks followed by {{ question_minutes }}&nbsp;minutes for questions
+        {% endif %}
+      </p>
     </div>
 
     {% for slot in day.slots %}
-      {% assign next_slot = day.slots[forloop.index] %}
       {% if slot.talk %}
-        {% include fest-talk.html slot=slot day=day edition=page next_slot=next_slot %}
+        {% include fest-talk.html slot=slot day=day edition=page %}
       {% elsif slot.cancelled %}
         <p class="fest-cancelled" id="{{ slot.id }}">
-          {% include fest-time.html slot=slot next_slot=next_slot %}
+          {% include fest-time.html slot=slot %}
           <em>{{ slot.cancelled | escape }} · Talk cancelled</em>
         </p>
       {% elsif slot.msg %}

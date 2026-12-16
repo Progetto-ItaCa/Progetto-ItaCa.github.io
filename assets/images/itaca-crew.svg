@@ -3,14 +3,13 @@
     <g id="rower">
       <path d="M-5 24Q-6 15 2 15Q9 15 8 22L10 25L6 25L5 30L1 29L0 34L-6 33L-3 27Z"/>
       <path d="M-6 23Q-10 15-1 13Q7 11 9 18Q4 17 2 21L-1 25L-5 26Z"/>
-      <path d="M-2 30Q-10 30-12 42L-16 54H-3L-2 43L3 41L6 35Z" fill="#a34a29"/>
+      <path d="M-2 30Q-10 30-12 42L-16 54H-3L-2 43L3 41L6 35Z"/>
       <path d="M0 33Q4 32 6 36L12 42L22 40Q26 39 24 43L11 46L1 40Z"/>
       <path d="M-15 51Q-10 46-4 49L9 46L14 56H-17Z"/>
     </g>
     <g id="blade">
       <path d="M0 0L-34 51" stroke="#351e24" stroke-width="2.6" stroke-linecap="round"/>
       <path d="M-29 44Q-33 45-36 49L-43 58Q-43 60-38 61L-31 51Z"/>
-      <path d="M-9.4 14L-25.3 38" stroke="#fce8ad" stroke-width="2.6"/>
     </g>
   </defs>
   <g transform="translate(285 0) scale(-1 1)">

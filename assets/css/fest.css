@@ -8,7 +8,7 @@ html, body { overflow-x: clip; }
   --paper: #fce8ad;
   --body: "Open Sans", sans-serif;
   --head: Montserrat, sans-serif;
-  --indent: 7.8rem;
+  --indent: 5.1rem;
   color: var(--ink);
   text-align: left;
   padding-bottom: 2rem;
@@ -143,7 +143,7 @@ html, body { overflow-x: clip; }
 .fest-date, .fest-who { display: flex; align-items: baseline; flex-wrap: wrap; }
 .fest-date { justify-content: space-between; gap: .25rem .75rem; }
 .fest-date h2 { font-size: clamp(1.24rem, 3.8vw, 1.44rem); line-height: 1.3; }
-.fest-date p { font: 400 .86rem/1.5 var(--body); color: var(--muted); }
+.fest-date p { font: 400 .86rem/1.5 var(--body); color: var(--muted); text-wrap: balance; }
 .fest-talk, .fest-cancelled {
   display: grid;
   grid-template-columns: var(--indent) minmax(0, 1fr);
@@ -265,8 +265,7 @@ html, body { overflow-x: clip; }
 .fest-results .fest-speaker { font-size: .98rem; line-height: 1.5; }
 
 @media (max-width: 44rem) {
-  .fest { --indent: 7rem; }
-  .fest-results { --indent: 4.15rem; }
+  .fest, .fest-results { --indent: 4.15rem; }
   .fest-long { display: none; }
   .fest-short { display: inline; }
   .fest-bar a { min-width: 1.6rem; justify-content: center; min-height: 2.8rem; }

@@ -177,7 +177,7 @@ a:any-link {
 	text-underline-offset: .2em;
 }
 
-a:any-link:is(:hover, :focus-visible) {
+a:any-link:not(.nav-link):where(:hover, :focus-visible) {
 	color: #351E24;
 	text-decoration: underline;
 }

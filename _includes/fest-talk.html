@@ -14,7 +14,7 @@
       {{ include.day.date | date: "%-d %b" }} <span>{{ year }}</span>
     </a>
   {% else %}
-    {% include fest-time.html slot=include.slot next_slot=include.next_slot %}
+    {% include fest-time.html slot=include.slot %}
   {% endif %}
 
   <div class="fest-text">
