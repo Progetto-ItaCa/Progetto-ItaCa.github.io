@@ -1,49 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="icon" href="{{ site.favicon | relative_url }}?v=4" sizes="16x16 32x32 48x48" type="image/x-icon">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}?v=5" sizes="any" type="image/svg+xml">
 
-  <head>
-  <meta charset="utf-8" />
-  <meta http-equiv="x-ua-compatible" content="ie=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{{ page.title }}</title>
-
-  <link rel="icon" href="{{ site.favicon | relative_url }}?v=4" sizes="16x16 32x32 48x48" type="image/x-icon" />
-  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}?v=5" sizes="any" type="image/svg+xml" />
-
-  <link rel="stylesheet" href="/assets/css/main.css" />
-  {% if page.elephant %}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans|Montserrat&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% assign styles = page.styles | default: layout.styles -%}
+  {% for style in styles -%}
+  <link rel="stylesheet" href="{{ '/assets/css/' | append: style | append: '.css' | relative_url }}">
+  {% endfor -%}
+  {% if page.elephant -%}
   <style>{% include elephant.css %}</style>
-  {% endif %}
+  {% endif -%}
+  <script defer src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
 
-  <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.css">
-
-  <script defer
-          src="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.js">
-  </script>
-
-  <script defer
-          src="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/contrib/auto-render.min.js"
-          onload="renderMathInElement(document.body, {
+  {% if page.math or content contains '\(' or content contains '\[' -%}
+  {% assign katex = "https://cdn.jsdelivr.net/npm/katex@0.19.0/dist" -%}
+  <link rel="stylesheet" href="{{ katex }}/katex.min.css">
+  <script defer src="{{ katex }}/katex.min.js"></script>
+  <script defer src="{{ katex }}/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.querySelector('main'), {
             delimiters: [
               {left: '\\(', right: '\\)', display: false},
               {left: '\\[', right: '\\]', display: true}
             ],
             throwOnError: false
-          });">
-  </script>
-  </head>
-
- <body>
-  {% include header %} 
-
-  <main role="main">
-   {{ content }}
+          });"></script>
+  {% endif %}
+</head>
+<body>
+  {% include header %}
+  <main>
+    {{ content }}
   </main>
-  {% if page.elephant %}
+  {% if page.elephant -%}
   <script>{% include elephant.js %}</script>
   {% endif %}
- </body>
-
- <p style="margin-bottom:2cm;" ></p>
+</body>
 </html>

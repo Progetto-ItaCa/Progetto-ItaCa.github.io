@@ -1,8 +1,10 @@
 ---
 title: Book
+lang: en
+styles: [teaching-intro]
 ---
 
-{% include book-intro.html lang="en" %}
+{% include book-intro.html %}
 
 ## Who is the book for?
 

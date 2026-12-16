@@ -1,8 +1,10 @@
 ---
 title: Course
+lang: en
+styles: [teaching-intro]
 ---
 
-{% include course-intro.html lang="en" %}
+{% include course-intro.html %}
 
 ## Who is the course for?
 

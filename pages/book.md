@@ -1,5 +1,7 @@
 ---
 title: Libro
+lang: it
+styles: [teaching-intro]
 ---
 
 {% include book-intro.html %}

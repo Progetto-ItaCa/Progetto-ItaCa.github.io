@@ -36,7 +36,7 @@ html { scrollbar-gutter: stable both-edges; }
 
 /* No extra page, scroll lock, or duplicate text. The print meets at y = 2080. */
 .folded .site-header, .folded #itaca-story,
-.folded .elephant-credit, .folded body > p { display: none; }
+.folded .elephant-credit { display: none; }
 .folded main {
   display: flex;
   flex-direction: column;
@@ -44,7 +44,7 @@ html { scrollbar-gutter: stable both-edges; }
   min-height: 100vh;
   min-height: 100svh;
   width: min(100%, (100svh - 5.25rem) * 1.38);
-  margin-inline: auto;
+  margin: 0 auto;
   container-type: inline-size;
 }
 .folded .elephant-upper { aspect-ratio: 4030 / 2080; }
@@ -76,7 +76,4 @@ html { scrollbar-gutter: stable both-edges; }
 }
 @media (max-width: 639px) {
   #itaca-story { text-align: left; }
-}
-@media (min-width: 640px) and (max-width: 680px) {
-  .nav-item { margin-left: .75rem; }
 }

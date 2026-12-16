@@ -1,43 +1,26 @@
-
 - label: Workshop
-  dropdown: 
+  dropdown:
     - label: 2026
       url: https://progetto-itaca.github.io/ItaCa-26/
     - label: Previous
       url: /pages/workshop.html
 - label: Fest
   collection: fests
-- label: Teaching 
-  dropdown: 
+- label: Teaching
+  dropdown:
     - label: Course
-      url: /pages/course.html 
+      url: /pages/course.html
     - label: Mentors
-      url: /pages/mentors.html 
+      url: /pages/mentors.html
     - label: Book
-      url: /pages/book.html 
+      url: /pages/book.html
 - label: People
-  dropdown: 
+  dropdown:
     - label: Crew
-      url: /pages/name.html 
+      url: /pages/name.html
     - label: Association
-      url: /pages/association.html 
+      url: /pages/association.html
 - label: Media
-  dropdown: 
+  dropdown:
     - label: YouTube
       url: https://www.youtube.com/channel/UCKdVVjPg_dHhbIiuzLh4Llg
-    #   target: "_blank" 
-    # - label: facebook 
-    #   url: https://www.facebook.com/groups/507590330041282/
-    #   target: "_blank" 
-    # - label: twitter
-    #   url: https://mobile.twitter.com/progetto_itaca
-    #   target: "_blank" 
-
-
-
-
-
-
-
-
-

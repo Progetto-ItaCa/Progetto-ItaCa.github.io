@@ -30,7 +30,7 @@ The association aims to foster dialogue between different fields: algebra, topol
 
 Furthermore, ItaCa wishes to support the training of future generations by promoting seminars, schools, workshops, educational materials, and academic mentoring initiatives, with a particular focus on inclusion, the circulation of ideas, and building an open, cooperative community.
 
-<!-- 
+{% comment %}
 ### Support the Creation of the Association
 
 To launch the legal constitution process of the association, ItaCa needs to cover some initial expenses: drafting the articles of association and bylaws, registration, potential tax and administrative requirements, digital tools, and initial organisational activities.
@@ -44,14 +44,4 @@ All donations received during this phase will be used exclusively for the consti
 To ensure that the fundraising for ItaCa's constitutional expenses is transparent and traceable, we have decided to use a dedicated crowdfunding platform.
 
 To donate, simply [follow the link](https://buonacausa.org/cause/itaca)  and choose your amount.
--->
-
-
-
-
-
-
-
-
-
-
+{% endcomment %}

@@ -70,7 +70,6 @@
 
     const fade = (node, delay, length) =>
       play(node, { opacity: 0 }, { opacity: 1 }, length, delay, 'ease-in-out');
-    fade(document.getElementById('itaca-next'), 550, 265);
     story.querySelectorAll('p:not(:first-child)').forEach((p, i) => fade(p, 215 + Math.min(i, 4) * 70, 510));
     fade(document.querySelector('.site-header'), 475, 500);
     fade(document.querySelector('.elephant-credit'), 595, 465);
