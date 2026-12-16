@@ -1,6 +1,10 @@
 ---
 layout: default
 styles: [chair, talk-material, workshop]
+# Load component styles only when the rendered workshop includes the component.
+style_markers:
+  chair: '<small'
+  talk-material: 'fest-material'
 ---
 {% include workshop/edition.html %}
 {% assign data = site.data.workshops[page.edition] %}

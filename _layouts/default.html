@@ -16,7 +16,10 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {% assign styles = page.styles | default: layout.styles -%}
   {% for style in styles -%}
+  {% assign marker = layout.style_markers[style] -%}
+  {% if marker == nil or content contains marker -%}
   <link rel="stylesheet" href="{{ '/assets/css/' | append: style | append: '.css' | relative_url }}">
+  {% endif -%}
   {% endfor -%}
   {% if page.elephant -%}
   <style>{% include elephant.css %}</style>

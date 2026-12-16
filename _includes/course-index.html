@@ -37,10 +37,18 @@
         {% if lesson.chapter_source == 'captions' %}
         <p class="course-note">Tempi indicativi ricavati dai sottotitoli automatici.</p>
         {% endif %}
+        {% assign video = lesson.url | split: '&list=' | first -%}
         <ul role="list">
-          {% for chapter in lesson.sections %}
+          {% for chapter in lesson.sections -%}
+            {% comment %}Accept both mm:ss and h:mm:ss. A chapter can override its link.{% endcomment -%}
+            {% assign parts = chapter.stamp | split: ':' -%}
+            {% assign seconds = 0 -%}
+            {% for part in parts -%}
+              {% assign seconds = seconds | times: 60 | plus: part -%}
+            {% endfor -%}
+            {% assign timed_url = video | append: '&t=' | append: seconds | append: 's' %}
           <li>
-            <a href="{{ chapter.url | escape }}">
+            <a href="{{ chapter.url | default: timed_url | escape }}">
               <span class="course-time">{{ chapter.stamp | escape }}</span>
               <span>{{ chapter.label | escape }}</span>
             </a>

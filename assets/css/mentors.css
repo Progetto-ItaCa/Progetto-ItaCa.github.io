@@ -1,5 +1,4 @@
 .mentor-intro {
-  grid-template-rows: auto 1fr;
   align-items: end;
 }
 
@@ -7,14 +6,8 @@
   margin-bottom: 1.25rem;
 }
 
-.mentor-intro small {
-  margin-bottom: 1.2rem;
-  font-family: var(--itaca-body);
-  align-self: start;
-}
-
 .mentor-owl {
-  grid-area: 1 / 2 / span 2;
+  grid-column: 2;
   width: 100%;
   height: auto;
   overflow: visible;
@@ -80,6 +73,5 @@
 
 @media (max-width: 34rem) {
   .mentor-intro p { grid-column: 1 / -1; }
-  .mentor-intro small { align-self: center; margin: .75rem 0; }
   .mentor-owl { grid-row: 2; }
 }
