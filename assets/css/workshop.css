@@ -87,10 +87,16 @@ body.workshop {
   padding: 0;
   list-style: none;
 }
-/* Allow two full affiliations side by side when there is room for both. */
-.workshop:has(.participant-grid--wide) :is(main, .other-editions) { width: 52rem; }
-.participant-grid--wide {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+/* Only Firenze 2026 uses this grid. Keep the title and footer at the standard width. */
+.participant-grid--wide { grid-template-columns: 1fr; }
+@media (min-width: 53rem) {
+  /* The compact header can make the body narrower than the viewport. */
+  body.workshop:has(.participant-grid--wide) { overflow-x: visible; }
+  .participant-grid--wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: .75rem;
+    margin-right: -1.32rem;
+  }
 }
 .committee-name, .participant-name {
   display: block;
