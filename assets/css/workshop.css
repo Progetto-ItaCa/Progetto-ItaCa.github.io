@@ -87,6 +87,11 @@ body.workshop {
   padding: 0;
   list-style: none;
 }
+/* Allow two full affiliations side by side when there is room for both. */
+.workshop:has(.participant-grid--wide) :is(main, .other-editions) { width: 52rem; }
+.participant-grid--wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+}
 .committee-name, .participant-name {
   display: block;
   line-height: 1.4;

@@ -1,6 +1,6 @@
 {% if edition.photo %}{% include workshop/photo.html %}{% endif %}
 {% assign participants = data.participants | sort: 'surname' %}
-<ul class="participant-grid">
+<ul class="participant-grid{% if page.wide_participants %} participant-grid--wide{% endif %}">
   {% for person in participants %}
     <li>
       <span class="participant-name">{{ person.name | escape }} {{ person.surname | escape }}</span>

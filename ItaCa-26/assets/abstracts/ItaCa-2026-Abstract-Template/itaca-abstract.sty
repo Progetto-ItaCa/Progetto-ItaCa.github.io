@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{itaca-abstract}[2026/11/27 ItaCa workshop abstracts]
+\ProvidesPackage{itaca-abstract}[2026/12/16 ItaCa workshop abstracts]
 % Presentation layer for the official EasyChair 3.5 class, using pdfLaTeX.
 \RequirePackage[T1]{fontenc}
 \RequirePackage{lmodern}
@@ -31,9 +31,10 @@
 \AtBeginDocument{\color{ItacaInk}%
   \hypersetup{pdftitle={\@title},pdfauthor={\@author}}}
 
-% Masthead: the official adjunction wordmark and the event's two-line imprint.
+% Centre the ship beside the event details, which set the height of the masthead.
 \newcommand*{\itaca@masthead}{%
-  \noindent\href{\itaca@url}{\includegraphics[width=32mm]{assets/itaca-logo.png}}%
+  \noindent\raisebox{-1.65mm}[0pt][0pt]{%
+    \href{\itaca@url}{\includegraphics[width=28mm]{assets/itaca-logo.pdf}}}%
   \hfill
   \begin{tabular}[b]{@{}r@{}}
     \itaca@label{7th ItaCa Workshop}\\[-1pt]

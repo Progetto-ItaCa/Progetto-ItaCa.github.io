@@ -30,5 +30,6 @@ Montserrat and Open Sans TeX font packages (`montserrat`, `opensans`).
   speaker details, collaborator credit and continuation header. It uses Montserrat and Open Sans
   for headings and names, and Latin Modern for the abstract and mathematics.
 - The [workshop site](https://progetto-itaca.github.io/ItaCa-26/) supplies
-  the event details and palette. **assets/itaca-logo.png** is the
-  [ItaCa wordmark](https://progetto-itaca.github.io/assets/images/itaca_logo.png).
+  the event details and palette. **assets/itaca-logo.pdf** is a vector
+  export of the [ItaCa logo](https://progetto-itaca.github.io/assets/images/ItaCa-destra-piccola.svg).
+  The PDF is included so the template also compiles offline.
