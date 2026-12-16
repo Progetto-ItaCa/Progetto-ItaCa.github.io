@@ -101,22 +101,6 @@
   font-family: 'Open Sans', sans-serif;
 }
 
-@media (max-width: 34rem) {
-  .book-intro {
-    display: block;
-  }
-
-  .book-intro > a {
-    width: min(6rem, 28vw);
-    margin: 1rem auto 0;
-  }
-
-  .book-intro > small {
-    margin-top: .5rem;
-    text-align: center;
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .teaching-intro > a svg {
     transition: transform .18s ease, color .18s ease;
