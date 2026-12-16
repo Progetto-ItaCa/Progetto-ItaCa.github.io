@@ -42,7 +42,7 @@ layout: default
         </details>
       </div>
       <p>
-        An online seminar series in category theory.
+        ItaCa Fest is our online seminar series, bringing the ItaCa community together.
         {% if page.zoom and page.zoom != empty %}
           <a class="fest-zoom" href="{{ page.zoom | escape }}" target="_blank" rel="noopener">
             Join on Zoom

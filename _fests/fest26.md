@@ -332,7 +332,7 @@ data:
             fullname: Fabio Gadducci
             home: https://pages.di.unipi.it/gadducci/
             affiliation: Università di Pisa
-          youtube: 
+          youtube: https://youtu.be/A-9w8rUnl4A?si=5CIjWyDMity4OvIq
           slides: 
       - time: "15:30"
         msg: "Questions Time"
@@ -347,7 +347,7 @@ data:
             fullname: Mario Román
             home: https://marioroman.xyz/
             affiliation: Tallinn University of Technology
-          youtube: 
+          youtube: https://youtu.be/Do6PDizm3Jg?si=BAUQuOWZ0nhZH8yo
           slides: 
       - time: "16:10"
         msg: "Questions Time"
@@ -362,7 +362,7 @@ data:
             fullname: Tomáš Gonda
             home: https://tomasgonda.org/
             affiliation: University of Innsbruck
-          youtube: 
+          youtube: https://youtu.be/oPaJAgg_rmw?si=8YrokuS3yHLR_p9P
           slides: 
       - time: "16:50"
         msg: "Questions Time"
