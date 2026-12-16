@@ -268,7 +268,7 @@ data:
 
 ## Programme committee
 
-[Giuseppe (Beppe) Metere](http://math.unipa.it/metere), [Ivan Di Liberti](http://diliberti.github.io), [Edoardo Lanari](https://edolana.github.io), [Fosco Loregian](http://tetrapharmakon.github.io), [Paolo Perrone](http://www.paoloperrone.org)
+[Beppe Metere](http://math.unipa.it/metere), [Ivan Di Liberti](http://diliberti.github.io), [Edoardo Lanari](https://edolana.github.io), [Fosco Loregian](http://tetrapharmakon.github.io), [Paolo Perrone](http://www.paoloperrone.org)
 
 With the support of the National Group for Algebraic and Geometric Structures and their Applications [(GNSAGA – INdAM)](https://www.altamatematica.it/gnsaga/).
 

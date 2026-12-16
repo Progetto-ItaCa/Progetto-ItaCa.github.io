@@ -17,7 +17,7 @@
       url: /pages/book.html 
 - label: People
   dropdown: 
-    - label: Names
+    - label: Crew
       url: /pages/name.html 
     - label: Association
       url: /pages/association.html 

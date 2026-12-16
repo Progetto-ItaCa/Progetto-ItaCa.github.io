@@ -133,12 +133,12 @@ data:
           legacy_ids: ["giuseppe-metere", "groupal-pseudofunctors"]
           title: "Groupal Pseudofunctors"
           abstract: |
-            Giuseppe Metere gave this talk in place of A. Cigoli.
+            Beppe Metere gave this talk in place of A. Cigoli.
 
             Let B be an additive category and let Set denote the category of sets. A finite product preserving functor F from B to Set necessarily factors through the category Ab of abelian groups. This simple and important observation has no straightforward generalization when F and Set are replaced by a pseudo-functor and the 2-category Cat of categories, respectively. The latter situation occurs precisely when B is the base category of an opfibration.
-            In this talk, we will focus on pseudo-functors corresponding to cartesian monoidal opfibrations of codomain B. Among such, we will eventually characterize, in terms of oplax and lax monoidal structure, those factorizing through the bicategory of symmetric categorical groups. This is the case, for example, when the starting opfibration has groupoidal fibres. This is joint work with S. Mantovani and G. Metere.
+            In this talk, we will focus on pseudo-functors corresponding to cartesian monoidal opfibrations of codomain B. Among such, we will eventually characterize, in terms of oplax and lax monoidal structure, those factorizing through the bicategory of symmetric categorical groups. This is the case, for example, when the starting opfibration has groupoidal fibres. This is joint work with S. Mantovani and Beppe Metere.
           speaker:
-            fullname: "Giuseppe Metere"
+            fullname: "Beppe Metere"
           youtube: "https://www.youtube.com/watch?v=LoUQkT79ikI"
       - time: "15:45"
         msg: Questions Time

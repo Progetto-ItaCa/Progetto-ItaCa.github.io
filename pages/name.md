@@ -1,56 +1,45 @@
 ---
-title: People
+title: The crew running ItaCa
 ---
-ItaCa is made of people. Feel free to join us or reach out with an email at [webmasters.itaca@gmail.com](mailto:webmasters.itaca@gmail.com). Join our [Mailing List](mailto:progettoitaca+subscribe@googlegroups.com) sending a subscription email (it can have arbitrary subject and body). Follow us on [Twitter](https://twitter.com/progetto_itaca), before Elon kills it for good.
 
-## Promoting Committee
-
-<div id="pc"></div>
-
-- <a href="http://math.unipa.it/metere" target="_blank">Giuseppe (Beppe) Metere</a> (chair)
-- <a href="https://jacopoemmenegger.wordpress.com" target="_blank">Jacopo Emmenegger</a>
-- <a href="https://globbia.github.io/" target="_blank">Gabriele Lobbia</a> 
-- <a href="http://tetrapharmakon.github.io" target="_blank">Fosco Loregian</a>
-
-Past members: Edoardo Lanari (2020 - 2022), Ivan Di Liberti (2020 - 2026).
-
-## Fest Scientific Committee
-
-<div id="sc"></div>
-
-- <a href="https://gtendas.github.io/" target="_blank">Giacomo Tendas</a> (chair) 
-- <a href="http://diliberti.github.io" target="_blank">Ivan Di Liberti</a>
-- <a href="http://tetrapharmakon.github.io" target="_blank">Fosco Loregian</a>
-- <a href="http://www.paoloperrone.org" target="_blank">Paolo Perrone</a>
-- <a href="https://sites.google.com/view/mrovelli" target="_blank">Martina Rovelli</a> 
-- <a href="https://perso.uclouvain.be/enrico.vitale/" target="_blank">Enrico Vitale</a> 
-
-Past members: Greta Coraglia (2021 - 2024), Giuseppe Metere (2019 - 2026).
-
-## Curators of the present website
-
-<div id="web"></div>
-
-- <a href="https://fdgn.github.io" target="_blank">Francesco Dagnino</a>
-- <a href="https://utarantino.github.io/" target="_blank">Umberto Tarantino</a> 
-
-Past curators: Fosco Loregian (2019 - 2026), Daniele Palombi (2019 - 2022).
-
-## Social media managers
-
-<div id="smm"></div>
-
-- <a href="https://globbia.github.io/" target="_blank">Gabriele Lobbia</a> 
-- <a href="http://dpl0a.github.io" target="_blank">Daniele Palombi</a>
-- <a href="https://matteocapucci.wordpress.com">Matteo Capucci</a>
-
-
-
-
-
-
-
-
-
-
-
+<div class="people">
+  <link rel="stylesheet" href="{{ '/assets/css/people.css' | relative_url }}">
+  <header class="people-intro">
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p>You can <a href="mailto:webmasters.itaca@gmail.com" title="webmasters.itaca@gmail.com">write to us</a>,
+      <a href="mailto:progettoitaca+subscribe@googlegroups.com" title="Send a blank email to subscribe">join the mailing list</a>
+      or <a href="https://twitter.com/progetto_itaca">follow us on Twitter</a>.</p>
+    </div>
+    <img src="{{ '/assets/images/itaca-crew.svg' | relative_url }}" alt="" width="300" height="106">
+  </header>
+  {% assign profiles = site.data.people.profiles %}
+  {% for group in site.data.people.groups %}
+  <section id="{{ group.id }}" aria-labelledby="{{ group.heading }}">
+    <h2 id="{{ group.heading }}">{{ group.title | escape }}</h2>
+    <ul class="people-current" role="list">
+      {% for key in group.members %}
+      {% assign person = profiles[key] %}
+      <li>
+        {% if person.url %}<a href="{{ person.url | escape }}" target="_blank" rel="noopener">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}
+        {% if key == group.chair %}<small>chair</small>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% if group.past %}
+    <details>
+      <summary>{{ group.past_label | default: 'Past members' }}</summary>
+      <ul role="list">
+        {% for term in group.past %}
+        {% assign person = profiles[term.person] %}
+        <li>
+          {% if person.url %}<a href="{{ person.url | escape }}" target="_blank" rel="noopener">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}
+          <span>{{ term.years }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>

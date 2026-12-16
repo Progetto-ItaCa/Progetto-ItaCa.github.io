@@ -252,4 +252,4 @@ data:
 
 ## Programme committee
 
-[Giuseppe Metere](http://math.unipa.it/metere/), [Ivan Di Liberti](https://diliberti.github.io), [Edoardo Lanari](https://edolana.github.io), [Fosco Loregian](http://tetrapharmakon.github.io)
+[Beppe Metere](http://math.unipa.it/metere/), [Ivan Di Liberti](https://diliberti.github.io), [Edoardo Lanari](https://edolana.github.io), [Fosco Loregian](http://tetrapharmakon.github.io)
