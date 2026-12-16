@@ -11,7 +11,7 @@ The seventh ItaCa Workshop took place in Aula 101 at the Centro Didattico Morgag
 {% else %}
 The ItaCa Workshop is an annual meeting organised by [ItaCa]({{ '/' | relative_url }}), the Italian community of category theorists. It brings together researchers working on category theory and its applications.
 
-The [programme]({{ edition.path | append: 'programme/' | relative_url }}) runs from the morning of **21 December** to the afternoon of **22 December** in [Aula 101, Centro Didattico Morgagni]({{ edition.path | append: 'venue/' | relative_url }}).
+This year, the workshop takes place in Firenze. The [programme]({{ edition.path | append: 'programme/' | relative_url }}) runs from the morning of **21 December** to the afternoon of **22 December** in [Aula 101, Centro Didattico Morgagni]({{ edition.path | append: 'venue/' | relative_url }}).
 
 Participation is free of charge, but registration is mandatory. Registration is now closed.
 {% endif %}

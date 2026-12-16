@@ -60,6 +60,9 @@
     id: guest
     start: '16:35'
     end: '17:25'
+  - type: break
+    label: Social dinner
+    start: '20:00'
 
 - day: Tuesday 22 December
   slots:

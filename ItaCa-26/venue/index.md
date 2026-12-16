@@ -13,7 +13,7 @@ map_url: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2879.668308527235
 ---
 ## Social dinner
 
-[Trattoria Baldini](https://maps.app.goo.gl/XGwPFq5TvBCrwX7AA) · €55 per person
+The social dinner will take place at [Trattoria Baldini](https://maps.app.goo.gl/XGwPFq5TvBCrwX7AA). The price is **€55 per person**.
 
 ### Menu
 
@@ -22,7 +22,7 @@ map_url: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2879.668308527235
 - *Bocconcini di vitella con patate in umido* – Stewed veal with potatoes
 - *Torta della nonna* – Traditional Italian custard tart with pine nuts
 
-Water, house Chianti and coffee are included. The restaurant caters for vegetarian, vegan and other dietary requirements.
+Water, house Chianti and coffee are included. Vegetarian, vegan and other alternatives will be provided to accommodate individual dietary requirements.
 
 ## How to get to Florence
 
@@ -33,9 +33,9 @@ If you travel by plane, the two most convenient airports are:
 - **Florence Amerigo Vespucci Airport (FLR)**, connected to the city centre by tram line T2.
 - **Pisa Galileo Galilei Airport (PSA)**, connected to Florence by the PisaMover shuttle followed by a train, or by direct coach services.
 
-If you travel by train, the main railway station is **[Firenze Santa Maria Novella (SMN)](https://maps.app.goo.gl/KqGes2aTZYrhGtaUA)**. Another convenient station is **[Firenze Rifredi](https://maps.app.goo.gl/dz3iN4M1ptq2raXn7)**, which is the closest railway station to the venue.
+If you travel by train, the main railway station is [Firenze Santa Maria Novella (SMN)](https://maps.app.goo.gl/KqGes2aTZYrhGtaUA). Another convenient station is [Firenze Rifredi](https://maps.app.goo.gl/dz3iN4M1ptq2raXn7), which is the closest railway station to the venue.
 
-If you travel by bus, you can arrive at **[Villa Costanza](https://maps.app.goo.gl/zHcJe4vYSFf6uC3f7)**, a major long-distance coach stop, directly connected to the city centre by tram line T1.
+If you travel by bus, you can arrive at [Villa Costanza](https://maps.app.goo.gl/zHcJe4vYSFf6uC3f7), a major long-distance coach stop, directly connected to the city centre by tram line T1.
 
 ## How to get to the venue
 
