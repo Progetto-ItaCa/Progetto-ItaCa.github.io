@@ -131,12 +131,11 @@ body {
 	font-size: 1.1rem;
 	font-weight: bold;
 	color: #97492C;
-	text-decoration: none;
 	text-transform: uppercase;
 	cursor: pointer;
 }
 
-a:focus, 
+a:focus-visible,
 .nav-label:focus, 
 .hamburger-btn:focus-visible {
 	outline: 2px solid #351E24;
@@ -165,8 +164,6 @@ a:focus,
 .submenu a {
 	padding: 8px 25px;
 	font-size: 1rem;
-	text-decoration: none;
-	color: #97492C;
 	text-align: left;
 }
 
@@ -174,12 +171,15 @@ img[alt='drawing'] {
 	width: 100%;
 }
 
-a:link, a:visited {
+a:any-link {
 	color: #97492C;
+	text-decoration: none;
+	text-underline-offset: .2em;
 }
 
-a:hover {
-	color: #272b2e;
+a:any-link:is(:hover, :focus-visible) {
+	color: #351E24;
+	text-decoration: underline;
 }
 
 p, tbody, li, ul, table {

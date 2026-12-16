@@ -48,11 +48,6 @@
   clip-path: polygon(8% 0, 92% 0, 92% 100%, 50% calc(100% - .45rem), 8% 100%);
 }
 
-.page-languages a:is(:hover, :focus-visible) {
-  text-decoration: underline;
-  text-underline-offset: .3em;
-}
-
 .page-languages a:focus-visible {
   outline: 2px solid #351e24;
   outline-offset: -2px;

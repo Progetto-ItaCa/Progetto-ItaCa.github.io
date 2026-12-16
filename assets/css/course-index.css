@@ -61,7 +61,6 @@
 .course-video {
   grid-template-columns: var(--number) minmax(0, 1fr);
   padding: .15rem 0;
-  text-decoration: none;
 }
 
 .course-number, .course-duration, .course-time {
@@ -69,10 +68,6 @@
   white-space: nowrap;
 }
 .course-number, .course-duration { color: #654538; font-size: .88rem; }
-.course-title, .course-time {
-  text-decoration: underline;
-  text-underline-offset: .17em;
-}
 .course-title { font-weight: 600; overflow-wrap: anywhere; }
 .course-lesson details { margin-left: var(--number); }
 .course-lesson summary {
@@ -100,13 +95,10 @@
   column-gap: .85rem;
   padding: .36rem 0;
   font-size: .94rem;
-  text-decoration: none;
   overflow-wrap: anywhere;
 }
 .course-lesson .course-time { text-align: right; }
 .course-lesson details a span:last-child { color: #351e24; }
-.course-lesson details a:hover span:last-child,
-.course-lesson details a:focus-visible span:last-child { text-decoration: underline; }
 
 @media (max-width: 32rem) {
   .course-index { --number: 1.8rem; }

@@ -10,8 +10,6 @@
 .people h1 { font-size: clamp(1.6rem, 5vw, 2rem); }
 .people h2 { font-size: 1.18rem; padding-top: .25rem; }
 .people ul { list-style: none; padding: 0; }
-.people a { text-underline-offset: .2em; }
-.people a:hover { color: var(--ink); }
 .people :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .people-intro {
@@ -60,8 +58,6 @@
 }
 .people-current li { font-size: 1.05rem; line-height: 1.5; }
 .people-current li a { padding-block: .18rem; }
-.people li a { text-decoration: none; }
-.people li a:is(:hover, :focus-visible),
 .people summary:hover { text-decoration: underline; }
 
 .people-current small {
