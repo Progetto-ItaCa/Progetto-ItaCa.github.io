@@ -8,7 +8,7 @@ html, body { overflow-x: clip; }
   --paper: #fce8ad;
   --body: "Open Sans", sans-serif;
   --head: Montserrat, sans-serif;
-  --indent: 5.1rem;
+  --indent: 7.8rem;
   color: var(--ink);
   text-align: left;
   padding-bottom: 2rem;
@@ -154,10 +154,11 @@ html, body { overflow-x: clip; }
   scroll-margin-top: 4.25rem;
 }
 .fest-anchor { display: block; scroll-margin-top: 4.25rem; }
-.fest-time, .fest-cancelled time {
+.fest-time {
   color: var(--clay);
-  font: 400 1rem/1.55 var(--head);
+  font: 400 .95rem/1.55 var(--head);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .fest-text { overflow-wrap: anywhere; min-width: 0; }
 .fest-who { gap: .15rem .62rem; }
@@ -190,6 +191,8 @@ html, body { overflow-x: clip; }
 }
 .fest-credits h2 { font: 400 1rem var(--head); }
 .fest-credits p, .fest-credits img { margin-top: .7rem; }
+.fest-committee { text-wrap: balance; }
+.fest-committee :is(a, span) { white-space: nowrap; }
 
 /* Keep the media links beside the summary even when the abstract is open. */
 .fest-tools { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: .18rem; }
@@ -265,7 +268,8 @@ html, body { overflow-x: clip; }
 .fest-results .fest-speaker { font-size: .98rem; line-height: 1.5; }
 
 @media (max-width: 44rem) {
-  .fest, .fest-results { --indent: 4.15rem; }
+  .fest { --indent: 7rem; }
+  .fest-results { --indent: 4.15rem; }
   .fest-long { display: none; }
   .fest-short { display: inline; }
   .fest-bar a { min-width: 1.6rem; justify-content: center; min-height: 2.8rem; }
@@ -279,7 +283,7 @@ html, body { overflow-x: clip; }
   .fest-speaker { font-size: 1.01rem; line-height: 1.32; }
   .fest-affiliation { display: block; margin: .12rem 0 .25rem; font-size: .87rem; }
   .fest-affiliation::before { display: none; }
-  .fest-time, .fest-cancelled time { font-size: .92rem; }
+  .fest-time { font-size: .88rem; }
   .fest-topic { font-size: 1rem; }
   .fest-tools { margin-top: .28rem; }
   .fest-material { gap: .85rem; }
@@ -297,6 +301,9 @@ html, body { overflow-x: clip; }
 }
 
 @media (max-width: 32rem) {
+  .fest-day { --indent: 0rem; }
+  .fest-day .fest-talk, .fest-cancelled { display: block; }
+  .fest-time { display: block; margin-bottom: .1rem; }
   .fest-bar a { font-size: .8rem; }
   .fest-bar { gap: 1.2rem; }
   .fest-intro p { margin-top: .55rem; }

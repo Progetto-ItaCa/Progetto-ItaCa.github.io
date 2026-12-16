@@ -1,0 +1,14 @@
+# Member keys refer to the shared profiles in people.yml.
+# Retain the original Fest links for profiles with no URL on the Crew page.
+links:
+  coraglia: https://etagreta.github.io/
+  lanari: https://edolana.github.io/
+
+editions:
+  "2020": [diliberti, lanari, loregian, metere]
+  "2021": [diliberti, lanari, loregian, metere, perrone]
+  "2022": [coraglia, diliberti, loregian, metere, perrone, tendas]
+  "2023": [coraglia, diliberti, loregian, metere, perrone, tendas]
+  "2024": [coraglia, diliberti, loregian, metere, perrone, tendas]
+  "2025": [diliberti, loregian, metere, perrone, tendas]
+  "2026": [diliberti, loregian, perrone, rovelli, tendas, vitale]

@@ -1,0 +1,10 @@
+{%- comment -%}The question period starts when the talk ends. Leave any later gap visible.{%- endcomment -%}
+{%- assign start_time = include.slot.time | prepend: '0' | slice: -5, 5 -%}
+{%- assign next_message = include.next_slot.msg | downcase -%}
+<span class="fest-time">
+  <time datetime="{{ start_time }}">{{ start_time }}</time>
+  {%- if next_message contains 'question' -%}
+    {%- assign end_time = include.next_slot.time | prepend: '0' | slice: -5, 5 -%}
+    &thinsp;–&thinsp;<time datetime="{{ end_time }}">{{ end_time }}</time>
+  {%- endif -%}
+</span>

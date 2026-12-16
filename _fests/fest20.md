@@ -210,8 +210,6 @@ data:
           youtube: "https://youtu.be/RzWa6Cg9_eo"
       - time: "11:45"
         msg: Questions Time
-      - time: "12:00"
-        msg: Lunch break
       - time: "14:00"
         talk:
           id: lore-abs
@@ -249,7 +247,3 @@ data:
       - time: "16:00"
         msg: Free Chat
 ---
-
-## Programme committee
-
-[Beppe Metere](http://math.unipa.it/metere/), [Ivan Di Liberti](https://diliberti.github.io), [Edoardo Lanari](https://edolana.github.io), [Fosco Loregian](http://tetrapharmakon.github.io)

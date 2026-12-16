@@ -49,11 +49,12 @@
     </div>
 
     {% for slot in day.slots %}
+      {% assign next_slot = day.slots[forloop.index] %}
       {% if slot.talk %}
-        {% include fest-talk.html slot=slot day=day edition=page %}
+        {% include fest-talk.html slot=slot day=day edition=page next_slot=next_slot %}
       {% elsif slot.cancelled %}
         <p class="fest-cancelled" id="{{ slot.id }}">
-          <time>{{ slot.time }}</time>
+          {% include fest-time.html slot=slot next_slot=next_slot %}
           <em>{{ slot.cancelled | escape }} · Talk cancelled</em>
         </p>
       {% elsif slot.msg %}
@@ -69,7 +70,21 @@
   </section>
 {% endfor %}
 
+{% assign fest_year = page.data.first.date | date: "%Y" %}
+{% assign committee = site.data.fest_committees.editions[fest_year] %}
 {% assign credits = content | strip %}
-{% if credits != empty %}
-  <div class="fest-credits">{{ credits }}</div>
+{% if committee or credits != empty %}
+  <div class="fest-credits">
+    {% if committee %}
+      <h2 id="programme-committee">Scientific committee</h2>
+      <p class="fest-committee">
+        {% for key in committee %}
+          {% assign member = site.data.people.profiles[key] %}
+          {% assign url = member.url | default: site.data.fest_committees.links[key] %}
+          {% if url %}<a href="{{ url | escape }}">{{ member.name | escape }}</a>{% else %}<span>{{ member.name | escape }}</span>{% endif %}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      </p>
+    {% endif %}
+    {{ credits }}
+  </div>
 {% endif %}
