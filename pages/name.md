@@ -11,7 +11,7 @@ title: The crew running ItaCa
       <a href="mailto:progettoitaca+subscribe@googlegroups.com" title="Send a blank email to subscribe">join the mailing list</a>
       or <a href="https://twitter.com/progetto_itaca">follow us on Twitter</a>.</p>
     </div>
-    <img src="{{ '/assets/images/itaca-crew.svg' | relative_url }}" alt="" width="300" height="106">
+    {% include itaca-crew.svg %}
   </header>
   {% assign profiles = site.data.people.profiles %}
   {% for group in site.data.people.groups %}

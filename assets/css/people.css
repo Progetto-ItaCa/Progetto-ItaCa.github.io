@@ -23,11 +23,15 @@
 .people-intro > div { padding: 1.75rem 0 1.4rem; }
 .people-intro p { margin-top: .65rem; text-wrap: balance; }
 .people-intro a { display: inline-block; }
-.people-intro img {
+.people-intro > svg {
   width: 100%;
   height: auto;
   /* The hull ends at y=84 in the 106-unit drawing. Only the oars dip below the rule. */
   transform: translateY(20.75%);
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #crewStroke { pointer-events: all; }
 }
 
 .people section {
@@ -111,5 +115,5 @@
 @media (max-width: 34rem) {
   .people-intro, .people-current { grid-template-columns: minmax(0, 1fr); }
   .people-intro > div { padding-bottom: 0; }
-  .people-intro img { width: min(60%, 13rem); justify-self: center; }
+  .people-intro > svg { width: min(60%, 13rem); justify-self: center; }
 }
