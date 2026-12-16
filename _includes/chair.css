@@ -1,0 +1,9 @@
+/* Shared by Crew and workshop committees. */
+.people-current small, .committee-name small {
+  color: var(--muted, #6b493d);
+  font: 400 .75rem/1.4 var(--itaca-heading);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.people-current small::before, .committee-name small::before { content: "·"; margin-right: .55rem; }

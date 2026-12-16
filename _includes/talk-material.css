@@ -1,0 +1,24 @@
+/* Shared by Fest and the workshop archive. */
+.fest-material { display: flex; gap: 1.25rem; align-self: start; justify-self: start; }
+.fest-abstract summary, .fest-material a, .fest-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: .44rem;
+  min-height: 1.8rem;
+  color: var(--itaca-link);
+  font: 400 .86rem/1.4 var(--itaca-heading);
+  white-space: nowrap;
+}
+.fest-video svg, .fest-slides svg { width: 1em; height: 1em; }
+.fest-video svg { fill: currentColor; }
+.fest-slides svg {
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+@media (max-width: 44rem) {
+  .fest-material { gap: .85rem; }
+  .fest-material a, .fest-pdf, .fest-abstract summary { min-height: 2rem; font-size: .81rem; gap: .35rem; }
+}

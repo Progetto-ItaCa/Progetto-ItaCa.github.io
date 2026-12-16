@@ -3,12 +3,8 @@ layout: workshop
 edition: '2019'
 section: home
 title: 1st ItaCa Workshop
-banner_alt: The coffered ceiling at the Università degli Studi di Milano
-closing_alt: The arcades of the university courtyard in Milan
 ---
 The first ItaCa Workshop brought the community together at the Department of Mathematics “Federigo Enriques”, Università degli Studi di Milano. There were five talks each day, in Room 9 on Thursday and in the Sala di Rappresentanza on Friday.
-
-{% include workshop/quick-links.html %}
 
 ## What is ItaCa?
 

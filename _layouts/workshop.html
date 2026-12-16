@@ -11,9 +11,6 @@ styles: [workshop]
 <h1>{{ page.title | escape }}</h1>
 {% if page.section == 'home' %}
   <p class="workshop-subtitle">{{ edition.city }} · {{ edition.dates }} {{ edition.year }}</p>
-  {% if edition.banner %}
-    <img class="workshop-banner" src="{{ edition.path | append: 'assets/' | append: edition.banner | relative_url }}" alt="{{ page.banner_alt | escape }}">
-  {% endif %}
 {% elsif archived and page.section == 'venue' %}
   <p class="workshop-note">Local information as published for the {{ page.edition }} workshop.</p>
 {% endif %}

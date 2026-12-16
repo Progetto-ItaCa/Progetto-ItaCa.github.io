@@ -38,5 +38,9 @@
 {% if page.note %}<p class="programme-note">{{ page.note | escape }}</p>{% endif %}
 {% if page.streams %}
   <h2>Session recordings</h2>
-  <ul>{% for stream in page.streams %}<li><a href="{{ stream.url | escape }}">{{ stream.label }}</a></li>{% endfor %}</ul>
+  <ul class="session-recordings">
+    {% for stream in page.streams %}
+      <li>{% include talk-material.html recording=stream.url label=stream.label %}</li>
+    {% endfor %}
+  </ul>
 {% endif %}

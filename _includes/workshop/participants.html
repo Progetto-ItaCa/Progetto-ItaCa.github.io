@@ -1,4 +1,4 @@
-{% if edition.photo and edition.photo_page == 'participants' %}{% include workshop/photo.html %}{% endif %}
+{% if edition.photo %}{% include workshop/photo.html %}{% endif %}
 {% assign participants = data.participants | sort: 'surname' %}
 <ul class="participant-grid">
   {% for person in participants %}

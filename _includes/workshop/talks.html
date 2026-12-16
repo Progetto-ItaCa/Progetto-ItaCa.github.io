@@ -1,4 +1,5 @@
 {% assign speakers = include.entries | sort: 'author.surname' %}
+{% assign workshop_slides = edition.path | append: 'assets/slides/' %}
 <div class="speaker-list">
   {% for talk in speakers %}
     <article class="speaker-entry">
@@ -10,12 +11,7 @@
       <div class="speaker-talk-title">
         {% if talk.abs %}<a href="{{ edition.path | append: 'assets/abstracts/' | append: talk.abs | relative_url }}" target="_blank" rel="noopener">{% endif %}{{ talk.title | escape }}{% if talk.abs %}</a>{% endif %}
       </div>
-      {% if talk.slides or talk.video %}
-        <div class="speaker-links">
-          {% if talk.slides %}<a href="{{ edition.path | append: 'assets/slides/' | append: talk.slides | relative_url }}">Slides (PDF)</a>{% endif %}
-          {% if talk.video %}<a href="{{ talk.video | escape }}">Recording</a>{% endif %}
-        </div>
-      {% endif %}
+      {% include talk-material.html recording=talk.video slides=talk.slides slides_dir=workshop_slides %}
     </article>
   {% endfor %}
 </div>

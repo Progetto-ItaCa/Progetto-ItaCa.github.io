@@ -1,3 +1,5 @@
+---
+---
 .people {
   --ink: #351e24;
   --muted: #6b493d;
@@ -63,14 +65,7 @@
 .people-current li a { padding-block: .18rem; }
 .people summary:hover { text-decoration: underline; }
 
-.people-current small {
-  color: var(--muted);
-  font: 400 .75rem/1.4 Montserrat, sans-serif;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.people-current small::before { content: "·"; margin-right: .55rem; }
+{% include chair.css %}
 
 .people details {
   color: var(--muted);

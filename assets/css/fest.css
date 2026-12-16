@@ -1,3 +1,5 @@
+---
+---
 /* Only loaded by the Fest layout. Keep the months sticky below the site menu. */
 html, body { overflow-x: clip; }
 
@@ -114,7 +116,7 @@ html, body { overflow-x: clip; }
 }
 .fest-short { display: none; }
 .fest-all { white-space: nowrap; }
-.fest-all svg, .fest-query svg, .fest-slides svg {
+.fest-all svg, .fest-query svg {
   width: 1.2em;
   height: 1.2em;
   stroke: currentColor;
@@ -191,22 +193,11 @@ html, body { overflow-x: clip; }
 /* Keep the media links beside the summary even when the abstract is open. */
 .fest-tools { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: .18rem; }
 .fest-tools > * { grid-area: 1 / 1; }
-.fest-material { display: flex; gap: 1.25rem; align-self: start; justify-self: start; }
+{% include talk-material.css %}
 .fest-abstract + .fest-material { margin-left: 6.25rem; }
 .fest-pdf + .fest-material { margin-left: 7.8rem; }
-.fest-abstract summary, .fest-material a, .fest-pdf {
-  display: inline-flex;
-  align-items: center;
-  gap: .44rem;
-  min-height: 1.8rem;
-  color: var(--clay);
-  font: 400 .86rem/1.4 var(--head);
-  white-space: nowrap;
-}
 .fest-pdf { justify-self: start; }
 .fest-abstract[open] summary { color: var(--ink); }
-.fest-video svg, .fest-slides svg { width: 1em; height: 1em; }
-.fest-video svg { fill: currentColor; }
 .fest-body {
   border-left: 2px solid #97492c66;
   margin-top: .45rem;
@@ -276,10 +267,8 @@ html, body { overflow-x: clip; }
   .fest-time { font-size: .88rem; }
   .fest-topic { font-size: 1rem; }
   .fest-tools { margin-top: .28rem; }
-  .fest-material { gap: .85rem; }
   .fest-abstract + .fest-material { margin-left: 5.8rem; }
   .fest-pdf + .fest-material { margin-left: 7.35rem; }
-  .fest-material a, .fest-pdf, .fest-abstract summary { min-height: 2rem; font-size: .81rem; gap: .35rem; }
   .fest-body { margin-left: calc(-1 * var(--indent)); max-width: none; padding-left: .8rem; font-size: .965rem; }
   .fest-discussion { gap: .7rem; }
   .fest-discussion::before, .fest-discussion::after { width: 2.2rem; }

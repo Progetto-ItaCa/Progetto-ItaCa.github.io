@@ -25,12 +25,16 @@
     Notification: 25 November 2025
     Registration: 8 December 2025
   supporters:
-  - image: MATE_logo.jpg
-    name: Università degli Studi di Milano, Dipartimento di Matematica “Federigo Enriques”
-    width: 350
-  - image: DeFENS_logo.jpg
-    name: Università degli Studi di Milano, Dipartimento di Scienze per gli Alimenti, la Nutrizione e l’Ambiente
-    width: 350
+  - image: unimi.svg
+    name: Università degli Studi di Milano
+    department: Dipartimento di Matematica “Federigo Enriques”
+    width: 202
+    url: https://matematica.unimi.it/it
+  - image: unimi.svg
+    name: Università degli Studi di Milano
+    department: Dipartimento di Scienze per gli Alimenti, la Nutrizione e l’Ambiente
+    width: 202
+    url: https://defens.unimi.it/it
 
 - year: '2024'
   number: 5th
@@ -50,7 +54,6 @@
   - image: unipd_logo.png
     name: Università degli Studi di Padova, Dipartimento di Matematica
     width: 440
-  photo_page: speakers
 
 - year: '2023'
   number: 4th
@@ -80,12 +83,10 @@
   dates: 20–21 December
   ends: '2021-12-21'
   path: /ItaCa-21/
-  source: https://genoa-logic-group.github.io/itaca-workshop-2021/
   photo: img/group.jpg
   deadlines:
     Submission: 12 November 2021
     Registration: 26 November 2021
-  photo_page: participants
 
 - year: '2019'
   number: 1st
@@ -93,8 +94,6 @@
   dates: 19–20 December
   ends: '2019-12-20'
   path: /ItaCa-19/
-  source: http://www.mat.unimi.it/users/itaca/
-  banner: images/roofcut.jpg
   deadlines:
     Submission: 15 November 2019
     Registration: 30 November 2019
@@ -104,4 +103,3 @@
     width: 135
     caption: true
     url: https://www.unimi.it/
-  closing_image: images/unicut.jpg

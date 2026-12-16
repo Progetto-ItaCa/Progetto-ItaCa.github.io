@@ -1,7 +1,3 @@
-{% if edition.source %}
-  <p class="workshop-source"><a href="{{ edition.source }}">Original {{ edition.year }} website</a></p>
-{% endif %}
-
 <h2 id="important-dates">Important Dates</h2>
 <table class="important-dates">
   <tbody>
@@ -22,15 +18,13 @@
 {% if edition.supporters %}
   <div class="supporters">
     {% for supporter in edition.supporters %}
-      <div>
+      <div{% if supporter.department %} class="department" lang="it"{% endif %}>
         {% if supporter.url %}<a href="{{ supporter.url | escape }}">{% endif %}
         <img src="{{ edition.path | append: 'assets/' | append: supporter.image | relative_url }}" alt="{{ supporter.name | escape }}" width="{{ supporter.width }}">
+        {% if supporter.department %}<span>{{ supporter.department | escape }}</span>{% endif %}
         {% if supporter.url %}</a>{% endif %}
         {% if supporter.caption %}<p>{{ supporter.name | escape }}</p>{% endif %}
       </div>
     {% endfor %}
   </div>
-{% endif %}
-{% if edition.closing_image %}
-  <img class="workshop-banner" src="{{ edition.path | append: 'assets/' | append: edition.closing_image | relative_url }}" alt="{{ page.closing_alt | escape }}">
 {% endif %}

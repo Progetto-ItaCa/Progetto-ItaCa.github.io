@@ -1,0 +1,20 @@
+{% if include.recording or include.slides %}
+  <div class="fest-material">
+    {% if include.recording and include.recording != empty %}
+      <a class="fest-video" href="{{ include.recording | strip | escape }}" target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 1.5v13L14 8z"/></svg> {{ include.label | default: 'Recording' | escape }}
+      </a>
+    {% endif %}
+    {% if include.slides and include.slides != empty %}
+      {% assign slides = include.slides | strip %}
+      {% assign initial = slides | slice: 0 %}
+      {% unless initial == '/' %}
+        {% assign slides_dir = include.slides_dir | default: '/assets/slides/' %}
+        {% assign slides = slides | prepend: slides_dir %}
+      {% endunless %}
+      <a class="fest-slides" href="{{ slides | relative_url | escape }}" target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 2h8l4 4v12H4Z M11 2v5h5M7 10.5h6M7 14h6"/></svg> Slides
+      </a>
+    {% endif %}
+  </div>
+{% endif %}

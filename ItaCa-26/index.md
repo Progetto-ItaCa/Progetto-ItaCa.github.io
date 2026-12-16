@@ -9,8 +9,6 @@ contact: For workshop enquiries, please contact a member of the organising commi
 {% assign event = site.data.editions | where: 'year', page.edition | first %}
 {% if today > event.ends %}
 The seventh ItaCa Workshop took place in Aula 101 at the Centro Didattico Morgagni, Università degli Studi di Firenze. Alberto Peruzzi gave the guest talk on the development of category theory in Italy.
-
-{% include workshop/quick-links.html %}
 {% else %}
 The ItaCa Workshop is an annual meeting organised by [ItaCa]({{ '/' | relative_url }}), the Italian community of category theorists. It brings together researchers working on category theory and its applications.
 
