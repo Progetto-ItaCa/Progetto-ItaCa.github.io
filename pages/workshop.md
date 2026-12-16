@@ -6,7 +6,7 @@ workshop_index: true
 ---
 # {{ page.title }}
 
-The first ItaCa Workshop took place in Milan in December 2019. Since 2021 the Italian category theory community has met every December to discuss new work in category theory and its applications.
+The first ItaCa Workshop took place in Milan in December 2019. Besides 2020, our community has since met every December to discuss new work in category theory and its applications.
 
 {% assign editions = site.data.editions | sort: 'year' | reverse %}
 <ol class="edition-list">
