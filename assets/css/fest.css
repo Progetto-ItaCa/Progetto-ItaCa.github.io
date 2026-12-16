@@ -1,5 +1,3 @@
----
----
 /* Only loaded by the Fest layout. Keep the months sticky below the site menu. */
 html, body { overflow-x: clip; }
 
@@ -193,7 +191,6 @@ html, body { overflow-x: clip; }
 /* Keep the media links beside the summary even when the abstract is open. */
 .fest-tools { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: .18rem; }
 .fest-tools > * { grid-area: 1 / 1; }
-{% include talk-material.css %}
 .fest-abstract + .fest-material { margin-left: 6.25rem; }
 .fest-pdf + .fest-material { margin-left: 7.8rem; }
 .fest-pdf { justify-self: start; }

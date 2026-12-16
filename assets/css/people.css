@@ -1,5 +1,3 @@
----
----
 .people {
   --ink: #351e24;
   --muted: #6b493d;
@@ -64,8 +62,6 @@
 .people-current li { font-size: 1.05rem; line-height: 1.5; }
 .people-current li a { padding-block: .18rem; }
 .people summary:hover { text-decoration: underline; }
-
-{% include chair.css %}
 
 .people details {
   color: var(--muted);

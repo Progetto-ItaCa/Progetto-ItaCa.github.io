@@ -1,6 +1,6 @@
 ---
 layout: default
-styles: [fest]
+styles: [talk-material, fest]
 ---
 {% assign editions = site.fests | sort: 'url' | reverse %}
 {% assign latest = editions | first %}

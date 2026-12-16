@@ -1,6 +1,6 @@
 ---
 title: The crew running ItaCa
-styles: [people]
+styles: [chair, people]
 ---
 
 <div class="people">

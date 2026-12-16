@@ -1,5 +1,3 @@
----
----
 /* Workshop pages inherit the site header, title spacing, fonts and colours. */
 /* Let the wider of the text column and the menu set both horizontal rules. */
 body.workshop {
@@ -102,7 +100,6 @@ body.workshop {
   gap: .55rem;
   font-family: var(--itaca-heading);
 }
-{% include chair.css %}
 .affiliation {
   display: block;
   font: .9rem/1.4 var(--itaca-body);
@@ -151,7 +148,6 @@ body.workshop {
 .programme-note { font-size: .9rem; text-align: center; }
 .speaker-entry { margin: 0 0 1.35rem; break-inside: avoid; }
 .speaker-talk-title { margin-top: .24rem; line-height: 1.5; }
-{% include talk-material.css %}
 .speaker-entry .fest-material { margin-top: .18rem; }
 .session-recordings { padding: 0; list-style: none; }
 .workshop .sr-only {
