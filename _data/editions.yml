@@ -25,15 +25,17 @@
     Notification: 25 November 2025
     Registration: 8 December 2025
   supporters:
-  - image: unimi.svg
-    name: Università degli Studi di Milano
-    department: Dipartimento di Matematica “Federigo Enriques”
-    width: 202
+  - image: MATE_logo.jpg
+    name: Università degli Studi di Milano, Dipartimento di Matematica “Federigo Enriques”
+    width: 1105
+    height: 507
+    unimi_offset: [36, 1]
     url: https://matematica.unimi.it/it
-  - image: unimi.svg
-    name: Università degli Studi di Milano
-    department: Dipartimento di Scienze per gli Alimenti, la Nutrizione e l’Ambiente
-    width: 202
+  - image: DeFENS_logo.jpg
+    name: Università degli Studi di Milano, Dipartimento di Scienze per gli Alimenti, la Nutrizione e l’Ambiente
+    width: 1181
+    height: 502
+    unimi_offset: [0, 0]
     url: https://defens.unimi.it/it
 
 - year: '2024'

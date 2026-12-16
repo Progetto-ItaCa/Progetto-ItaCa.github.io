@@ -120,19 +120,9 @@ body.workshop {
 .supporters > div { max-width: 100%; text-align: center; }
 .supporters img { display: block; margin-inline: auto; }
 .supporters p { margin: .65rem 0 0; font-size: .92rem; }
-.supporters:has(.department) { column-gap: min(5rem, 7vw); }
-.supporters .department { width: min(100%, 18rem); align-self: flex-start; }
-.supporters .department a {
-  display: block;
-  color: #003366;
-  font: 1rem/1.25 Georgia, serif;
-  text-wrap: balance;
-}
-.supporters .department img {
-  margin-bottom: .75rem;
-  /* Display UniMi’s white web mark in navy against the site background. */
-  filter: brightness(0) saturate(100%) invert(16%) sepia(82%) saturate(1648%) hue-rotate(185deg) brightness(87%) contrast(106%);
-}
+.supporters:has(.department) { flex-wrap: nowrap; gap: 2rem; }
+.supporters .department { width: min(100%, 22rem); min-width: 0; }
+.supporters .department :is(a, svg) { display: block; width: 100%; }
 .workshop .programme-day { font-size: clamp(1.3rem, 3.4vw, 1.6rem); }
 .programme-table { table-layout: fixed; margin: 0 0 1.6rem; }
 .programme-table .time-column { width: 14%; }
@@ -250,7 +240,6 @@ body.workshop {
   .edition-list li { align-items: start; flex-direction: column; }
   .supporters > div:not(:only-child, .department) { max-width: 46%; }
   .supporters:has(.department) { flex-direction: column; gap: 1.8rem; }
-  .supporters .department { align-self: center; }
 }
 @media print {
   .workshop :is(.nav-menu,.hamburger-btn,.other-editions,.venue-grid iframe) { display: none !important; }

@@ -18,10 +18,13 @@
 {% if edition.supporters %}
   <div class="supporters">
     {% for supporter in edition.supporters %}
-      <div{% if supporter.department %} class="department" lang="it"{% endif %}>
+      <div{% if supporter.unimi_offset %} class="department" lang="it"{% endif %}>
         {% if supporter.url %}<a href="{{ supporter.url | escape }}">{% endif %}
+        {%- if supporter.unimi_offset %}
+        {% include workshop/unimi-logo.html %}
+        {% else %}
         <img src="{{ edition.path | append: 'assets/' | append: supporter.image | relative_url }}" alt="{{ supporter.name | escape }}" width="{{ supporter.width }}">
-        {% if supporter.department %}<span>{{ supporter.department | escape }}</span>{% endif %}
+        {% endif %}
         {% if supporter.url %}</a>{% endif %}
         {% if supporter.caption %}<p>{{ supporter.name | escape }}</p>{% endif %}
       </div>

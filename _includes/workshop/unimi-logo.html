@@ -1,0 +1,23 @@
+{% comment %}
+  The original 2025 JPEGs have different margins. Use one coordinate system
+  so the seals, university names and departmental lettering line up.
+{% endcomment %}
+<svg viewBox="0 0 1181 508" role="img" aria-label="{{ supporter.name | escape }}">
+  <defs>
+    <filter id="unimi-clear-paper-{{ forloop.index }}" color-interpolation-filters="sRGB">
+      {% comment %}
+        Estimate the white paper in each pixel from the two inks (navy and
+        grey). Subtract it from both colour and opacity to avoid white edges.
+      {% endcomment %}
+      <feColorMatrix in="SourceGraphic" result="paper" values="
+        0    0 0 0  1
+        0    0 0 0  1
+        0    0 0 0  1
+       -0.2  0 2 0 -0.8" />
+      <feComposite in="SourceGraphic" in2="paper" operator="arithmetic" k2="1" k3="-1" />
+    </filter>
+  </defs>
+  <image href="{{ edition.path | append: 'assets/' | append: supporter.image | relative_url }}"
+         x="{{ supporter.unimi_offset[0] }}" y="{{ supporter.unimi_offset[1] }}"
+         width="{{ supporter.width }}" height="{{ supporter.height }}" filter="url(#unimi-clear-paper-{{ forloop.index }})" />
+</svg>
