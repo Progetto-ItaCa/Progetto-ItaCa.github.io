@@ -1,0 +1,21 @@
+<svg class="mentor-owl" aria-hidden="true" focusable="false" width="120" height="118" viewBox="0 0 120 118" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+  <path d="M34 41H78C47 60 49 81 81 99Q71 104 58 104C32 104 14 75 34 41Z"/>
+  <path d="M48 100V109M42 115A6 6 0 0 1 54 115M71 100V109M65 115A6 6 0 0 1 77 115"
+        fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+  <path d="M79 44Q108 59 110 107C67 93 45 71 79 44Z"/>
+  <path d="M72 69Q77 78 88 85M83 64Q87 71 95 76" stroke="var(--itaca-paper)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <g fill="var(--itaca-paper)">
+    <circle cx="36" cy="71" r="2.7"/>
+    <circle cx="47" cy="73" r="2.7"/>
+    <circle cx="41" cy="82" r="2.7"/>
+  </g>
+  <g class="owl-head">
+    <path d="M15 15Q46 -1 79 15V33Q79 55 47 62Q15 55 15 33Z" stroke="var(--itaca-paper)" stroke-width="6" paint-order="stroke fill"/>
+    <path d="M15 4L47 19L79 4V21H15Z"/>
+    <circle cx="32" cy="31" r="12" fill="var(--itaca-paper)"/>
+    <circle cx="62" cy="31" r="12" fill="var(--itaca-paper)"/>
+    <circle cx="30" cy="30" r="5.8"/>
+    <circle cx="60" cy="30" r="5.8"/>
+    <path d="M47 36L53 42L47 52L41 42Z" fill="var(--itaca-paper)"/>
+  </g>
+</svg>

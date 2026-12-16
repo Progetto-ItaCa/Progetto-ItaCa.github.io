@@ -1,35 +1,33 @@
 ---
 title: ItaCa Mentors
+styles: [teaching-intro, mentors]
 ---
-# ItaCa Mentors
+# {{ page.title }}
 
-<img src="/assets/images/telemachus-up.jpg" width="1280" height="438" alt="" style="width: 100%; height: auto;" />
+<div class="teaching-intro mentor-intro">
+  <p>Just as Athena, in the guise of Mentor, guided Telemachus, the mentors below are happy to guide students and early-career researchers in their exploration of category theory. Feel free to write to any of them for reading recommendations, pointers to the literature, or whatever other guidance a modern-day Telemachus might need.</p>
+  {% include itaca-owl.svg %}
+</div>
 
-
-When Odysseus left for the Trojan War, he placed his friend Mentor in charge of the education of his son Telemachus, and of Odysseus' palace.
-
-This page contains a list of mentors and topics in category theory and nearby areas; each of them is willing to be contacted by young or less young students, to receive pointers to the literature, reading advices, and more in general whatever support Telemachus might need, studying the topics mentioned.
-
-<ul class="mentor-list">
-  {%- assign sorted_mentors = site.data.mentors | sort: "surname" %}
-  {%- for m in sorted_mentors %}
-  <li>
-    <strong>{{ m.name }} {{ m.surname }}</strong> 
-    {%- if m.webpage %} <a href="{{ m.webpage }}">🌐</a> {%- endif %}
-    <a href="mailto:{{ m.email }}">{{ m.email }}</a>
-    <br>
-    {{ m.topics }}
-  </li>
+<ul class="mentor-list" role="list">
+  {%- assign mentors = site.data.mentors | sort: "surname" %}
+  {%- for mentor in mentors %}
+    {%- assign name = mentor.name | append: " " | append: mentor.surname %}
+    <li>
+      <div>
+        <h2>
+          {%- if mentor.webpage and mentor.webpage != empty -%}
+            <a href="{{ mentor.webpage | strip | escape }}" target="_blank" rel="noopener">{{ name | escape }}</a>
+          {%- else -%}
+            {{ name | escape }}
+          {%- endif -%}
+        </h2>
+        <p>{{ mentor.topics | escape }}</p>
+      </div>
+      <a class="mentor-email" href="mailto:{{ mentor.email | escape }}">{{ mentor.email | escape }}</a>
+    </li>
   {%- endfor %}
 </ul>
 
-This mentorship program has replaced the previous one named "the folk ensemble". For more information on what it has been, see [here](ensemble.html).
-
-<hr>
-
-<img src="/assets/images/telemachus-down.jpg" width="1280" height="287" alt="" style="width: 100%; height: auto;" loading="lazy" />
-
-<p style="text-align:right; font-size:small;">
-<em>— The Sorrow of Telemachus</em>, <br>
-Angelica Kauffman (1783)
-</p>
+Our earlier mentoring programme was the [ItaCa Folk Ensemble](ensemble.html).
+{: .page-credits}
