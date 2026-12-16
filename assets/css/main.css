@@ -1,6 +1,3 @@
-@import url('https://fonts.googleapis.com/css?family=Open+Sans|Montserrat&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap');
-
 :root {
 	--itaca-ink: #351E24;
 	--itaca-link: #97492C;
@@ -23,22 +20,22 @@ html, body {
 
 body {
 	font-size: 1rem;
-    font-family: var(--itaca-heading);
-    line-height: 1.6;
-    background-color: var(--itaca-paper);
-    color: var(--itaca-text);
-    text-align: justify;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 0 15px;
+	font-family: var(--itaca-heading);
+	line-height: 1.6;
+	background-color: var(--itaca-paper);
+	color: var(--itaca-text);
+	text-align: justify;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 0 15px;
 }
 
 .nav-label {
-    width: 100%;
-    border: 0;
-    background: none;
-    font: inherit;
-    text-align: left;
+	width: 100%;
+	border: 0;
+	background: none;
+	font: inherit;
+	text-align: left;
 }
 
 .site-header {
@@ -72,13 +69,13 @@ body {
 	height: 20px;
 	position: relative;
 	padding: 0;
-    border: 0;
-    background: transparent;
-    text-align: left;
+	border: 0;
+	background: transparent;
+	text-align: left;
 }
 
-.hamburger-btn span, 
-.hamburger-btn span::before, 
+.hamburger-btn span,
+.hamburger-btn span::before,
 .hamburger-btn span::after {
 	display: block;
 	width: 25px;
@@ -145,7 +142,7 @@ body {
 }
 
 a:focus-visible,
-.nav-label:focus, 
+.nav-label:focus,
 .hamburger-btn:focus-visible {
 	outline: 2px solid var(--itaca-ink);
 	outline-offset: 2px;
@@ -176,10 +173,6 @@ a:focus-visible,
 	text-align: left;
 }
 
-img[alt='drawing'] {
-	width: 100%;
-}
-
 a:any-link {
 	color: var(--itaca-link);
 	text-decoration: none;
@@ -191,12 +184,43 @@ a:any-link:not(.nav-link):where(:hover, :focus-visible) {
 	text-decoration: underline;
 }
 
-p, tbody, li, ul, table {
+p, li, ul {
 	font-family: var(--itaca-body);
 }
 
 main {
+	margin-bottom: 2cm;
 	--thin-rule: 1px solid rgba(53, 30, 36, .22);
+	--title-font: 700 clamp(1.375rem, 7vw, 2rem)/1.2 var(--itaca-heading);
+	--title-top: 1.5rem;
+	--section-gap: 2rem;
+}
+
+@media (max-width: 47rem) {
+	main {
+		--title-top: 1rem;
+		--section-gap: 1.5rem;
+	}
+}
+
+/* Keep the space on the title so ribbons and pennants can hang from the header. */
+main h1 {
+	margin: var(--title-top) 0 1.25rem;
+	font: var(--title-font);
+}
+
+main > h1 + p {
+	margin-top: 0;
+}
+
+main h1, main > h2 {
+	text-align: left;
+	text-wrap: balance;
+}
+
+main > h2 {
+	margin: var(--section-gap) 0 1rem;
+	line-height: 1.3;
 }
 
 .page-credits {
@@ -213,14 +237,6 @@ h1, h2 {
 	color: var(--itaca-ink);
 }
 
-footer {
-	margin-top: 3rem;
-	padding: 1.2rem 0;
-	border-top: 0.2rem solid var(--itaca-ink);
-	font-size: 0.9rem;
-	color: #555;
-}
-
 @media (min-width: 820px) {
 	.hamburger-btn {
 		display: none;
@@ -231,7 +247,7 @@ footer {
 	}
 
 	.nav-menu {
-		display: flex !important;
+		display: flex;
 		flex-direction: row;
 		justify-content: flex-end;
 		width: auto;
@@ -267,25 +283,4 @@ footer {
 		text-align: right;
 		padding: 8px 15px;
 	}
-
-	footer {
-		text-align: right;
-	}
-}
-
-main center:has(> table) {
-    max-width: 100%;
-    overflow-x: auto;
-    text-align: left;
-}
-
-table {
-	border-collapse: collapse;
-	width: 100%;
-}
-
-th, td {
-	padding: 10px;
-	text-align: center;
-	border: 1px solid var(--itaca-ink);
 }

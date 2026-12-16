@@ -3,7 +3,7 @@ title: ItaCa Mentors
 ---
 # ItaCa Mentors
 
-<img src="/assets/images/telemachus-up.jpg" style="width: 100%;" />
+<img src="/assets/images/telemachus-up.jpg" width="1280" height="438" alt="" style="width: 100%; height: auto;" />
 
 
 When Odysseus left for the Trojan War, he placed his friend Mentor in charge of the education of his son Telemachus, and of Odysseus' palace.
@@ -27,7 +27,7 @@ This mentorship program has replaced the previous one named "the folk ensemble".
 
 <hr>
 
-<img src="/assets/images/telemachus-down.jpg" style="width: 100%;" />
+<img src="/assets/images/telemachus-down.jpg" width="1280" height="287" alt="" style="width: 100%; height: auto;" loading="lazy" />
 
 <p style="text-align:right; font-size:small;">
 <em>— The Sorrow of Telemachus</em>, <br>

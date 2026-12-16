@@ -1,8 +1,10 @@
 ---
 title: Corso
+lang: it
+styles: [teaching-intro, course-index]
 ---
 
-{% include course-intro.html lang="it" %}
+{% include course-intro.html %}
 
 ## A chi si rivolge il corso?
 

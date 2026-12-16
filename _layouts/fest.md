@@ -1,9 +1,9 @@
 ---
 layout: default
+styles: [fest]
 ---
 {% assign editions = site.fests | sort: 'url' | reverse %}
 {% assign latest = editions | first %}
-<link rel="stylesheet" href="{{ '/assets/css/fest.css' | relative_url }}">
 <script defer src="{{ '/assets/js/fest.js' | relative_url }}"></script>
 
 <div class="fest" id="fest">

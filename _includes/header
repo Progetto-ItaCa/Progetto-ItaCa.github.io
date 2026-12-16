@@ -7,7 +7,7 @@
   </div>
 
   {% if page.edition %}
-    <a class="workshop-home" href="{{ edition.path | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Workshop {{ page.edition }}</a>
+    <a class="workshop-home" href="{{ edition.path | relative_url | escape }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Workshop {{ page.edition | escape }}</a>
   {% endif %}
 
   <button type="button" class="hamburger-btn"
@@ -17,7 +17,7 @@
     <span aria-hidden="true"></span>
   </button>
 
-  <nav id="main-nav" class="nav-menu" aria-label="{% if page.edition %}Workshop {{ page.edition }}{% else %}Main navigation{% endif %}">
+  <nav id="main-nav" class="nav-menu" aria-label="{% if page.edition %}Workshop {{ page.edition | escape }}{% else %}Main Navigation{% endif %}">
     {%- assign navigation = site.data.navigation %}
     {%- if page.edition %}{% assign navigation = site.data.workshop_nav %}{% endif %}
     {%- for item in navigation %}
@@ -26,18 +26,18 @@
           <button type="button" class="nav-label"
                   aria-expanded="false"
                   aria-controls="submenu-{{ forloop.index }}">
-            {{ item.label }}
+            {{ item.label | escape }}
             <span class="arrow" aria-hidden="true">▾</span>
           </button>
 
           <div class="submenu" id="submenu-{{ forloop.index }}">
             {%- if item.editions %}
               {%- assign latest_workshop = site.data.editions | sort: 'year' | last %}
-              <a href="{{ latest_workshop.path | relative_url }}">{{ latest_workshop.year }}</a>
+              <a href="{{ latest_workshop.path | relative_url | escape }}">{{ latest_workshop.year | escape }}</a>
             {%- endif %}
             {%- for i in item.dropdown %}
-              <a href="{{ i.url | relative_url }}"{% if i.target %} target="{{ i.target }}"{% endif %}>
-                {{ i.label }}
+              <a href="{{ i.url | relative_url | escape }}"{% if i.target %} target="{{ i.target | escape }}"{% endif %}>
+                {{ i.label | escape }}
               </a>
             {%- endfor %}
           </div>
@@ -49,76 +49,11 @@
             {%- assign newest = site[item.collection] | sort: 'url' | last %}
             {%- assign nav_url = newest.url %}
           {%- endif %}
-          <a href="{{ nav_url | relative_url }}" class="nav-link"{% if page.url == nav_url %} aria-current="page"{% endif %}>
-            {{ item.label }}
+          <a href="{{ nav_url | relative_url | escape }}" class="nav-link"{% if page.url == nav_url %} aria-current="page"{% endif %}>
+            {{ item.label | escape }}
           </a>
         {%- endif %}
       </div>
     {%- endfor %}
   </nav>
-
-  <script>
-  {
-    const menu = document.querySelector('.hamburger-btn');
-    const nav = document.getElementById('main-nav');
-    const menuOpen = () => menu.getAttribute('aria-expanded') === 'true';
-
-    let active = null;
-    let preview = false;
-
-    function show(button = null, hover = false) {
-      if (active) active.setAttribute('aria-expanded', 'false');
-      active = button;
-      preview = hover;
-      if (active) active.setAttribute('aria-expanded', 'true');
-    }
-
-    menu.addEventListener('click', () => {
-      show();
-      menu.setAttribute('aria-expanded', String(!menuOpen()));
-    });
-
-    for (const button of nav.querySelectorAll('.nav-label')) {
-      const item = button.parentElement;
-
-      button.addEventListener('click', () => {
-        show(active === button && !preview ? null : button);
-      });
-
-      item.addEventListener('pointerenter', e => {
-        if (e.pointerType === 'mouse' && !menu.offsetWidth && !active) {
-          show(button, true);
-        }
-      });
-
-      item.addEventListener('pointerleave', () => {
-        if (preview && active === button &&
-            !item.contains(document.activeElement)) {
-          show();
-        }
-      });
-    }
-
-    function dismiss(e) {
-      if (active && !active.parentElement.contains(e.target)) show();
-    }
-
-    document.addEventListener('click', dismiss);
-    document.addEventListener('focusin', dismiss);
-
-    document.addEventListener('keydown', e => {
-      if (e.key !== 'Escape') return;
-
-      if (active) {
-        const button = active;
-        const restore = !preview || button.parentElement.contains(e.target);
-        show();
-        if (restore) button.focus();
-      } else if (menu.offsetWidth && menuOpen()) {
-        menu.setAttribute('aria-expanded', 'false');
-        menu.focus();
-      }
-    });
-  }
-  </script>
 </header>

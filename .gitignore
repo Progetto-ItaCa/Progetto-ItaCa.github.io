@@ -1,20 +1,35 @@
-Gemfile.lock
+# Jekyll and Bundler
+/Gemfile.lock
+/vendor/
+/.bundle/
+/_site/
+/.sass-cache/
+/.jekyll-cache/
+/.jekyll-metadata
+
+# Local exports and previews
 *.csv
-vendor/
-_site/*
 *.html
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
 *.json
-!talks.json
+/poster/
 _*
-poster/*
-!_data
-!_layouts
-!_fests
-!_includes
-.bundle/
-!_includes/*.html
-!_includes/workshop/*.html
-!_layouts/workshop.html
+
+# Jekyll sources
+!/_config.yml
+!/_data/
+!/_data/**/*.json
+!/_fests/
+!/_layouts/
+!/_layouts/**/*.html
+!/_includes/
+!/_includes/**/*.html
+!/_archive/
+
+# LaTeX build products
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.xdv
+*.synctex.gz
+.DS_Store

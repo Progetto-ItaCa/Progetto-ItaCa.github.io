@@ -1,9 +1,9 @@
 ---
 title: The crew running ItaCa
+styles: [people]
 ---
 
 <div class="people">
-  <link rel="stylesheet" href="{{ '/assets/css/people.css' | relative_url }}">
   <header class="people-intro">
     <div>
       <h1>{{ page.title }}</h1>

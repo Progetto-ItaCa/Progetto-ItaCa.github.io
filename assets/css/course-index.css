@@ -45,6 +45,13 @@
   background: rgba(255,255,255,.35);
 }
 
+.course-field input:focus {
+  outline: 2px solid transparent;
+  border-color: #97492c;
+  box-shadow: inset 0 0 0 1px #97492c;
+  background-color: rgba(255,255,255,.55);
+}
+
 .course-field input::placeholder { color: #705043; opacity: 1; }
 .course-search [role="status"] { margin: .45rem 0 0; font-size: .9rem; }
 .course-search [role="status"]:empty { margin: 0; }
@@ -59,7 +66,7 @@
 }
 .course-row { grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
 .course-video {
-  grid-template-columns: var(--number) minmax(0, 1fr);
+  grid-template-columns: var(--number) minmax(0, 1fr) auto;
   padding: .15rem 0;
 }
 
@@ -100,26 +107,6 @@
 .course-lesson .course-time { text-align: right; }
 .course-lesson details a span:last-child { color: #351e24; }
 
-@media (max-width: 32rem) {
-  .course-index { --number: 1.8rem; }
-  .course-lesson details { margin-left: 0; }
-  .course-lesson summary { margin-left: var(--number); padding-block: .3rem; }
-  .course-lesson details ul { padding-left: .5rem; }
-  .course-lesson details a { column-gap: .65rem; }
-  .course-lesson .course-note { margin-left: var(--number); }
-}
-
-.course-field input:focus {
-  outline: 2px solid transparent;
-  border-color: #97492c;
-  box-shadow: inset 0 0 0 1px #97492c;
-  background-color: rgba(255,255,255,.55);
-}
-
-.course-video {
-  grid-template-columns: var(--number) minmax(0, 1fr) auto;
-}
-
 .course-teacher {
   margin-inline: 1rem .5rem;
   font-size: .88rem;
@@ -135,4 +122,13 @@
     grid-column: 2;
     margin: 0;
   }
+}
+
+@media (max-width: 32rem) {
+  .course-index { --number: 1.8rem; }
+  .course-lesson details { margin-left: 0; }
+  .course-lesson summary { margin-left: var(--number); padding-block: .3rem; }
+  .course-lesson details ul { padding-left: .5rem; }
+  .course-lesson details a { column-gap: .65rem; }
+  .course-lesson .course-note { margin-left: var(--number); }
 }

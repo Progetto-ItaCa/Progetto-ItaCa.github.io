@@ -9,3 +9,17 @@ markdown: kramdown
 collections:
   fests:
     output: true
+
+# Jekyll 3 replaces its default exclusions when this list is set.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - MAKE
+  - flake.lock
+  - flake.nix
+  - gemset.nix
+  - assets/banner/MAKE
+  - assets/banner/ban.tex
+  - assets/fest25/abstract_Xabi.tex

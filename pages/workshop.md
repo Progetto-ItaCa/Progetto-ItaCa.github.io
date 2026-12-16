@@ -1,5 +1,6 @@
 ---
 layout: default
+styles: [workshop]
 title: ItaCa Workshops
 workshop_index: true
 ---

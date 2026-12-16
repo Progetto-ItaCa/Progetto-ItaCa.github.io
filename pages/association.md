@@ -2,14 +2,14 @@
 title: ItaCa Association 
 ---
 
-## Towards the Legal Constitution of ItaCa (the Italian Category Theory Association)
+# Towards the Legal Constitution of ItaCa (the Italian Category Theory Association)
 
 ItaCa was born out of the desire to create a shared space for those working in category theory and its applications to mathematics, logic, theoretical computer science, and other areas of contemporary research, both in Italy and abroad. Over recent years, ItaCa has promoted meetings, seminars, workshops, and opportunities for academic exchange, helping to make a rich community—often scattered across different disciplines, locations, and generations—more visible and cohesive.
 
 Today, we want to take a step further: to legally constitute ItaCa as a scientific association. This will allow us to provide continuity to the activities already underway, support new initiatives, and build a stable, transparent structure open to the participation of the community.
 
 
-### Why Establish an Association?
+## Why Establish an Association?
 
 The legal constitution of ItaCa is not a mere formality. It is a necessary step to provide the community with a stable tool capable of supporting scientific and educational activities over time. Becoming an official association will make it possible to:
 
@@ -22,7 +22,7 @@ The legal constitution of ItaCa is not a mere formality. It is a necessary step 
 
 In doing so, ItaCa can become not just an informal network of contacts, but a truly shared scientific infrastructure.
 
-### The Mission of ItaCa
+## The Mission of ItaCa
 
 ItaCa’s mission is to promote the development, dissemination, and recognition of category theory and its applications.
 
@@ -30,7 +30,7 @@ The association aims to foster dialogue between different fields: algebra, topol
 
 Furthermore, ItaCa wishes to support the training of future generations by promoting seminars, schools, workshops, educational materials, and academic mentoring initiatives, with a particular focus on inclusion, the circulation of ideas, and building an open, cooperative community.
 
-<!-- 
+{% comment %}
 ### Support the Creation of the Association
 
 To launch the legal constitution process of the association, ItaCa needs to cover some initial expenses: drafting the articles of association and bylaws, registration, potential tax and administrative requirements, digital tools, and initial organisational activities.
@@ -44,14 +44,4 @@ All donations received during this phase will be used exclusively for the consti
 To ensure that the fundraising for ItaCa's constitutional expenses is transparent and traceable, we have decided to use a dedicated crowdfunding platform.
 
 To donate, simply [follow the link](https://buonacausa.org/cause/itaca)  and choose your amount.
--->
-
-
-
-
-
-
-
-
-
-
+{% endcomment %}

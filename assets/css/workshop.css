@@ -1,4 +1,4 @@
-/* The shared header, brand colours, fonts and keyboard behaviour come from main.css. */
+/* Workshop pages inherit the site header, title spacing, fonts and colours. */
 body.workshop {
   max-width: 67rem;
   text-align: left;
@@ -8,24 +8,16 @@ body.workshop {
   margin-inline: auto;
   overflow-wrap: anywhere;
 }
-.workshop main, .workshop-index main {
-  padding-top: 1.9rem;
-  font-size: 1.05rem;
-}
-.workshop :is(h1, h2, h3), .workshop-index h1 {
+.workshop main { margin-bottom: 0; }
+.workshop main, .workshop-index main { font-size: 1.05rem; }
+.workshop :is(h2, h3) {
   font-weight: 400;
   line-height: 1.22;
   color: var(--itaca-ink);
   text-align: left;
 }
-.workshop h1, .workshop-index h1 {
-  font-size: clamp(2rem, 5vw, 2.625rem);
-  margin: 0 0 1.1rem;
-  line-height: 1.1;
-  letter-spacing: -.025em;
-}
 .workshop h2 {
-  margin: 1.85rem 0 .85rem;
+  margin: var(--section-gap) 0 .85rem;
   font-size: clamp(1.38rem, 3.6vw, 1.78rem);
 }
 .workshop h3 { font-size: 1.25rem; }
@@ -62,6 +54,11 @@ body.workshop {
   margin: 1rem 0;
   padding-left: 1.2rem;
   border-left: .18rem solid var(--itaca-link);
+}
+.workshop table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--itaca-body);
 }
 .workshop :is(th,td) {
   padding: .5rem .35rem;
@@ -167,6 +164,7 @@ body.workshop {
 }
 .other-editions a:first-child { font-weight: 600; margin-right: auto; }
 .workshop-footer {
+  border-top: .2rem solid var(--itaca-ink);
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -197,12 +195,11 @@ body.workshop {
   .workshop .site-header { flex-wrap: wrap; }
   .workshop .hamburger-btn { display: block; }
   .workshop .nav-menu {
-    display: none !important;
+    display: none;
     flex: none;
     width: 100%;
     flex-direction: column;
   }
-  .workshop .hamburger-btn[aria-expanded="true"] ~ .nav-menu { display: flex !important; }
   .workshop .nav-item { margin-left: 0; border-top: 1px solid rgba(53,30,36,.12); }
   .workshop .nav-link { padding: .8rem 0; }
 }
@@ -212,7 +209,7 @@ body.workshop {
 }
 @media (max-width: 42rem) {
   .workshop .workshop-home { margin-left: .65rem; font-size: clamp(.86rem, 3.8vw, 1rem); }
-  .workshop main, .workshop-index main { font-size: 1rem; padding-top: 1.5rem; }
+  .workshop main, .workshop-index main { font-size: 1rem; }
   .committee-grid, .participant-grid, .venue-grid { grid-template-columns: 1fr; }
   .programme-table .time-column { width: 17%; }
   .workshop .programme-time { font-size: .88rem; }

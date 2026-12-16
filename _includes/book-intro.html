@@ -1,5 +1,4 @@
-{%- if include.lang == "en" or page.name == "book-eng.md" %}
-  {%- assign book_lang = "en" %}
+{%- if page.lang == "en" %}
   {%- assign book_heading = "A book on category theory" %}
   {%- assign book_label = "Read the latest draft of ItaCa’s book on category theory (PDF in Italian, opens in a new tab)" %}
   {%- assign book_title = "Open the PDF in a new tab" %}
@@ -7,7 +6,6 @@
     Written entirely in Italian, this book grew out of <a href="course-eng.html">ItaCa’s course on category theory</a>, and it aims to provide an introduction to category theory and its applications.
   {%- endcapture %}
 {%- else %}
-  {%- assign book_lang = "it" %}
   {%- assign book_heading = "Libro di teoria delle categorie" %}
   {%- assign book_label = "Leggi l’ultima bozza del libro di teoria delle categorie di ItaCa" %}
   {%- assign book_title = "Apri il PDF in una nuova scheda" %}
@@ -17,8 +15,8 @@
     categorie e alle sue applicazioni, interamente in italiano.
   {%- endcapture %}
 {%- endif %}
-<div class="teaching-intro book-intro" lang="{{ book_lang }}">
-  {% include teaching-heading.html section="book" lang=book_lang title=book_heading -%}
+<div class="teaching-intro book-intro" lang="{{ page.lang }}">
+  {% include teaching-heading.html section="book" lang=page.lang title=book_heading -%}
   <p>
     {{ book_text }}
   </p>
@@ -42,7 +40,7 @@
     </svg>
   </a>
   <small class="book-hint">
-    {%- if book_lang == "en" -%}
+    {%- if page.lang == "en" -%}
       Click the cover to read the latest draft.
     {%- else -%}
     Clicca sulla copertina per leggere l’ultima bozza.

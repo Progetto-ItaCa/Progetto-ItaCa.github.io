@@ -92,14 +92,20 @@
   const normalize = text => text.toLowerCase().normalize('NFD')
     .replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}∞]+/gu, ' ').trim();
 
-  // Read the same server-rendered titles, affiliations and abstracts that visitors see.
   const items = Array.from(fest.querySelectorAll('.fest-talk'), row => ({
     row,
     year: row.dataset.year,
-    video: Boolean(row.querySelector('.fest-video')),
-    text: normalize(Array.from(row.querySelectorAll('.fest-when, .fest-topic, .fest-who, .fest-body'),
-      field => field.textContent).join(' '))
+    video: Boolean(row.querySelector('.fest-video'))
   }));
+
+  // Year and recording filters don't need to read any abstracts.
+  function searchText(item) {
+    if (item.text === undefined) {
+      const fields = item.row.querySelectorAll('.fest-when, .fest-topic, .fest-who, .fest-body');
+      item.text = normalize(Array.from(fields, field => field.textContent).join(' '));
+    }
+    return item.text;
+  }
 
   const previous = Array.from(year.options).find(option =>
     option.dataset.url && document.referrer &&
@@ -117,8 +123,8 @@
     let total = 0;
     for (const item of items) {
       const match = (!year.value || year.value === item.year) &&
-        (!video.checked || item.video) && words.every(word => item.text.includes(word));
-      item.row.hidden = !match;
+        (!video.checked || item.video) && words.every(word => searchText(item).includes(word));
+      item.row.toggleAttribute('hidden', !match);
       if (match) total++;
     }
     count.textContent = total + (total === 1 ? ' talk' : ' talks');
