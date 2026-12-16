@@ -93,7 +93,14 @@ html, body { overflow-x: clip; }
   background: var(--paper);
   border-bottom: var(--thin-rule);
 }
-.fest-bar nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 1.8rem); }
+
+.fest-bar nav {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: space-around;
+}
+
 .fest-bar a, .fest-back, .fest-end a {
   display: inline-flex;
   align-items: center;
@@ -261,7 +268,6 @@ html, body { overflow-x: clip; }
   .fest, .fest-results { --indent: 4.15rem; }
   .fest-long { display: none; }
   .fest-short { display: inline; }
-  .fest-bar nav { gap: 0; justify-content: space-between; flex: 1; }
   .fest-bar a { min-width: 1.6rem; justify-content: center; min-height: 2.8rem; }
   .fest-intro { padding-top: 1.25rem; margin-bottom: .75rem; }
   .fest-bunting { width: clamp(5rem, 24vw, 7.5rem); right: 0; }
