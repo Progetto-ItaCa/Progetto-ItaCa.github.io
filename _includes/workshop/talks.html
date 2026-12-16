@@ -4,7 +4,7 @@
   {% for talk in speakers %}
     <article class="speaker-entry">
       <h2 class="speaker-name">
-        {% if talk.url %}<a href="{{ talk.url | escape }}">{% endif %}{{ talk.author.name | escape }} {{ talk.author.surname | escape }}{% if talk.url %}</a>{% endif %}
+        {{ talk.author.name | escape }} {{ talk.author.surname | escape }}
         {% if talk.kind == 'guest' %}<span class="guest-label">Guest talk</span>{% endif %}
       </h2>
       {% if talk.author.affiliation %}<span class="affiliation">{{ talk.author.affiliation | escape }}</span>{% endif %}

@@ -10,6 +10,18 @@ venue:
 - Milano, Italy
 map_url: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5595.532744186517!2d9.2272821!3d45.474509999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6f35ab634f3%3A0xb55f07b938092c45!2sVia%20Luigi%20Mangiagalli%2C%2025%2C%2020133%20Milano%20MI!5e0!3m2!1sit!2sit!4v1758384078097!5m2!1sit!2sit
 ---
+## Social dinner
+
+The dinner took place at [Birrificio Lambrate, via Golgi](https://maps.app.goo.gl/DR9FvNyQFQyYv5yq8) on Monday 22 December at 20:00. It cost €40 per person. The organisers covered the cost for speakers.
+
+### Menu
+
+- Milanese risotto with saffron and Casoretto beer, also available in vegetarian and vegan versions
+- Goulash alla Lambrate with polenta
+- Vegetarian option of polenta with porcini mushrooms and toma cheese
+- Vegan option of polenta with porcini mushrooms
+- Two drinks, water and coffee
+
 ## Where to go for lunch
 
 - Bar Mida (Shambar), via Botticelli 22, 170m from venue

@@ -2,11 +2,8 @@
 layout: default
 styles: [workshop]
 ---
-{% assign edition = site.data.editions | where: 'year', page.edition | first %}
+{% include workshop/edition.html %}
 {% assign data = site.data.workshops[page.edition] %}
-{% assign today = site.time | date: '%Y-%m-%d' %}
-{% assign archived = false %}
-{% if today > edition.ends %}{% assign archived = true %}{% endif %}
 
 <h1>{{ page.title | escape }}</h1>
 {% if page.section == 'home' %}

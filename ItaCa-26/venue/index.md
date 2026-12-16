@@ -11,6 +11,19 @@ venue:
 - 50134 Firenze, Italia
 map_url: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2879.6683085272352!2d11.245166399999999!3d43.8004953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a568417b78171%3A0x654bf8c1e3fb63f2!2sUniversit%C3%A0%20degli%20Studi%20di%20Firenze%20-%20Centro%20Didattico%20Morgagni!5e0!3m2!1sit!2sfr!4v1790372866748!5m2!1sit!2sfr
 ---
+## Social dinner
+
+[Trattoria Baldini](https://maps.app.goo.gl/XGwPFq5TvBCrwX7AA) · €55 per person
+
+### Menu
+
+- *Bruschetta di cavolo nero e fagioli* – Toasted bread with Tuscan kale and beans
+- *Penne al ragù di cinghiale* – Penne with wild boar ragù
+- *Bocconcini di vitella con patate in umido* – Stewed veal with potatoes
+- *Torta della nonna* – Traditional Italian custard tart with pine nuts
+
+Water, house Chianti and coffee are included. The restaurant caters for vegetarian, vegan and other dietary requirements.
+
 ## How to get to Florence
 
 Florence is the capital of Tuscany, in central Italy. You can easily get there by plane, train or bus.

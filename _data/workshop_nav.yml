@@ -6,5 +6,6 @@
   url: Participants/
 - label: Registration
   url: register-submit/
+  current_only: true
 - label: Local Info
   url: venue/

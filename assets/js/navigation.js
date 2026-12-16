@@ -3,6 +3,24 @@
   const nav = document.getElementById('main-nav');
   const menuOpen = () => menu.getAttribute('aria-expanded') === 'true';
 
+  const workshopHome = document.querySelector('.workshop-home');
+  if (workshopHome) {
+    const header = workshopHome.closest('.site-header');
+
+    function fitWorkshopMenu() {
+      // Measure the actual row, including the loaded font and this edition’s links.
+      header.classList.remove('is-compact');
+      if (menu.offsetWidth) return; // Mobile layout is already active.
+      const wrapped = nav.getBoundingClientRect().top >= workshopHome.getBoundingClientRect().bottom;
+      if (wrapped) header.classList.add('is-compact');
+      else menu.setAttribute('aria-expanded', 'false');
+    }
+
+    fitWorkshopMenu();
+    document.fonts.ready.then(fitWorkshopMenu);
+    window.addEventListener('resize', fitWorkshopMenu);
+  }
+
   let active = null;
   let preview = false;
 

@@ -1,12 +1,15 @@
 ---
 ---
 /* Workshop pages inherit the site header, title spacing, fonts and colours. */
+/* Let the wider of the text column and the menu set both horizontal rules. */
 body.workshop {
-  max-width: 67rem;
+  width: fit-content;
+  max-width: 100%;
   text-align: left;
 }
 .workshop main, .workshop .other-editions {
-  max-width: 48.125rem;
+  width: 48.125rem;
+  max-width: 100%;
   margin-inline: auto;
   overflow-wrap: anywhere;
 }
@@ -24,10 +27,9 @@ body.workshop {
 }
 .workshop h3 { font-size: 1.25rem; }
 .workshop p { margin: 0 0 1rem; }
-/* Keep running text at its natural weight, with a second cue besides colour. */
-.workshop main :is(p, li, .programme-day, h3) > a:where(:not(:hover, :focus-visible)) {
-  text-decoration: underline 1px;
-  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+:is(.workshop, .workshop-index) a:any-link:where(:hover, :focus-visible) {
+  color: var(--itaca-ink);
+  text-decoration: none;
 }
 .workshop .site-header {
   --menu-gap: 1.32rem;
@@ -40,10 +42,6 @@ body.workshop {
   white-space: nowrap;
 }
 .workshop .hamburger-btn { margin-left: auto; }
-.workshop .nav-link[aria-current] {
-  text-decoration: underline;
-  text-underline-offset: .35em;
-}
 .workshop .workshop-subtitle {
   margin: -.68rem 0 1.3rem;
   color: var(--itaca-link);
@@ -213,22 +211,29 @@ body.workshop {
 .edition-list span { font-size: .94rem; }
 .edition-links { display: flex; gap: 1.2rem; font-size: .96rem; }
 
-@media (min-width: 820px) and (max-width: 67.99rem) {
-  .workshop .site-header { flex-wrap: wrap; }
-  .workshop .hamburger-btn { display: block; }
+@media (min-width: 820px) {
+  .workshop .site-header { flex-wrap: wrap; justify-content: center; }
   .workshop .nav-menu {
-    display: none;
     flex: none;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--menu-gap);
+  }
+  .workshop .nav-item { margin-left: 0; }
+
+  /* Use the mobile menu as soon as the full row no longer fits. */
+  .workshop .site-header.is-compact { justify-content: flex-start; }
+  .is-compact .hamburger-btn { display: block; }
+  .is-compact .hamburger-btn[aria-expanded="false"] ~ .nav-menu { display: none; }
+  .workshop .is-compact .nav-menu {
     width: 100%;
     flex-direction: column;
+    padding-top: 10px;
+    gap: 0;
   }
-  .workshop .nav-item { margin-left: 0; border-top: 1px solid rgba(53,30,36,.12); }
-  .workshop .nav-link { padding: .8rem 0; }
-}
-@media (min-width: 68rem) {
-  .workshop .site-header { justify-content: center; }
-  .workshop .nav-menu { flex: none; gap: var(--menu-gap); }
-  .workshop .nav-item { margin-left: 0; }
+  .is-compact .nav-item { border-top: 1px solid rgba(53,30,36,.12); }
+  .is-compact .nav-link { padding: .8rem 0; }
 }
 @media (max-width: 42rem) {
   .workshop .site-header { --menu-gap: .66rem; }

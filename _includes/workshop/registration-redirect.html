@@ -1,0 +1,14 @@
+{%- assign destination = edition.path | append: 'venue/' -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Info · ItaCa {{ edition.year }}</title>
+  <link rel="canonical" href="{{ destination | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ destination | relative_url }}">
+</head>
+<body>
+  <p><a href="{{ destination | relative_url }}">Local Info · ItaCa {{ edition.year }}</a></p>
+</body>
+</html>

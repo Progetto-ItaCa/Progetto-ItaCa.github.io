@@ -21,6 +21,7 @@
     {%- assign navigation = site.data.navigation %}
     {%- if page.edition %}{% assign navigation = site.data.workshop_nav %}{% endif %}
     {%- for item in navigation %}
+      {%- if archived and item.current_only %}{% continue %}{% endif %}
       <div class="nav-item">
         {%- if item.dropdown %}
           <button type="button" class="nav-label"

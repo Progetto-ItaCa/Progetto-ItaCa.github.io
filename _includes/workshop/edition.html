@@ -1,0 +1,4 @@
+{%- assign edition = site.data.editions | where: 'year', page.edition | first -%}
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign archived = false -%}
+{%- if today > edition.ends -%}{%- assign archived = true -%}{%- endif -%}

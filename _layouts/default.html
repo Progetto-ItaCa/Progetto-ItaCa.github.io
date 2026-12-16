@@ -1,3 +1,7 @@
+{%- if page.edition -%}{%- include workshop/edition.html -%}{%- endif -%}
+{%- if archived and page.section == 'registration' -%}
+  {%- include workshop/registration-redirect.html -%}
+{%- else -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
@@ -34,9 +38,6 @@
   {% endif %}
 </head>
 <body{% if page.edition %} class="workshop"{% elsif page.workshop_index %} class="workshop-index"{% endif %}>
-  {% if page.edition -%}
-  {% assign edition = site.data.editions | where: 'year', page.edition | first %}
-  {% endif -%}
   {% include header %}
   <main>
     {{ content }}
@@ -47,3 +48,4 @@
   {% endif %}
 </body>
 </html>
+{% endif %}

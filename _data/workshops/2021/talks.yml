@@ -42,7 +42,6 @@
   title: Doctrines, modalities and comonads
   abs: DagninoF.pdf
   slot: 2c
-  url: https://fdgn.github.io
 
 - author:
     name: Ivan
@@ -51,7 +50,6 @@
   title: Givant, Morley, Zilber
   abs: DiLibertiI.pdf
   slot: 6c
-  url: https://diliberti.github.io/
   video: https://www.youtube.com/watch?v=9cGgOmnqzvE
 
 - author:
@@ -70,7 +68,6 @@
   title: Semi-abelian categories, Hopf algebras and internal groupoids
   abs: GranM.pdf
   slot: 4a
-  url: https://perso.uclouvain.be/marino.gran/
   slides: GranM.pdf
 
 - author:
@@ -89,7 +86,6 @@
   title: Some developments on existence and uniqueness of DG-enhancements
   abs: LorenzinA.txt
   slot: 4c
-  url: https://sites.google.com/view/antonio-lorenzin
 
 - author:
     name: Guglielmo
@@ -98,7 +94,6 @@
   title: E_k-centers of monoidal infinity categories
   abs: NoceraG.txt
   slot: 5b
-  url: https://uz.sns.it/~Wilhelm795/
   slides: NoceraG.pdf
 
 - author:
@@ -108,7 +103,6 @@
   title: Escrows are optics
   abs: PalombiD.pdf
   slot: 1c
-  url: https://dpl0a.github.io/
 
 - author:
     name: Emanuele
@@ -143,7 +137,6 @@
   title: Applications of (weak) generalized existential completions to regular and exact Morita-equivalences
   abs: TrottaD.pdf
   slot: 2a
-  url: https://trottadavide.github.io/
 
 - author:
     name: Joshua Liam
