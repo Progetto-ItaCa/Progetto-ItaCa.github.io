@@ -6,7 +6,7 @@ title: 1st ItaCa Workshop
 banner_alt: The coffered ceiling at the Università degli Studi di Milano
 closing_alt: The arcades of the university courtyard in Milan
 ---
-The first ItaCa Workshop brought the community together at the Department of Mathematics “Federigo Enriques”, Università degli Studi di Milano. The organisers especially encouraged young researchers to take part. There were five talks each day, in Room 9 on Thursday and in the Sala di Rappresentanza on Friday.
+The first ItaCa Workshop brought the community together at the Department of Mathematics “Federigo Enriques”, Università degli Studi di Milano. There were five talks each day, in Room 9 on Thursday and in the Sala di Rappresentanza on Friday.
 
 {% include workshop/quick-links.html %}
 
@@ -20,5 +20,3 @@ The first ItaCa Workshop brought the community together at the Department of Mat
 <p>Our inaugural Christmas workshop will hopefully bring together most of us, get us to know each other, and allow us to discuss our research in a friendly environment. Our hope is that there will be other such modest but sincere events meant to connect and unify the community we form.</p>
 <p>See you in ItaCa.</p>
 </blockquote>
-
-The original workshop website was powered by [monads](https://jaspervdj.be/hakyll/).
