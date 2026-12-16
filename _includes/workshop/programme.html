@@ -1,0 +1,42 @@
+{% for day in data.schedule %}
+  <h2 class="programme-day" id="day-{{ forloop.index }}">{{ day.day }}{% if day.room %} · <a href="{{ edition.path | append: 'venue/' | relative_url }}">{{ day.room }}</a>{% endif %}</h2>
+  {% assign timed = day.slots | where_exp: "s", "s.end != nil" %}
+  <table class="programme-table" aria-labelledby="day-{{ forloop.index }}">
+    <colgroup>
+      <col class="time-column">
+      {% if timed.size > 0 %}<col class="time-column">{% endif %}
+      <col>
+    </colgroup>
+    <thead class="sr-only">
+      <tr><th scope="col">Start</th>{% if timed.size > 0 %}<th scope="col">End</th>{% endif %}<th scope="col">Session</th></tr>
+    </thead>
+    <tbody>
+      {% for slot in day.slots %}
+        <tr class="programme-{{ slot.type }}">
+          <td class="programme-time">{{ slot.start }}</td>
+          {% if timed.size > 0 %}<td class="programme-time">{{ slot.end }}</td>{% endif %}
+          <td class="programme-details">
+            {% if slot.type == 'talk' %}
+              {% assign talk = data.talks | where: 'slot', slot.id | first %}
+              {% if talk %}
+                <span class="programme-speaker">
+                  {% if talk.abs %}<a href="{{ edition.path | append: 'assets/abstracts/' | append: talk.abs | relative_url }}" target="_blank" rel="noopener" title="{{ talk.title | escape }}">{% endif %}{{ talk.author.name | escape }} {{ talk.author.surname | escape }}{% if talk.abs %}<span class="sr-only">, abstract in new tab</span></a>{% endif %}
+                  {% if talk.kind == 'guest' %}<span class="guest-label">Guest talk</span>{% endif %}
+                </span>
+              {% else %}
+                {{ slot.label | default: 'To be announced' | escape }}
+              {% endif %}
+            {% else %}
+              {{ slot.label | escape }}
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endfor %}
+{% if page.note %}<p class="programme-note">{{ page.note | escape }}</p>{% endif %}
+{% if page.streams %}
+  <h2>Session recordings</h2>
+  <ul>{% for stream in page.streams %}<li><a href="{{ stream.url | escape }}">{{ stream.label }}</a></li>{% endfor %}</ul>
+{% endif %}

@@ -16,3 +16,5 @@ poster/*
 !_includes
 .bundle/
 !_includes/*.html
+!_includes/workshop/*.html
+!_layouts/workshop.html

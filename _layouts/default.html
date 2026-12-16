@@ -5,12 +5,15 @@
   <meta charset="utf-8" />
   <meta http-equiv="x-ua-compatible" content="ie=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{{ page.title }}</title>
+  <title>{{ page.title | escape }}{% if page.edition %} · ItaCa {{ page.edition }}{% endif %}</title>
 
   <link rel="icon" href="{{ site.favicon | relative_url }}?v=4" sizes="16x16 32x32 48x48" type="image/x-icon" />
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}?v=5" sizes="any" type="image/svg+xml" />
 
-  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
+  {% if page.edition or page.workshop_index %}
+  <link rel="stylesheet" href="{{ '/assets/css/workshop.css' | relative_url }}">
+  {% endif %}
   {% if page.elephant %}
   <style>{% include elephant.css %}</style>
   {% endif %}
@@ -34,16 +37,19 @@
   </script>
   </head>
 
- <body>
-  {% include header %} 
+ <body{% if page.edition %} class="workshop"{% elsif page.workshop_index %} class="workshop-index"{% endif %}>
+  {% if page.edition %}
+    {% assign edition = site.data.editions | where: 'year', page.edition | first %}
+  {% endif %}
+  {% include header %}
 
   <main role="main">
    {{ content }}
   </main>
+  {% if page.edition %}{% include workshop/footer.html %}{% endif %}
   {% if page.elephant %}
   <script>{% include elephant.js %}</script>
   {% endif %}
+  {% unless page.edition %}<p style="margin-bottom:2cm;"></p>{% endunless %}
  </body>
-
- <p style="margin-bottom:2cm;" ></p>
 </html>

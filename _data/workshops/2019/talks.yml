@@ -1,0 +1,79 @@
+- author:
+    name: Stefano
+    surname: Ariotta
+    affiliation: University of Münster
+  title: Coherent chain complexes and Beilinson t-structures
+  abs: abstract-Ariotta.pdf
+  slot: '8'
+
+- author:
+    name: Jacopo
+    surname: Emmenegger
+    affiliation: Università degli Studi di Genova
+  title: Local cartesian closure of exact completions as a property of the projectives
+  abs: abstract-Emmenegger.pdf
+  slot: '2'
+
+- author:
+    name: Fabrizio
+    surname: Genovese
+    affiliation: Statebox
+  title: Applied Category Theory, an expanding field
+  abs: abstract-Genovese.pdf
+  slot: '3'
+
+- author:
+    name: Edoardo
+    surname: Lanari
+    affiliation: Czech Academy of Science
+  title: A glance at homotopy coherent mathematics
+  abs: abstract-Lanari.pdf
+  slot: '10'
+
+- author:
+    name: Gabriele
+    surname: Lobbia
+    affiliation: University of Leeds
+  title: The formal theory of pseudomonads
+  abs: abstract-Lobbia.pdf
+  slot: '5'
+
+- author:
+    name: Fosco
+    surname: Loregian
+    affiliation: Tallinn University of Technology
+  title: 'The art of ∫: notable integrals in category theory'
+  abs: abstract-Loregian.pdf
+  slot: '4'
+
+- author:
+    name: Samuele
+    surname: Maschio
+    affiliation: Università degli Studi di Padova
+  title: Remarks on doctrines based on partial applicative structures
+  abs: abstract-Maschio.pdf
+  slot: '1'
+
+- author:
+    name: Claudia
+    surname: Menini
+    affiliation: Università degli Studi di Ferrara
+  title: Heavily separable functors
+  abs: abstract-Menini.pdf
+  slot: '6'
+
+- author:
+    name: Marco
+    surname: Perin
+    affiliation: University of Nottingham
+  title: Factorization Algebra vs Algebraic QFT
+  abs: abstract-Perin.pdf
+  slot: '9'
+
+- author:
+    name: Ilaria
+    surname: Rossinelli
+    affiliation: Università degli Studi di Pavia
+  title: Simplicial localization of categories
+  abs: abstract-Rossinelli.pdf
+  slot: '7'

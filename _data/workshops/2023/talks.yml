@@ -1,0 +1,136 @@
+- author:
+    name: Elena
+    surname: Caviglia
+    affiliation: University of Leicester
+  title: A notion of 2-stack
+  abs: caviglia.pdf
+  slot: 4b
+
+- author:
+    name: Francesco
+    surname: Dagnino
+    affiliation: Università di Genova
+  title: Quotients, extensionality and choice in Relational doctrines
+  abs: dagnino.pdf
+  slot: 6c
+
+- author:
+    name: Matteo
+    surname: Doni
+  title: Enriched infinity-categories
+  abs: doni.pdf
+  slot: 6a
+
+- author:
+    name: Enrico
+    surname: Ghiorzi
+    affiliation: Università di Genova
+  title: Relation Transformers
+  abs: ghiorzi.pdf
+  slot: 6b
+
+- author:
+    name: Amar
+    surname: Hadzihasanovic
+    affiliation: Quantinum & Tallinn University of Technology
+  title: The homotopy poset of a category
+  abs: hadzihasanovic.pdf
+  slot: 3a
+
+- author:
+    name: Gabriele
+    surname: Lobbia
+  title: 2-dimensional aspects of the theory of sketches
+  abs: lobbia.pdf
+  slot: 1b
+
+- author:
+    name: Fosco
+    surname: Loregian
+    affiliation: Tallinn University of Technology
+  title: 'Welcome to the machine: a tale of bicategories, with a hint of British prog'
+  abs: loregian.pdf
+  slot: 3c
+
+- author:
+    name: Antonio
+    surname: Lorenzin
+  title: Involutive Markov categories and the quantum de Finetti theorem
+  abs: lorenzin.pdf
+  slot: 5b
+
+- author:
+    name: Manuel
+    surname: Mancini
+    affiliation: Università di Palermo
+  title: Weak representability of actions of non-associative algebras
+  abs: mancini.pdf
+  slot: 2b
+
+- author:
+    name: Samuele
+    surname: Maschio
+    affiliation: Università di Padova
+  title: On some categorical structures arising from implicative algebras
+  abs: maschio.pdf
+  slot: 2c
+
+- author:
+    name: Luca
+    surname: Mesiti
+    affiliation: University of Leeds
+  title: Indexed Grothendieck Construction
+  abs: mesiti.pdf
+  slot: 4c
+
+- author:
+    name: Federico
+    surname: Olimpieri
+  title: Coherence by Normalization for Linear Multicategories
+  abs: olimpieri.pdf
+  slot: 3b
+
+- author:
+    name: Paolo
+    surname: Perrone
+    affiliation: University of Oxford
+  title: Conditional expectation as split idempotents
+  abs: perrone.pdf
+  slot: 5a
+
+- author:
+    name: Claudio
+    surname: Pisani
+  title: An unbiased approach to symmetry
+  abs: pisani.pdf
+  slot: 4a
+
+- author:
+    name: Tanjona
+    surname: Ralaivaosaona
+    affiliation: LIACS, Leiden University
+  title: Composition and Recursion for Causal and Uniformly Continuous Structures
+  abs: ralaivaosaona.pdf
+  slot: 5c
+
+- author:
+    name: Ülo
+    surname: Reimaa
+  title: Extensions and adjoint split extensions in the 2-category of adjunctions
+  abs: reimaa.pdf
+  slot: 2a
+
+- author:
+    name: Giacomo
+    surname: Tendas
+    affiliation: Masarykova Univerzita
+  title: On continuity of functors between locally presentable categories
+  abs: tendas.pdf
+  slot: 1a
+
+- author:
+    name: Joshua
+    surname: Wrigley
+  title: A cylindrical Diaconescu’s equivalence
+  abs: wrigly.pdf
+  slot: 1c

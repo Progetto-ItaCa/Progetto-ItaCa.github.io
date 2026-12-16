@@ -1,0 +1,29 @@
+% ItaCa 2026 · talk abstract template
+% Compile with pdfLaTeX (twice), or latexmk -pdf main.tex.
+\documentclass[a4paper,10pt]{easychair}
+\usepackage{itaca-abstract}
+\usepackage{tikz-cd} % Optional. For commutative diagrams.
+
+\title{Title}
+\titlerunning{Title running} % Optional continuation header.
+\author{Name Surname}
+\institute{Affiliation}
+\speakeremail{email@example.org}
+\jointwork{collaborators} % Omit this line for a solo talk.
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Your abstract here, including any reference \cite{riehl}.
+\end{abstract}
+
+% Optional. Delete this environment if the abstract has no references.
+% The usual BibTeX commands may be used in its place.
+\begin{thebibliography}{1}
+\bibitem{riehl}
+Emily Riehl.
+\href{https://math.jhu.edu/~eriehl/context/}{\emph{Category Theory in Context}}.
+Dover Publications, 2016.
+\end{thebibliography}
+\end{document}

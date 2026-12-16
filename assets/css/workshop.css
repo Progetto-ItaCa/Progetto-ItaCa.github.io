@@ -1,0 +1,233 @@
+/* The shared header, brand colours, fonts and keyboard behaviour come from main.css. */
+body.workshop {
+  max-width: 67rem;
+  text-align: left;
+}
+.workshop main, .workshop .other-editions {
+  max-width: 48.125rem;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+.workshop main, .workshop-index main {
+  padding-top: 1.9rem;
+  font-size: 1.05rem;
+}
+.workshop :is(h1, h2, h3), .workshop-index h1 {
+  font-weight: 400;
+  line-height: 1.22;
+  color: var(--itaca-ink);
+  text-align: left;
+}
+.workshop h1, .workshop-index h1 {
+  font-size: clamp(2rem, 5vw, 2.625rem);
+  margin: 0 0 1.1rem;
+  line-height: 1.1;
+  letter-spacing: -.025em;
+}
+.workshop h2 {
+  margin: 1.85rem 0 .85rem;
+  font-size: clamp(1.38rem, 3.6vw, 1.78rem);
+}
+.workshop h3 { font-size: 1.25rem; }
+.workshop p { margin: 0 0 1rem; }
+.workshop main :is(p, li, h2, h3) a { font-weight: 600; }
+.workshop .site-header { justify-content: flex-start; }
+.workshop-home {
+  margin-left: 1.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.workshop .hamburger-btn { margin-left: auto; }
+.workshop .nav-link[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+.workshop .workshop-subtitle {
+  margin: -.68rem 0 1.3rem;
+  color: var(--itaca-link);
+  font: 700 1.1rem/1.45 var(--itaca-heading);
+}
+.workshop .workshop-note, .workshop .workshop-source {
+  font-size: .94rem;
+  color: var(--itaca-ink);
+}
+.workshop img:not(.logo img) { max-width: 100%; height: auto; }
+.workshop .workshop-banner, .group-photo img { display: block; width: 100%; }
+.workshop .workshop-banner, .group-photo { margin: 1.25rem 0; }
+.founding-text {
+  margin: 1rem 0;
+  padding-left: 1.2rem;
+  border-left: .18rem solid var(--itaca-link);
+}
+.workshop :is(th,td) {
+  padding: .5rem .35rem;
+  border: 0;
+  text-align: left;
+  vertical-align: middle;
+}
+.workshop tr:not(:last-child) { border-bottom: var(--thin-rule); }
+.workshop .important-dates td { text-align: right; }
+.workshop .important-dates th { font-weight: 600; }
+.workshop .important-dates :is(th,td) { padding-inline: 0; }
+.venue-grid, .committee-grid, .participant-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 2rem;
+  align-items: start;
+}
+.committee-grid, .participant-grid { margin: 1.9rem 0 0; }
+.committee-grid h2, .venue-grid h2 { margin-top: 0; }
+.committee-list { padding-left: 1.3rem; margin: 0; }
+.committee-list li { margin-bottom: .6rem; }
+.participant-grid {
+  gap: .9rem 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.committee-name, .participant-name {
+  display: block;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--itaca-ink);
+  font-size: 1rem;
+}
+.chair { font-style: italic; font-size: .93em; font-weight: 400; }
+.affiliation {
+  display: block;
+  font: .9rem/1.4 var(--itaca-body);
+}
+.venue-grid iframe { display: block; width: 100%; height: 260px; border: 0; }
+.venue-grid { margin: 1.3rem 0 1.75rem; }
+.supporters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0 1rem;
+}
+.supporters > div { max-width: 100%; text-align: center; }
+.supporters img { display: block; margin-inline: auto; }
+.supporters p { margin: .65rem 0 0; font-size: .92rem; }
+.workshop .programme-day { font-size: clamp(1.3rem, 3.4vw, 1.6rem); }
+.programme-table { table-layout: fixed; margin: 0 0 1.6rem; }
+.programme-table .time-column { width: 14%; }
+.workshop .programme-time {
+  padding: .65rem .12rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  white-space: nowrap;
+}
+.workshop .programme-details { padding-left: 1.7rem; }
+.programme-speaker, .workshop .speaker-name {
+  font: 600 1.02rem/1.4 var(--itaca-heading);
+  margin: 0;
+}
+.programme-break .programme-details { font-style: italic; }
+.guest-label {
+  display: inline-block;
+  margin-left: .55rem;
+  color: var(--itaca-link);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.programme-note { font-size: .9rem; text-align: center; }
+.speaker-entry { margin: 0 0 1.35rem; break-inside: avoid; }
+.speaker-talk-title { margin-top: .24rem; line-height: 1.5; }
+.speaker-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: .25rem;
+  font: 600 .9rem/1.6 var(--itaca-body);
+}
+.workshop .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.workshop .other-editions {
+  display: flex;
+  gap: .4rem 1.15rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  padding: 1.2rem 0 1.5rem;
+  margin-top: 1.25rem;
+  font-size: .96rem;
+}
+.other-editions a:first-child { font-weight: 600; margin-right: auto; }
+.workshop-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0;
+  padding-block: .85rem 1.25rem;
+  font-size: .85rem;
+  color: var(--itaca-text);
+  text-align: left;
+}
+.workshop-index main { text-align: left; }
+.edition-list { margin: 1.65rem 0; padding: 0; list-style: none; }
+.edition-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem 1rem;
+  border-top: var(--thin-rule);
+  padding-block: .9rem;
+  flex-wrap: wrap;
+}
+.edition-list li:last-child { border-bottom: var(--thin-rule); }
+.edition-list h2 { font: 600 1.35rem/1.4 var(--itaca-heading); margin: 0; }
+.edition-list span { font-size: .94rem; }
+.edition-links { display: flex; gap: 1.2rem; font-size: .96rem; }
+
+@media (min-width: 820px) and (max-width: 67.99rem) {
+  .workshop .site-header { flex-wrap: wrap; }
+  .workshop .hamburger-btn { display: block; }
+  .workshop .nav-menu {
+    display: none !important;
+    flex: none;
+    width: 100%;
+    flex-direction: column;
+  }
+  .workshop .hamburger-btn[aria-expanded="true"] ~ .nav-menu { display: flex !important; }
+  .workshop .nav-item { margin-left: 0; border-top: 1px solid rgba(53,30,36,.12); }
+  .workshop .nav-link { padding: .8rem 0; }
+}
+@media (min-width: 68rem) {
+  .workshop .nav-link { font-size: clamp(1.035rem, 1.45vw, 1.125rem); }
+  .workshop .nav-menu { flex-wrap: wrap; }
+}
+@media (max-width: 42rem) {
+  .workshop .workshop-home { margin-left: .65rem; font-size: clamp(.86rem, 3.8vw, 1rem); }
+  .workshop main, .workshop-index main { font-size: 1rem; padding-top: 1.5rem; }
+  .committee-grid, .participant-grid, .venue-grid { grid-template-columns: 1fr; }
+  .programme-table .time-column { width: 17%; }
+  .workshop .programme-time { font-size: .88rem; }
+  .workshop .programme-details { padding-left: .7rem; }
+  .workshop .programme-speaker { font-size: .94rem; }
+  .workshop .guest-label { display: block; margin-left: 0; }
+  .workshop .other-editions { column-gap: .82rem; }
+  .other-editions a:first-child { flex-basis: 100%; }
+  .edition-list li { align-items: start; flex-direction: column; }
+  .supporters > div:not(:only-child) { max-width: 46%; }
+}
+@media print {
+  .workshop :is(.nav-menu,.hamburger-btn,.other-editions,.venue-grid iframe) { display: none !important; }
+  .workshop { background: white; }
+  .workshop a { color: currentColor; text-decoration: none; }
+  .workshop tr, .participant-grid li, .committee-list li { break-inside: avoid; }
+  .workshop h2 { break-after: avoid; }
+}

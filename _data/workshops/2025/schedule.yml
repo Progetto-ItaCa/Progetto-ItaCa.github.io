@@ -1,0 +1,105 @@
+- day: Monday 22 December
+  slots:
+  - type: break
+    label: Registration & opening
+    start: '08:30'
+    end: '09:00'
+  - type: talk
+    id: '1'
+    start: '09:00'
+    end: '09:30'
+  - type: talk
+    id: '2'
+    start: '09:30'
+    end: '10:00'
+  - type: talk
+    id: '3'
+    start: '10:00'
+    end: '10:30'
+  - type: break
+    label: Coffee break & posters
+    start: '10:30'
+    end: '11:00'
+  - type: talk
+    id: '4'
+    start: '11:00'
+    end: '11:30'
+  - type: talk
+    id: '5'
+    start: '11:30'
+    end: '12:00'
+  - type: talk
+    id: '6'
+    start: '12:00'
+    end: '12:30'
+  - type: break
+    label: Lunch
+    start: '12:30'
+    end: '14:30'
+  - type: talk
+    id: '7'
+    start: '14:30'
+    end: '15:00'
+  - type: talk
+    id: '8'
+    start: '15:00'
+    end: '15:30'
+  - type: talk
+    id: '9'
+    start: '15:30'
+    end: '16:00'
+  - type: break
+    label: Coffee break & posters
+    start: '16:00'
+    end: '16:30'
+  - type: talk
+    id: '10'
+    start: '16:30'
+    end: '17:00'
+  - type: talk
+    id: '11'
+    start: '17:00'
+    end: '17:30'
+  - type: talk
+    id: '12'
+    start: '17:30'
+    end: '18:00'
+  - type: break
+    label: Social dinner
+    start: '20:00'
+    end: '23:00'
+
+- day: Tuesday 23 December
+  slots:
+  - type: talk
+    id: '13'
+    start: '09:00'
+    end: '09:30'
+  - type: talk
+    id: '14'
+    start: '09:30'
+    end: '10:00'
+  - type: talk
+    id: '15'
+    start: '10:00'
+    end: '10:30'
+  - type: break
+    label: Coffee break & posters
+    start: '10:30'
+    end: '11:30'
+  - type: talk
+    id: '16'
+    start: '11:30'
+    end: '12:00'
+  - type: talk
+    id: '17'
+    start: '12:00'
+    end: '12:30'
+  - type: talk
+    id: '18'
+    start: '12:30'
+    end: '13:00'
+  - type: break
+    label: Closing
+    start: '13:00'
+    end: '13:10'

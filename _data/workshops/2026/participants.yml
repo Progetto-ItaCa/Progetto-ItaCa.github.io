@@ -1,0 +1,295 @@
+- name: Marco
+  surname: Abbadini
+  affiliation: Université Catholique de Louvain
+
+- name: Daniel
+  surname: Altman
+  affiliation: Université Catholique de Louvain
+
+- name: Carlo Maria
+  surname: Anton
+  affiliation: Università degli Studi di Pavia
+
+- name: Igor
+  surname: Bakovic
+  affiliation: Unaffiliated
+
+- name: Maria
+  surname: Bevilacqua
+  affiliation: Université Catholique de Louvain
+
+- name: Filippo
+  surname: Bonchi
+  affiliation: Università degli Studi di Pisa
+
+- name: Matteo
+  surname: Calosci
+  affiliation: Università degli Studi di Firenze
+
+- name: Matteo
+  surname: Capucci
+  affiliation: University of Strathclyde, Independent researcher
+
+- name: Luigi
+  surname: Caputi
+  affiliation: Università degli Studi di Modena e Reggio Emilia
+
+- name: Riccardo
+  surname: Carettoni
+  affiliation: Università di Torino
+
+- name: Nicola
+  surname: Carissimi
+  affiliation: Unaffiliated
+
+- name: Elena
+  surname: Caviglia
+  affiliation: Stellenbosch University
+
+- name: Eleftherios
+  surname: Chatzitheodoridis
+  affiliation: Virginia Commonwealth University
+
+- name: Alan
+  surname: Cigoli
+  affiliation: Università degli Studi di Torino
+
+- name: Cipriano Junior
+  surname: Cioffo
+  affiliation: Università degli Studi di Pisa
+
+- name: Francesco
+  surname: Dagnino
+  affiliation: Università degli Studi di Genova
+
+- name: Ivan
+  surname: Di Liberti
+  affiliation: University of Gothenburg
+
+- name: Matthew
+  surname: Di Meglio
+  affiliation: LMF, Inria, CNRS, ENS Paris-Saclay, Université Paris-Saclay
+
+- name: Jacopo
+  surname: Emmenegger
+  affiliation: Sapienza Università di Roma
+
+- name: Leonardo
+  surname: Fiore
+  affiliation: Trickyleaf S.r.l.
+
+- name: Samuele
+  surname: Fortuna
+  affiliation: Università degli Studi di Pisa
+
+- name: Fabio
+  surname: Gadducci
+  affiliation: University of Pisa
+
+- name: Andrea
+  surname: Gagna
+  affiliation: MSD
+
+- name: Francesco
+  surname: Gallinaro
+  affiliation: Scuola Normale Superiore
+
+- name: Xabier
+  surname: García Martínez
+  affiliation: Universidade de Santiago de Compostela, CITMAga
+
+- name: Logan
+  surname: Geenis
+  affiliation: Université Catholique de Louvain
+
+- name: Andrea
+  surname: Giusto
+  affiliation: Università degli Studi di Genova
+
+- name: Pietro
+  surname: Gori
+  affiliation: Università degli Studi di Pisa
+
+- name: Francesca
+  surname: Guffanti
+  affiliation: Université Savoie Mont Blanc
+
+- name: Francesco
+  surname: Iacca
+  affiliation: Università degli Studi di Firenze
+
+- name: Angela Hanan
+  surname: Lahrech
+  affiliation: Università degli Studi di Bologna
+
+- name: Aya
+  surname: Lakhouatri
+  affiliation: Università degli Studi di Pisa
+
+- name: Jurij
+  surname: Lanfranco
+  affiliation: Unaffiliated
+
+- name: Matteo
+  surname: Littardi
+  affiliation: Università degli Studi di Genova
+
+- name: Gabriele
+  surname: Lobbia
+  affiliation: Università degli Studi di Milano
+
+- name: Marco
+  surname: Maggesi
+  affiliation: Università degli Studi di Firenze
+
+- name: Manuel
+  surname: Mancini
+  affiliation: Université Catholique de Louvain
+
+- name: Sandra
+  surname: Mantovani
+  affiliation: Università degli Studi di Milano
+
+- name: Samuele
+  surname: Maschio
+  affiliation: Università degli Studi di Padova
+
+- name: Simone
+  surname: Matteacci
+  affiliation: Università degli Studi di Pisa
+
+- name: Valerio
+  surname: Melani
+  affiliation: Università degli Studi di Firenze
+
+- name: Alberto
+  surname: Meneghello
+  affiliation: Unaffiliated
+
+- name: Luca
+  surname: Mesiti
+  affiliation: Vrije Universiteit Brussel
+
+- name: Giulia
+  surname: Messineo
+  affiliation: Università degli Studi di Torino
+
+- name: Beppe
+  surname: Metere
+  affiliation: DeFENS, Università degli Studi di Milano
+
+- name: Tobia
+  surname: Moriconi
+  affiliation: Università degli Studi di Pisa
+
+- name: Amir Homayoun
+  surname: Nejah
+  affiliation: Soft Computing and AI Center, Shahid Beheshti University
+
+- name: Ming
+  surname: Ng
+  affiliation: Université d'Artois
+
+- name: Emanuele
+  surname: Pavia
+  affiliation: University of Luxembourg
+
+- name: Paolo
+  surname: Perrone
+  affiliation: University of Oxford
+
+- name: Alberto
+  surname: Peruzzi
+  affiliation: Università degli Studi di Firenze
+
+- name: Luca
+  surname: Pollastri
+  affiliation: Università degli Studi di Pisa
+
+- name: Piero
+  surname: Possidente
+  affiliation: Università degli Studi di Torino
+
+- name: Mariaclara
+  surname: Ragosta
+  affiliation: Charles University
+
+- name: Giovanni Emanuele
+  surname: Ricci
+  affiliation: Università degli Studi di Pisa
+
+- name: Michele
+  surname: Riva
+  affiliation: The University of Manchester
+
+- name: Gabriel
+  surname: Saadia
+  affiliation: Stockholm University
+
+- name: Pietro
+  surname: Sabelli
+  affiliation: Università degli Studi di Padova
+
+- name: Luc
+  surname: Saccoccio-Le Guennec
+  affiliation: Tallinn University of Technology
+
+- name: Flavio
+  surname: Saladino
+  affiliation: Unaffiliated
+
+- name: Ernesto
+  surname: Sangiorgio
+  affiliation: Università degli Studi di Pisa
+
+- name: Chiara
+  surname: Sava
+  affiliation: Università degli Studi di Milano
+
+- name: Vieri
+  surname: Sbandati
+  affiliation: University of Bonn
+
+- name: Luca
+  surname: Spada
+  affiliation: Università degli Studi di Salerno
+
+- name: Matteo
+  surname: Spadetto
+  affiliation: University of Nottingham
+
+- name: Salvatore
+  surname: Spinosa
+  affiliation: Università degli Studi di Pisa
+
+- name: Umberto
+  surname: Tarantino
+  affiliation: IRIF, Université Paris Cité
+
+- name: Giacomo
+  surname: Tendas
+  affiliation: The University of Manchester
+
+- name: Tommaso
+  surname: Toccotelli
+  affiliation: Università degli Studi di Pisa
+
+- name: Francesco
+  surname: Tognetti
+  affiliation: University of Luxembourg
+
+- name: Gabriele
+  surname: Vezzosi
+  affiliation: Università degli Studi di Firenze
+
+- name: Vito
+  surname: Volpe
+  affiliation: Università degli Studi di Milano
+
+- name: Thomas Krishna
+  surname: Waring
+  affiliation: Università Roma Tre
+
+- name: Joshua
+  surname: Wrigley
+  affiliation: Masarykova Univerzita

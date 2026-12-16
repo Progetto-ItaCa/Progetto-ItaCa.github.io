@@ -1,0 +1,32 @@
+programme:
+- name: Ivan Di Liberti
+  affiliation: Göteborgs universitet
+  chair: true
+- name: Gabriele Lobbia
+  affiliation: Università di Milano
+- name: Luca Reggio
+  affiliation: Università di Milano
+- name: Martina Rovelli
+  affiliation: UMass Amherst
+- name: Pawel Sobocinski
+  affiliation: Tallinn University of Technology
+- name: Enrico M. Vitale
+  affiliation: UCLouvain
+- name: Joshua L. Wrigley
+  affiliation: Université Paris Cité
+organising:
+- name: Francesco Dagnino
+  affiliation: Università di Genova
+- name: Gabriele Lobbia
+  affiliation: Università di Milano
+- name: Beppe Metere
+  affiliation: Università di Milano
+  chair: true
+- name: Andrea Montoli
+  affiliation: Università di Milano
+- name: Fabio Pasquali
+  affiliation: Università di Milano
+- name: Luca Reggio
+  affiliation: Università di Milano
+- name: Vito Volpe
+  affiliation: Università di Milano

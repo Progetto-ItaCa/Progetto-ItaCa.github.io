@@ -1,0 +1,46 @@
+- day: Thursday 19 December
+  room: Room 9
+  slots:
+  - start: '14:00'
+    type: talk
+    id: '1'
+  - start: '14:40'
+    type: talk
+    id: '2'
+  - start: '15:30'
+    type: break
+    label: Coffee break
+  - start: '16:00'
+    type: talk
+    id: '3'
+  - start: '16:40'
+    type: talk
+    id: '4'
+  - start: '17:20'
+    type: talk
+    id: '5'
+  - start: '18:30'
+    type: break
+    label: Aperitivo
+
+- day: Friday 20 December
+  room: Sala di Rappresentanza
+  slots:
+  - start: '09:00'
+    type: talk
+    id: '6'
+  - start: '09:40'
+    type: talk
+    id: '7'
+  - start: '10:30'
+    type: break
+    label: Coffee break
+  - start: '11:00'
+    type: talk
+    id: '8'
+  - start: '11:40'
+    type: talk
+    id: '9'
+  - start: '12:20'
+    type: talk
+    id: '10'

@@ -1,0 +1,8 @@
+{% assign presentations = data.talks | where_exp: 'talk', "talk.kind != 'poster'" %}
+{% assign posters = data.talks | where: 'kind', 'poster' %}
+{% include workshop/talks.html entries=presentations %}
+{% if posters.size > 0 %}
+  <h2 id="posters">Posters</h2>
+  {% include workshop/talks.html entries=posters %}
+{% endif %}
+{% if edition.photo and edition.photo_page == 'speakers' %}{% include workshop/photo.html %}{% endif %}

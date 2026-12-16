@@ -1,0 +1,21 @@
+{% assign speakers = include.entries | sort: 'author.surname' %}
+<div class="speaker-list">
+  {% for talk in speakers %}
+    <article class="speaker-entry">
+      <h2 class="speaker-name">
+        {% if talk.url %}<a href="{{ talk.url | escape }}">{% endif %}{{ talk.author.name | escape }} {{ talk.author.surname | escape }}{% if talk.url %}</a>{% endif %}
+        {% if talk.kind == 'guest' %}<span class="guest-label">Guest talk</span>{% endif %}
+      </h2>
+      {% if talk.author.affiliation %}<span class="affiliation">{{ talk.author.affiliation | escape }}</span>{% endif %}
+      <div class="speaker-talk-title">
+        {% if talk.abs %}<a href="{{ edition.path | append: 'assets/abstracts/' | append: talk.abs | relative_url }}" target="_blank" rel="noopener">{% endif %}{{ talk.title | escape }}{% if talk.abs %}</a>{% endif %}
+      </div>
+      {% if talk.slides or talk.video %}
+        <div class="speaker-links">
+          {% if talk.slides %}<a href="{{ edition.path | append: 'assets/slides/' | append: talk.slides | relative_url }}">Slides (PDF)</a>{% endif %}
+          {% if talk.video %}<a href="{{ talk.video | escape }}">Recording</a>{% endif %}
+        </div>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>

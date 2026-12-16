@@ -1,0 +1,9 @@
+<div class="venue-grid">
+  <div>
+    <h2>Venue</h2>
+    <p>{% for line in page.venue %}{{ line | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
+  </div>
+  {% if page.map_url %}
+    <iframe src="{{ page.map_url | escape }}" title="Workshop venue in {{ edition.city }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  {% endif %}
+</div>

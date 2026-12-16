@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign edition = site.data.editions | where: 'year', page.edition | first %}
+{% assign data = site.data.workshops[page.edition] %}
+{% assign today = site.time | date: '%Y-%m-%d' %}
+{% assign archived = false %}
+{% if today > edition.ends %}{% assign archived = true %}{% endif %}
+
+<h1>{{ page.title | escape }}</h1>
+{% if page.section == 'home' %}
+  <p class="workshop-subtitle">{{ edition.city }} · {{ edition.dates }} {{ edition.year }}</p>
+  {% if edition.banner %}
+    <img class="workshop-banner" src="{{ edition.path | append: 'assets/' | append: edition.banner | relative_url }}" alt="{{ page.banner_alt | escape }}">
+  {% endif %}
+{% elsif archived and page.section == 'venue' %}
+  <p class="workshop-note">Local information as published for the {{ page.edition }} workshop.</p>
+{% endif %}
+
+{% if page.section == 'venue' %}{% include workshop/venue.html %}{% endif %}
+{{ content }}
+
+{% case page.section %}
+  {% when 'home' %}
+    {% include workshop/home.html %}
+  {% when 'programme' %}
+    {% include workshop/programme.html %}
+  {% when 'speakers' %}
+    {% include workshop/speakers.html %}
+  {% when 'participants' %}
+    {% include workshop/participants.html %}
+  {% when 'committees' %}
+    {% include workshop/committees.html %}
+{% endcase %}

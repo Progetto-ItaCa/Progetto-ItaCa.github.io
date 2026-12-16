@@ -1,0 +1,19 @@
+<div class="committee-grid">
+  {% for group in data.committees %}
+    <section>
+      {% if group[0] == 'programme' %}
+        <h2 id="programme-committee"><span id="program-committee"></span>Programme Committee</h2>
+      {% else %}
+        <h2 id="organising-committee"><span id="local-committee"></span>Organising Committee</h2>
+      {% endif %}
+      <ul class="committee-list">
+        {% for member in group[1] %}
+          <li>
+            <span class="committee-name">{% if member.url %}<a href="{{ member.url | escape }}">{% endif %}{{ member.name | escape }}{% if member.url %}</a>{% endif %}{% if member.chair %} <span class="chair">(chair)</span>{% endif %}</span>
+            {% if member.affiliation %}<span class="affiliation">{{ member.affiliation | escape }}</span>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>

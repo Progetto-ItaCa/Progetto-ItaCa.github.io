@@ -1,0 +1,155 @@
+- author:
+    name: Igor
+    surname: Bakovic
+    affiliation: University of Osijek
+  title: Formal enhanced category theory
+  abs: BakovicI.pdf
+  slot: 3b
+
+- author:
+    name: Lucrezia
+    surname: Bottegoni
+    affiliation: Politecnico of Turin, University of Turin
+  title: Semi-separability and conditions up to retracts
+  abs: BottegoniL.pdf
+  slot: 4b
+  slides: BottegoniL.pdf
+  video: https://www.youtube.com/watch?v=DVmZsjGV4e0
+
+- author:
+    name: Cipriano Junior
+    surname: Cioffo
+    affiliation: Università degli Studi di Milano
+  title: Homotopy setoids and quotient completion
+  abs: CioffoC.pdf
+  slot: 2b
+  slides: CioffoC.pdf
+
+- author:
+    name: Greta
+    surname: Coraglia
+    affiliation: Università di Genova
+  title: Context, judgement, deduction
+  abs: CoragliaG.pdf
+  slot: 6b
+  slides: CoragliaG.pdf
+  video: https://www.youtube.com/watch?v=lfm8HH5gLyU
+
+- author:
+    name: Francesco
+    surname: Dagnino
+    affiliation: Università di Genova
+  title: Doctrines, modalities and comonads
+  abs: DagninoF.pdf
+  slot: 2c
+  url: https://fdgn.github.io
+
+- author:
+    name: Ivan
+    surname: Di Liberti
+    affiliation: Czech Academy of Sciences
+  title: Givant, Morley, Zilber
+  abs: DiLibertiI.pdf
+  slot: 6c
+  url: https://diliberti.github.io/
+  video: https://www.youtube.com/watch?v=9cGgOmnqzvE
+
+- author:
+    name: Andrea
+    surname: Gagna
+    affiliation: Institute of Mathematics, Czech Academy of Sciences
+  title: Bilimits are bifinal objects
+  abs: GagnaA.pdf
+  slot: 3a
+  video: https://www.youtube.com/watch?v=RJYDH9zR-KU
+
+- author:
+    name: Marino
+    surname: Gran
+    affiliation: Université catholique de Louvain
+  title: Semi-abelian categories, Hopf algebras and internal groupoids
+  abs: GranM.pdf
+  slot: 4a
+  url: https://perso.uclouvain.be/marino.gran/
+  slides: GranM.pdf
+
+- author:
+    name: Giulio
+    surname: Lo Monaco
+    affiliation: Masaryk University
+  title: Vopěnka’s principle in oo-categories
+  abs: LoMonacoG.txt
+  slot: 5c
+  video: https://www.youtube.com/watch?v=8XjACykZ7gw
+
+- author:
+    name: Antonio
+    surname: Lorenzin
+    affiliation: Università di Pavia, Università di Milano-Bicocca
+  title: Some developments on existence and uniqueness of DG-enhancements
+  abs: LorenzinA.txt
+  slot: 4c
+  url: https://sites.google.com/view/antonio-lorenzin
+
+- author:
+    name: Guglielmo
+    surname: Nocera
+    affiliation: Scuola Normale Superiore di Pisa, Université de Strasbourg
+  title: E_k-centers of monoidal infinity categories
+  abs: NoceraG.txt
+  slot: 5b
+  url: https://uz.sns.it/~Wilhelm795/
+  slides: NoceraG.pdf
+
+- author:
+    name: Daniele
+    surname: Palombi
+    affiliation: Sapienza Università di Roma
+  title: Escrows are optics
+  abs: PalombiD.pdf
+  slot: 1c
+  url: https://dpl0a.github.io/
+
+- author:
+    name: Emanuele
+    surname: Pavia
+    affiliation: Università degli Studi di Milano
+  title: t-structures on ∞-categories with an application to mixed graded complexes
+  abs: PaviaE.pdf
+  slot: 5a
+  slides: PaviaE.pdf
+
+- author:
+    name: Morgan
+    surname: Rogers
+    affiliation: Università degli Studi dell’Insubria
+  title: Topological Semi-Galois Theory
+  abs: RogersM.txt
+  slot: 1a
+  slides: RogersM.pdf
+
+- author:
+    name: Matteo
+    surname: Spadetto
+    affiliation: University of Leeds
+  title: Dialectica completion and Goedel fibrations
+  abs: SpadettoM.txt
+  slot: 6a
+
+- author:
+    name: Davide
+    surname: Trotta
+    affiliation: Università di Pisa
+  title: Applications of (weak) generalized existential completions to regular and exact Morita-equivalences
+  abs: TrottaD.pdf
+  slot: 2a
+  url: https://trottadavide.github.io/
+
+- author:
+    name: Joshua Liam
+    surname: Wrigley
+    affiliation: Università degli Studi dell’Insubria
+  title: A topos-theoretic perspective on properly discontinuous actions
+  abs: WrigleyJL.pdf
+  slot: 1b
+  video: https://www.youtube.com/watch?v=KB3MYRVPc34

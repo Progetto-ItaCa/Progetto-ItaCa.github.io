@@ -1,20 +1,24 @@
 ---
-title: ItaCa Workshops 
+layout: default
+title: ItaCa Workshops
+workshop_index: true
 ---
+# {{ page.title }}
 
-# {{ page.title }} 
+The first ItaCa Workshop took place in Milan in December 2019. Since 2021 the Italian category theory community has met every December to discuss new work in category theory and its applications.
 
-Since 2019, ItaCa organizes an annual workshop meant to gather the Italian community of category theorists. 
-The focus lies on the development and applications of category theory.
-
-* [ItaCa 2025, Milan](https://progetto-itaca.github.io/ItaCa-25/)
-* [ItaCa 2024, Padoa](https://progetto-itaca.github.io/ItaCa-24/)
-* [ItaCa 2023, Turin](https://progetto-itaca.github.io/ItaCa-23/)
-* [ItaCa 2022, Pisa](https://progetto-itaca.github.io/ItaCa-22/)
-* [ItaCa 2021, Genoa](https://genoa-logic-group.github.io/itaca-workshop-2021/)
-* [ItaCa 2019, Milan](http://www.mat.unimi.it/users/itaca/)
-
-
-
-
-
+{% assign editions = site.data.editions | sort: 'year' | reverse %}
+<ol class="edition-list">
+{% for edition in editions %}
+  <li>
+    <div>
+      <h2><a href="{{ edition.path | relative_url }}">{{ edition.city }} {{ edition.year }}</a></h2>
+      <span>{{ edition.number }} ItaCa Workshop · {{ edition.dates }}</span>
+    </div>
+    <div class="edition-links">
+      <a href="{{ edition.path | append: 'programme/' | relative_url }}" aria-label="Programme {{ edition.year }}">Programme</a>
+      <a href="{{ edition.path | append: 'speakers/' | relative_url }}" aria-label="Speakers {{ edition.year }}">Speakers</a>
+    </div>
+  </li>
+{% endfor %}
+</ol>

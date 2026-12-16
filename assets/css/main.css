@@ -1,6 +1,15 @@
 @import url('https://fonts.googleapis.com/css?family=Open+Sans|Montserrat&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap');
 
+:root {
+	--itaca-ink: #351E24;
+	--itaca-link: #97492C;
+	--itaca-paper: #FCE8AD;
+	--itaca-text: #272b2e;
+	--itaca-heading: 'Montserrat', sans-serif;
+	--itaca-body: 'Open Sans', sans-serif;
+}
+
 * {
 	box-sizing: border-box;
 }
@@ -14,10 +23,10 @@ html, body {
 
 body {
 	font-size: 1rem;
-    font-family: 'Montserrat', sans-serif;
+    font-family: var(--itaca-heading);
     line-height: 1.6;
-    background-color: #FCE8AD;
-    color: #272b2e;
+    background-color: var(--itaca-paper);
+    color: var(--itaca-text);
     text-align: justify;
     max-width: 800px;
     margin: 0 auto;
@@ -37,7 +46,7 @@ body {
 	flex-wrap: wrap;
 	justify-content: space-between;
 	align-items: center;
-	border-bottom: 0.2rem solid #351E24;
+	border-bottom: 0.2rem solid var(--itaca-ink);
 	padding: .625rem 0;
 }
 
@@ -74,7 +83,7 @@ body {
 	display: block;
 	width: 25px;
 	height: 3px;
-	background: #351E24;
+	background: var(--itaca-ink);
 	position: absolute;
 	transition: all 0.3s ease;
 }
@@ -130,7 +139,7 @@ body {
 	padding: 15px 5px;
 	font-size: 1.1rem;
 	font-weight: bold;
-	color: #97492C;
+	color: var(--itaca-link);
 	text-transform: uppercase;
 	cursor: pointer;
 }
@@ -138,7 +147,7 @@ body {
 a:focus-visible,
 .nav-label:focus, 
 .hamburger-btn:focus-visible {
-	outline: 2px solid #351E24;
+	outline: 2px solid var(--itaca-ink);
 	outline-offset: 2px;
 }
 
@@ -172,18 +181,18 @@ img[alt='drawing'] {
 }
 
 a:any-link {
-	color: #97492C;
+	color: var(--itaca-link);
 	text-decoration: none;
 	text-underline-offset: .2em;
 }
 
 a:any-link:not(.nav-link):where(:hover, :focus-visible) {
-	color: #351E24;
+	color: var(--itaca-ink);
 	text-decoration: underline;
 }
 
 p, tbody, li, ul, table {
-	font-family: 'Open Sans', sans-serif;
+	font-family: var(--itaca-body);
 }
 
 main {
@@ -201,13 +210,13 @@ main {
 }
 
 h1, h2 {
-	color: #351E24;
+	color: var(--itaca-ink);
 }
 
 footer {
 	margin-top: 3rem;
 	padding: 1.2rem 0;
-	border-top: 0.2rem solid #351E24;
+	border-top: 0.2rem solid var(--itaca-ink);
 	font-size: 0.9rem;
 	color: #555;
 }
@@ -248,7 +257,7 @@ footer {
 		position: absolute;
 		top: 100%;
 		right: 0;
-		background: #FCE8AD;
+		background: var(--itaca-paper);
 		min-width: 160px;
 		box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 		z-index: 1000;
@@ -278,5 +287,5 @@ table {
 th, td {
 	padding: 10px;
 	text-align: center;
-	border: 1px solid #351E24;
+	border: 1px solid var(--itaca-ink);
 }

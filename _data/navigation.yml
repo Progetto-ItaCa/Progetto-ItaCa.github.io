@@ -1,9 +1,7 @@
-
 - label: Workshop
-  dropdown: 
-    - label: 2026
-      url: https://progetto-itaca.github.io/ItaCa-26/
-    - label: Previous
+  editions: true
+  dropdown:
+    - label: All editions
       url: /pages/workshop.html
 - label: Fest
   collection: fests

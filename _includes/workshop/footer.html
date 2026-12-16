@@ -1,0 +1,17 @@
+{% assign editions = site.data.editions | sort: 'year' | reverse %}
+{% assign suffix = page.url | remove_first: edition.path %}
+{% if page.section == 'committees' %}{% assign suffix = '' %}{% endif %}
+<nav class="other-editions" aria-label="Workshop editions">
+  <a href="{{ '/pages/workshop.html' | relative_url }}">All editions</a>
+  {% for other in editions %}
+    {% if other.year == edition.year %}
+      <strong aria-current="true">{{ other.year }}</strong>
+    {% else %}
+      <a href="{{ other.path | append: suffix | relative_url }}" title="{{ other.city }} {{ other.year }}">{{ other.year }}</a>
+    {% endif %}
+  {% endfor %}
+</nav>
+<footer class="workshop-footer">
+  <span>{{ edition.number }} ItaCa Workshop · {{ edition.city }} · {{ edition.dates }} {{ edition.year }}</span>
+  <a href="{{ '/' | relative_url }}">ItaCa</a>
+</footer>

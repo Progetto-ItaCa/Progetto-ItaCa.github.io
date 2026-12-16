@@ -1,0 +1,32 @@
+programme:
+- name: Beppe Metere
+  affiliation: Università degli Studi di Milano
+  chair: true
+- name: Francesco Dagnino
+  affiliation: Università degli Studi di Genova
+- name: Jacopo Emmenegger
+  affiliation: Università degli Studi di Roma "La Sapienza"
+- name: Andrea Gagna
+  affiliation: MSD
+- name: Francesca Guffanti
+  affiliation: Université Savoie-Mont-Blanc
+- name: Valerio Melani
+  affiliation: Università degli Studi di Firenze
+- name: Paolo Perrone
+  affiliation: University of Oxford
+- name: Giacomo Tendas
+  affiliation: The University of Manchester
+organising:
+- name: Marco Maggesi
+  affiliation: Università degli Studi di Firenze
+  chair: true
+- name: Matteo Calosci
+  affiliation: Università degli Studi di Firenze
+- name: Gabriele Lobbia
+  affiliation: Università degli Studi di Milano
+- name: Valerio Melani
+  affiliation: Università degli Studi di Firenze
+- name: Umberto Tarantino
+  affiliation: IRIF, Université Paris Cité
+- name: Gabriele Vezzosi
+  affiliation: Università degli Studi di Firenze

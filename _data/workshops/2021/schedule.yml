@@ -1,0 +1,101 @@
+- day: Monday 20 December
+  slots:
+  - type: break
+    label: Registration
+    start: '13:00'
+    end: '13:25'
+  - type: break
+    label: Opening
+    start: '13:25'
+    end: '13:30'
+  - type: talk
+    id: 1a
+    start: '13:30'
+    end: '14:00'
+  - type: talk
+    id: 1b
+    start: '14:00'
+    end: '14:30'
+  - type: talk
+    id: 1c
+    start: '14:30'
+    end: '15:00'
+  - type: break
+    label: Coffee break
+    start: '15:00'
+    end: '15:30'
+  - type: talk
+    id: 2a
+    start: '15:30'
+    end: '16:00'
+  - type: talk
+    id: 2b
+    start: '16:00'
+    end: '16:30'
+  - type: talk
+    id: 2c
+    start: '16:30'
+    end: '17:00'
+  - type: break
+    label: Coffee break
+    start: '17:00'
+    end: '17:30'
+  - type: talk
+    id: 3a
+    start: '17:30'
+    end: '18:00'
+  - type: talk
+    id: 3b
+    start: '18:00'
+    end: '18:30'
+
+- day: Tuesday 21 December
+  slots:
+  - type: break
+    label: Registration
+    start: '08:45'
+    end: '09:00'
+  - type: talk
+    id: 4a
+    start: '09:00'
+    end: '09:30'
+  - type: talk
+    id: 4b
+    start: '09:30'
+    end: '10:00'
+  - type: talk
+    id: 4c
+    start: '10:00'
+    end: '10:30'
+  - type: break
+    label: Coffee break
+    start: '10:30'
+    end: '11:00'
+  - type: talk
+    id: 5a
+    start: '11:00'
+    end: '11:30'
+  - type: talk
+    id: 5b
+    start: '11:30'
+    end: '12:00'
+  - type: talk
+    id: 5c
+    start: '12:00'
+    end: '12:30'
+  - type: break
+    label: Lunch break
+    start: '12:30'
+    end: '14:00'
+  - type: talk
+    id: 6a
+    start: '14:00'
+    end: '14:30'
+  - type: talk
+    id: 6b
+    start: '14:30'
+    end: '15:00'
+  - type: talk
+    id: 6c
+    start: '15:00'
+    end: '15:30'

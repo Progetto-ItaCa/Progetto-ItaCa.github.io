@@ -1,0 +1,135 @@
+- author:
+    name: Federico
+    surname: Campanini
+    affiliation: UCLouvain
+  title: Building pretorsion theories from torsion theories
+  abs: CAMPANINI.pdf
+  slot: '9'
+
+- author:
+    name: Andrea
+    surname: Cappelletti
+    affiliation: Università degli Studi di Salerno
+  title: Torsion theories and factorization systems in a non-pointed context
+  abs: CAPPELLETTI.pdf
+  slot: '10'
+
+- author:
+    name: Matteo
+    surname: Capucci
+    affiliation: Independent researcher
+  title: On categorical notions of context
+  abs: CAPUCCI.pdf
+  slot: '11'
+
+- author:
+    name: Francesco
+    surname: Dagnino
+    affiliation: DIBRIS - Università di Genova
+  title: Doctrines of algebras as extensional quotient completions
+  abs: DAGNINO.pdf
+  slot: '1'
+
+- author:
+    name: Matteo
+    surname: De Berardinis
+    affiliation: Università degli Studi di Milano
+  title: Presheaves as Kripke frames
+  abs: DEBERARDINIS.pdf
+  slot: '3'
+
+- author:
+    name: Jacopo
+    surname: Emmenegger
+    affiliation: Università di Genova
+  title: A 2-categorical analysis of context comprehension
+  abs: EMMENEGGER.pdf
+  slot: '12'
+
+- author:
+    name: Francesco
+    surname: Gavazzo
+    affiliation: University of Padua
+  title: An Allegorical Account of Operational Semantics
+  abs: GAVAZZO.pdf
+  slot: '2'
+
+- author:
+    name: Francesca
+    surname: Guffanti
+    affiliation: University of Luxembourg
+  title: Quantifier-free formulas and quantifier alternation depth in doctrines.
+  abs: GUFFANTI.pdf
+  slot: '4'
+
+- author:
+    name: Andrea
+    surname: Laretto
+    affiliation: Tallinn University of Technology
+  title: Directed equality with dinaturality
+  abs: LARETTO.pdf
+  slot: '14'
+
+- author:
+    name: Fosco
+    surname: Loregian
+    affiliation: Tallinn University of Technology
+  title: Differential automata theory
+  abs: LOREGIAN.pdf
+  slot: '17'
+
+- author:
+    name: Antonio
+    surname: Lorenzin
+    affiliation: Universität Innsbruck
+  title: A Gel'fand duality adjunction for measurable spaces
+  abs: LORENZIN.pdf
+  slot: '7'
+
+- author:
+    name: Matteo
+    surname: Misurati
+    affiliation: University of Ferrara
+  title: Quasi-Hopf algebras of dimension 6
+  abs: MISURATI.pdf
+  slot: '8'
+
+- author:
+    name: Paolo
+    surname: Perrone
+    affiliation: University of Oxford
+  title: The Formal Theory of Random Variables
+  abs: PERRONE.pdf
+  slot: '6'
+
+- author:
+    name: Iosif
+    surname: Petrakis
+    affiliation: University of Verona
+  title: Categories with dependent and codependent arrows
+  abs: PETRAKIS.pdf
+  slot: '16'
+
+- author:
+    name: Elena
+    surname: Pozzan
+    affiliation: Università di Torino
+  title: A Stone duality for the class of compact T1 spaces
+  abs: POZZAN.pdf
+  slot: '15'
+
+- author:
+    name: Matteo
+    surname: Spadetto
+    affiliation: Università di Udine
+  title: Higher dimensional semantics of propositional dependent type theories
+  abs: SPADETTO.pdf
+  slot: '13'
+
+- author:
+    name: Davide
+    surname: Trotta
+    affiliation: University of Padua
+  title: Presheaves, Sheaves and Sheafification via triposes
+  abs: TROTTA.pdf
+  slot: '5'

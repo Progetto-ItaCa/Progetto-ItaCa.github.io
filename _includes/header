@@ -6,6 +6,10 @@
     </a>
   </div>
 
+  {% if page.edition %}
+    <a class="workshop-home" href="{{ edition.path | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Workshop {{ page.edition }}</a>
+  {% endif %}
+
   <button type="button" class="hamburger-btn"
           aria-label="Main menu"
           aria-controls="main-nav"
@@ -13,8 +17,10 @@
     <span aria-hidden="true"></span>
   </button>
 
-  <nav id="main-nav" class="nav-menu" aria-label="Main Navigation">
-    {%- for item in site.data.navigation %}
+  <nav id="main-nav" class="nav-menu" aria-label="{% if page.edition %}Workshop {{ page.edition }}{% else %}Main navigation{% endif %}">
+    {%- assign navigation = site.data.navigation %}
+    {%- if page.edition %}{% assign navigation = site.data.workshop_nav %}{% endif %}
+    {%- for item in navigation %}
       <div class="nav-item">
         {%- if item.dropdown %}
           <button type="button" class="nav-label"
@@ -25,19 +31,25 @@
           </button>
 
           <div class="submenu" id="submenu-{{ forloop.index }}">
+            {%- if item.editions %}
+              {%- assign latest_workshop = site.data.editions | sort: 'year' | last %}
+              <a href="{{ latest_workshop.path | relative_url }}">{{ latest_workshop.year }}</a>
+            {%- endif %}
             {%- for i in item.dropdown %}
-              <a href="{{ i.url | relative_url }}" target="{{ i.target }}">
+              <a href="{{ i.url | relative_url }}"{% if i.target %} target="{{ i.target }}"{% endif %}>
                 {{ i.label }}
               </a>
             {%- endfor %}
           </div>
         {%- else %}
           {%- assign nav_url = item.url %}
-          {%- if item.collection %}
+          {%- if page.edition %}
+            {%- assign nav_url = edition.path | append: item.url %}
+          {%- elsif item.collection %}
             {%- assign newest = site[item.collection] | sort: 'url' | last %}
             {%- assign nav_url = newest.url %}
           {%- endif %}
-          <a href="{{ nav_url | relative_url }}" class="nav-link">
+          <a href="{{ nav_url | relative_url }}" class="nav-link"{% if page.url == nav_url %} aria-current="page"{% endif %}>
             {{ item.label }}
           </a>
         {%- endif %}
