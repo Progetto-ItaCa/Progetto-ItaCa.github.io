@@ -16,7 +16,7 @@ html, body { overflow-x: clip; }
 }
 
 .fest [hidden] { display: none; }
-.fest :where(h1, h2, h3, p) { margin: 0; }
+.fest :where(h2, h3, p) { margin: 0; }
 .fest summary:hover, .fest button:hover {
   color: var(--ink);
   text-decoration: underline;
@@ -37,7 +37,7 @@ html, body { overflow-x: clip; }
 .fest details[open] > summary::after { transform: translateY(.1em) rotate(225deg); }
 
 /* The year belongs to the heading. The pennants hang from the header rule. */
-.fest-intro { position: relative; padding-top: 1.55rem; margin-bottom: 1.15rem; }
+.fest-intro { position: relative; display: flow-root; margin-bottom: calc(var(--section-gap) / 2); }
 .fest-bunting {
   position: absolute;
   top: -.5px;
@@ -46,14 +46,10 @@ html, body { overflow-x: clip; }
   height: auto;
   pointer-events: none;
 }
-.fest h1, .fest-years summary {
-  font-size: clamp(1.7rem, 5vw, 2rem);
-  line-height: 1.2;
-}
 .fest-heading { display: flex; align-items: baseline; gap: .68rem; flex-wrap: wrap; }
 .fest h1 span, .fest-years summary { color: var(--clay); }
 .fest-years { position: relative; z-index: 3; }
-.fest-years summary { font-weight: bold; display: flex; align-items: center; gap: .3em; padding-right: .18em; }
+.fest-years summary { font: var(--title-font); display: flex; align-items: center; gap: .3em; padding-right: .18em; }
 .fest-years summary::after { width: .28em; height: .28em; border-width: 0 .075em .075em 0; }
 .fest-years nav {
   position: absolute;
@@ -68,7 +64,7 @@ html, body { overflow-x: clip; }
 .fest-years a { display: block; padding: .38rem .9rem; }
 .fest-years a[aria-current], .fest-years a:hover { color: var(--ink); background: #351e240c; }
 .fest-years a:focus-visible { outline-offset: -3px; }
-.fest-intro p { margin-top: .62rem; font-size: 1.02rem; line-height: 1.5; color: #432e2b; }
+.fest-intro p { color: #432e2b; }
 .fest-zoom {
   display: inline-block;
   margin-left: .65rem;
@@ -131,7 +127,7 @@ html, body { overflow-x: clip; }
 .fest-end span, .fest-back span { font-size: 1.1rem; }
 
 /* Sessions and talks */
-.fest-day { padding-top: 2rem; scroll-margin-top: 3rem; }
+.fest-day { padding-top: var(--section-gap); scroll-margin-top: 3rem; }
 /* Before the script runs, prefer a linked session over the build-time choice.
    This also keeps the month links usable when JavaScript is disabled. */
 @supports selector(:has(:target)) {
@@ -182,7 +178,7 @@ html, body { overflow-x: clip; }
 }
 .fest-credits {
   max-width: 65ch;
-  margin: 2rem auto 0;
+  margin: var(--section-gap) auto 0;
   text-align: center;
   font: 400 .9rem/1.6 var(--body);
   color: var(--muted);
@@ -269,10 +265,8 @@ html, body { overflow-x: clip; }
   .fest-long { display: none; }
   .fest-short { display: inline; }
   .fest-bar a { min-width: 1.6rem; justify-content: center; min-height: 2.8rem; }
-  .fest-intro { padding-top: 1.25rem; margin-bottom: .75rem; }
   .fest-bunting { width: clamp(5rem, 24vw, 7.5rem); right: 0; }
   .fest-heading { gap: .42rem; }
-  .fest-intro p { font-size: .965rem; }
   .fest-date, .fest-who { display: block; }
   .fest-date p { margin-top: .3rem; }
   .fest-talk, .fest-cancelled { margin-top: 1.3rem; }
@@ -284,9 +278,9 @@ html, body { overflow-x: clip; }
   .fest-tools { margin-top: .28rem; }
   .fest-material { gap: .85rem; }
   .fest-abstract + .fest-material { margin-left: 5.8rem; }
+  .fest-pdf + .fest-material { margin-left: 7.35rem; }
   .fest-material a, .fest-pdf, .fest-abstract summary { min-height: 2rem; font-size: .81rem; gap: .35rem; }
   .fest-body { margin-left: calc(-1 * var(--indent)); max-width: none; padding-left: .8rem; font-size: .965rem; }
-  .fest-day { padding-top: 1.45rem; }
   .fest-discussion { gap: .7rem; }
   .fest-discussion::before, .fest-discussion::after { width: 2.2rem; }
   .fest-when, .fest-when span { font-size: .83rem; }
@@ -302,10 +296,8 @@ html, body { overflow-x: clip; }
   .fest-time { display: block; margin-bottom: .1rem; }
   .fest-bar a { font-size: .8rem; }
   .fest-bar { gap: 1.2rem; }
-  .fest-intro p { margin-top: .55rem; }
   .fest-zoom { display: block; width: fit-content; margin: .25rem 0 0; }
-  .fest h1, .fest-years summary { font-size: clamp(1.26rem, 6.42vw, 1.7rem); }
-  .fest-bunting { width: 23vw; }
+  .fest-bunting { width: 21vw; }
   .fest-query input { font-size: 1rem; }
 }
 

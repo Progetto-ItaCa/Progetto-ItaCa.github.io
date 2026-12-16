@@ -2,14 +2,14 @@
 title: ItaCa Association 
 ---
 
-## Towards the Legal Constitution of ItaCa (the Italian Category Theory Association)
+# Towards the Legal Constitution of ItaCa (the Italian Category Theory Association)
 
 ItaCa was born out of the desire to create a shared space for those working in category theory and its applications to mathematics, logic, theoretical computer science, and other areas of contemporary research, both in Italy and abroad. Over recent years, ItaCa has promoted meetings, seminars, workshops, and opportunities for academic exchange, helping to make a rich community—often scattered across different disciplines, locations, and generations—more visible and cohesive.
 
 Today, we want to take a step further: to legally constitute ItaCa as a scientific association. This will allow us to provide continuity to the activities already underway, support new initiatives, and build a stable, transparent structure open to the participation of the community.
 
 
-### Why Establish an Association?
+## Why Establish an Association?
 
 The legal constitution of ItaCa is not a mere formality. It is a necessary step to provide the community with a stable tool capable of supporting scientific and educational activities over time. Becoming an official association will make it possible to:
 
@@ -22,7 +22,7 @@ The legal constitution of ItaCa is not a mere formality. It is a necessary step 
 
 In doing so, ItaCa can become not just an informal network of contacts, but a truly shared scientific infrastructure.
 
-### The Mission of ItaCa
+## The Mission of ItaCa
 
 ItaCa’s mission is to promote the development, dissemination, and recognition of category theory and its applications.
 

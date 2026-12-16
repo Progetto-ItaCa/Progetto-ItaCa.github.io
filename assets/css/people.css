@@ -5,25 +5,23 @@
   text-align: left;
 }
 
-.people h1, .people h2, .people p, .people ul { margin: 0; }
-.people h1, .people h2 { line-height: 1.25; text-wrap: balance; }
-.people h1 { font-size: clamp(1.6rem, 5vw, 2rem); }
-.people h2 { font-size: 1.18rem; padding-top: .25rem; }
+.people h2, .people p, .people ul { margin: 0; }
+.people h2 { font-size: 1.18rem; line-height: 1.25; text-wrap: balance; padding-top: .25rem; }
 .people ul { list-style: none; padding: 0; }
 .people :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .people-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 31%;
-  align-items: end;
   column-gap: 1rem;
   border-bottom: var(--thin-rule);
 }
 
-.people-intro > div { padding: 1.75rem 0 1.4rem; }
-.people-intro p { margin-top: .65rem; text-wrap: balance; }
-.people-intro a { display: inline-block; }
+.people-intro > div { padding-bottom: calc(var(--section-gap) / 2); }
+.people-intro p { text-wrap: balance; }
+.people-intro a { white-space: nowrap; }
 .people-intro > svg {
+  align-self: end;
   width: 100%;
   height: auto;
   /* The hull ends at y=84 in the 106-unit drawing. Only the oars dip below the rule. */
@@ -39,11 +37,12 @@
   grid-template-columns: 28% minmax(0, 1fr);
   grid-template-rows: auto 1fr;
   column-gap: 3.5%;
-  padding: 1.25rem 0;
+  padding-block: calc(var(--section-gap) / 2);
   scroll-margin-top: 1rem;
 }
 
-.people section:first-of-type { padding-top: 1.85rem; }
+/* Leave room for the oars below the first divider. */
+.people section:first-of-type { padding-top: var(--section-gap); }
 .people section + section { border-top: var(--thin-rule); }
 .people-current {
   grid-area: 1 / 2 / span 2;
@@ -105,9 +104,8 @@
 .people details span { font: 400 .92em/1.5 "Open Sans", sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 @media (max-width: 48rem) {
-  .people section { display: block; padding-block: 1.1rem; }
+  .people section { display: block; }
   .people h2 { padding: 0; margin-bottom: .6rem; }
-  .people-intro > div { padding-block: 1.35rem; }
   .people-current li a { padding-block: .35rem; }
   .people summary { min-height: 2.25rem; }
 }
