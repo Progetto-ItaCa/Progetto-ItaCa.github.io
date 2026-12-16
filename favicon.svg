@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="128 96 1040 1040">
-  <style>
-    @media (prefers-color-scheme: dark) {
-      #sail { fill: #E5754D; }
-    }
-  </style>
-  <rect x="128" y="96" width="1040" height="1040" fill="#FCE8AD"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="48 56 1168 1168">
+  <rect x="48" y="56" width="1168" height="1168" rx="232" fill="#FCE8AD"/>
   <path id="yo" fill="#271E13" fill-rule="evenodd" d="
     M 416,226
     C 467,199 542,208 586,248
