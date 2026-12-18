@@ -12,7 +12,7 @@
     affiliation: Unaffiliated
   title: Enhanced modules and the sizes of a Yoneda structure
   abs: final-abstracts/bakovic.pdf
-  slot: '21'
+  slot: '20'
 
 - author:
     name: Matteo
@@ -37,14 +37,6 @@
   title: 2-categorical algebra in 2-categories of lattices
   abs: final-abstracts/caviglia.pdf
   slot: '4'
-
-- author:
-    name: Eleftherios
-    surname: Chatzitheodoridis
-    affiliation: Virginia Commonwealth University
-  title: Trees associated with unitary partition complexes
-  abs: final-abstracts/chatzitheodoridis.pdf
-  slot: '18'
 
 - author:
     name: Cipriano Junior
@@ -108,7 +100,7 @@
     affiliation: Université d'Artois
   title: Double-categorical frameworks for K-theory
   abs: final-abstracts/ng.pdf
-  slot: '20'
+  slot: '19'
 
 - author:
     name: Alberto
@@ -141,7 +133,7 @@
     affiliation: Università degli Studi di Padova
   title: On the equivalence between categorical structures and dependent type theories
   abs: final-abstracts/sabelli.pdf
-  slot: '19'
+  slot: '18'
 
 - author:
     name: Chiara
