@@ -1,5 +1,9 @@
 - day: Monday 21 December
   slots:
+  - type: break
+    label: Opening
+    start: '08:30'
+    end: '09:00'
   - type: talk
     id: '1'
     start: '09:00'
