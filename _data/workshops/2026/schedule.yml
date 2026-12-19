@@ -1,7 +1,7 @@
 - day: Monday 21 December
   slots:
   - type: break
-    label: Opening
+    label: Registration and opening
     start: '08:30'
     end: '09:00'
   - type: talk
