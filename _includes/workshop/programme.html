@@ -22,6 +22,9 @@
                 <span class="programme-speaker">
                   {% if talk.abs %}<a href="{{ edition.path | append: 'assets/abstracts/' | append: talk.abs | relative_url }}" target="_blank" rel="noopener" title="{{ talk.title | escape }}">{% endif %}{{ talk.author.name | escape }} {{ talk.author.surname | escape }}{% if talk.abs %}<span class="sr-only">, abstract in new tab</span></a>{% endif %}
                   {% if talk.kind == 'guest' %}<span class="guest-label">Guest talk</span>{% endif %}
+                  {%- if talk.speaker_note %}
+                    <small class="speaker-note">{{ talk.speaker_note | escape }}</small>
+                  {%- endif %}
                 </span>
               {% else %}
                 {{ slot.label | default: 'To be announced' | escape }}

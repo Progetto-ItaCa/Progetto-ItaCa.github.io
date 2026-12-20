@@ -145,6 +145,13 @@ body.workshop {
   font: 600 1.02rem/1.4 var(--itaca-heading);
   margin: 0;
 }
+.speaker-note {
+  display: inline-block;
+  margin-inline-start: .25rem;
+  color: var(--itaca-text);
+  font: italic .9rem/1.4 var(--itaca-body);
+  text-wrap: pretty;
+}
 .programme-break .programme-details { font-style: italic; }
 .guest-label {
   display: inline-block;
@@ -241,7 +248,7 @@ body.workshop {
   .workshop .programme-time { font-size: .88rem; }
   .workshop .programme-details { padding-left: .7rem; }
   .workshop .programme-speaker { font-size: .94rem; }
-  .workshop .guest-label { display: block; margin-left: 0; }
+  .workshop .guest-label, .workshop .speaker-note { display: block; margin-left: 0; }
   .workshop .other-editions { column-gap: .82rem; }
   .other-editions a:first-child { flex-basis: 100%; }
   .edition-list li { align-items: start; flex-direction: column; }

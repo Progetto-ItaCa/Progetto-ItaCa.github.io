@@ -6,6 +6,9 @@
       <h2 class="speaker-name">
         {{ talk.author.name | escape }} {{ talk.author.surname | escape }}
         {% if talk.kind == 'guest' %}<span class="guest-label">Guest talk</span>{% endif %}
+        {%- if talk.speaker_note %}
+          <small class="speaker-note">{{ talk.speaker_note | escape }}</small>
+        {%- endif %}
       </h2>
       {% if talk.author.affiliation %}<span class="affiliation">{{ talk.author.affiliation | escape }}</span>{% endif %}
       <div class="speaker-talk-title">
