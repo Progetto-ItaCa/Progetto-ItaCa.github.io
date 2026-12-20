@@ -7,14 +7,6 @@
   slot: '1'
 
 - author:
-    name: Igor
-    surname: Baković
-    affiliation: Unaffiliated
-  title: Enhanced modules and the sizes of a Yoneda structure
-  abs: final-abstracts/bakovic.pdf
-  slot: '20'
-
-- author:
     name: Filippo
     surname: Bonchi
     affiliation: Università degli Studi di Pisa
