@@ -15,6 +15,14 @@
   slot: '20'
 
 - author:
+    name: Filippo
+    surname: Bonchi
+    affiliation: Università degli Studi di Pisa
+  title: A doctrine for Bayesian update
+  abs: final-abstracts/bonchi.pdf
+  slot: '13'
+
+- author:
     name: Matteo
     surname: Capucci
     affiliation: University of Strathclyde, Independent researcher
@@ -37,14 +45,6 @@
   title: 2-categorical algebra in 2-categories of lattices
   abs: final-abstracts/caviglia.pdf
   slot: '4'
-
-- author:
-    name: Cipriano Junior
-    surname: Cioffo
-    affiliation: Università degli Studi di Pisa
-  title: A doctrine for Bayesian update
-  abs: final-abstracts/cioffo.pdf
-  slot: '13'
 
 - author:
     name: Matthew
