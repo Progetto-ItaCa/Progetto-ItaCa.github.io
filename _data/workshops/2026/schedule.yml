@@ -89,20 +89,20 @@
   - type: break
     label: Coffee break
     start: '10:40'
-    end: '11:10'
+    end: '11:20'
   - type: talk
     id: '16'
-    start: '11:10'
-    end: '11:35'
+    start: '11:20'
+    end: '11:45'
   - type: talk
     id: '17'
-    start: '11:35'
-    end: '12:00'
+    start: '11:45'
+    end: '12:10'
   - type: talk
     id: '18'
-    start: '12:00'
-    end: '12:25'
+    start: '12:10'
+    end: '12:35'
   - type: talk
     id: '19'
-    start: '12:25'
-    end: '12:50'
+    start: '12:35'
+    end: '13:00'
