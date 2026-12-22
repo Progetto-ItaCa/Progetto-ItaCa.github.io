@@ -20,7 +20,7 @@
 .people-intro > div { padding-bottom: calc(var(--section-gap) / 2); }
 .people-intro p { text-wrap: balance; }
 .people-intro a { white-space: nowrap; }
-.people-intro > svg {
+.people-intro > :is(svg, .art-replay) {
   align-self: end;
   width: 100%;
   height: auto;
@@ -104,5 +104,5 @@
 @media (max-width: 34rem) {
   .people-intro, .people-current { grid-template-columns: minmax(0, 1fr); }
   .people-intro > div { padding-bottom: 0; }
-  .people-intro > svg { width: min(60%, 13rem); justify-self: center; }
+  .people-intro > :is(svg, .art-replay) { width: min(60%, 13rem); justify-self: center; }
 }

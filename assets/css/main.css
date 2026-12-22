@@ -142,6 +142,7 @@ body {
 }
 
 a:focus-visible,
+.art-replay:focus-visible,
 .nav-label:focus,
 .hamburger-btn:focus-visible {
 	outline: 2px solid var(--itaca-ink);
@@ -231,6 +232,23 @@ main > h2 {
 	font-size: .86rem;
 	line-height: 1.5;
 	text-wrap: balance;
+}
+
+/* Touch replay uses a native button in the illustration's grid cell. */
+.art-replay {
+	appearance: none;
+	display: block;
+	overflow: visible;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+
+.art-replay > svg {
+	display: block;
+	width: 100%;
+	height: auto;
 }
 
 h1, h2 {

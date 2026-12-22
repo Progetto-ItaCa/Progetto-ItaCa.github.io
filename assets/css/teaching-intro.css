@@ -84,7 +84,7 @@
   pointer-events: none;
 }
 
-.teaching-intro > a:is(:hover, :focus-visible) {
+.teaching-intro > a:is(:active, :focus-visible) {
   color: #70331f;
 }
 
@@ -103,10 +103,16 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .teaching-intro > a svg {
+    --art-tilt: translateY(-2px) rotate(-4deg);
     transition: transform .18s ease, color .18s ease;
   }
 
-  .teaching-intro > a:is(:hover, :focus-visible) svg {
-    transform: translateY(-2px) rotate(-4deg);
+  .teaching-intro > a:focus-visible svg {
+    transform: var(--art-tilt);
   }
+}
+
+@media (hover: hover) {
+  .teaching-intro > a:hover { color: #70331f; }
+  .teaching-intro > a:hover svg { transform: var(--art-tilt, none); }
 }

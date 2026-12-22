@@ -25,6 +25,9 @@
   <style>{% include elephant.css %}</style>
   {% endif -%}
   <script defer src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
+  {% if styles contains 'people' or styles contains 'teaching-intro' -%}
+  <script defer src="{{ '/assets/js/illustrations.js' | relative_url }}"></script>
+  {% endif -%}
 
   {% if page.math or content contains '\(' or content contains '\[' -%}
   {% assign katex = "https://cdn.jsdelivr.net/npm/katex@0.19.0/dist" -%}
