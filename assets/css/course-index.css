@@ -75,7 +75,7 @@
   white-space: nowrap;
 }
 .course-number, .course-duration { color: #654538; font-size: .88rem; }
-.course-title { font-weight: 600; overflow-wrap: anywhere; }
+.course-title { font-weight: var(--itaca-medium); overflow-wrap: anywhere; }
 .course-lesson details { margin-left: var(--number); }
 .course-lesson summary {
   cursor: pointer;

@@ -103,7 +103,7 @@ html, body { overflow-x: clip; }
   color: var(--clay);
   font: 400 .88rem/1.3 var(--head);
 }
-.fest-bar nav a { position: relative; font-weight: 600; }
+.fest-bar nav a { position: relative; font-weight: var(--itaca-medium); }
 .fest-bar a[aria-current] { color: var(--ink); }
 .fest-bar a[aria-current]::after {
   content: "";
@@ -156,7 +156,7 @@ html, body { overflow-x: clip; }
 }
 .fest-text { overflow-wrap: anywhere; min-width: 0; }
 .fest-who { gap: .15rem .62rem; }
-.fest-speaker { font: 600 1.08rem/1.45 var(--head); }
+.fest-speaker { font: var(--itaca-medium) 1.08rem/1.45 var(--head); }
 .fest-who a { color: inherit; }
 .fest-affiliation { font: 400 .905rem/1.4 var(--body); color: var(--muted); }
 .fest-affiliation::before { content: "·"; margin-right: .62rem; color: var(--clay); }

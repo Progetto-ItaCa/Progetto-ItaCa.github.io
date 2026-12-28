@@ -45,7 +45,7 @@
 
 .mentor-list h2 {
   margin: 0;
-  font: 600 1.08rem/1.45 var(--itaca-heading);
+  font: var(--itaca-medium) 1.08rem/1.45 var(--itaca-heading);
 }
 
 .mentor-list h2 a {

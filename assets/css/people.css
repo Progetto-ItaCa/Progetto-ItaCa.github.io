@@ -57,7 +57,7 @@
   align-items: baseline;
   gap: .55rem;
   font-family: Montserrat, sans-serif;
-  font-weight: 600;
+  font-weight: var(--itaca-medium);
 }
 .people-current li { font-size: 1.05rem; line-height: 1.5; }
 .people-current li a { padding-block: .18rem; }

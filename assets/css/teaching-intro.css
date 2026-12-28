@@ -20,7 +20,7 @@
   grid-area: 1 / 2;
   display: flex;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--itaca-strong);
   letter-spacing: .06em;
 }
 

@@ -35,7 +35,7 @@ body.workshop {
   justify-content: flex-start;
 }
 .workshop-home, .workshop .nav-link {
-  font: 600 1.12rem/1.2 var(--itaca-heading);
+  font: var(--itaca-strong) 1.12rem/1.2 var(--itaca-heading);
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -43,7 +43,7 @@ body.workshop {
 .workshop .workshop-subtitle {
   margin: -.68rem 0 1.3rem;
   color: var(--itaca-link);
-  font: 700 1.1rem/1.45 var(--itaca-heading);
+  font: var(--itaca-strong) 1.1rem/1.45 var(--itaca-heading);
 }
 .workshop .workshop-note {
   font-size: .94rem;
@@ -70,7 +70,6 @@ body.workshop {
 }
 .workshop tr:not(:last-child) { border-bottom: var(--thin-rule); }
 .workshop .important-dates td { text-align: right; }
-.workshop .important-dates th { font-weight: 600; }
 .workshop .important-dates :is(th,td) { padding-inline: 0; }
 .venue-grid, .committee-grid, .participant-grid {
   display: grid;
@@ -101,7 +100,7 @@ body.workshop {
 .committee-name, .participant-name {
   display: block;
   line-height: 1.4;
-  font-weight: 600;
+  font-weight: var(--itaca-medium);
   color: var(--itaca-ink);
   font-size: 1rem;
 }
@@ -142,7 +141,7 @@ body.workshop {
 }
 .workshop .programme-details { padding-left: 1.7rem; }
 .programme-speaker, .workshop .speaker-name {
-  font: 600 1.02rem/1.4 var(--itaca-heading);
+  font: var(--itaca-medium) 1.02rem/1.4 var(--itaca-heading);
   margin: 0;
 }
 .speaker-note {
@@ -158,7 +157,7 @@ body.workshop {
   margin-left: .55rem;
   color: var(--itaca-link);
   font-size: .78rem;
-  font-weight: 600;
+  font-weight: var(--itaca-medium);
   letter-spacing: .03em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -211,7 +210,7 @@ body.workshop {
   flex-wrap: wrap;
 }
 .edition-list li:last-child { border-bottom: var(--thin-rule); }
-.edition-list h2 { font: 600 1.35rem/1.4 var(--itaca-heading); margin: 0; }
+.edition-list h2 { font: var(--itaca-medium) 1.35rem/1.4 var(--itaca-heading); margin: 0; }
 .edition-list span { font-size: .94rem; }
 .edition-links { display: flex; gap: 1.2rem; font-size: .96rem; }
 
