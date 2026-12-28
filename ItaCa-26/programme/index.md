@@ -3,5 +3,5 @@ layout: workshop
 edition: '2026'
 section: programme
 title: Programme
-note: The organisers provide coffee breaks. Lunch is at participants’ own expense.
+note: The organisers provided coffee breaks. Lunch was at participants’ own expense.
 ---

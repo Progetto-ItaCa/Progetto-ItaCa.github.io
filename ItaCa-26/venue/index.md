@@ -13,7 +13,7 @@ map_url: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2879.668308527235
 ---
 ## Social dinner
 
-The social dinner will take place at [Trattoria Baldini](https://maps.app.goo.gl/XGwPFq5TvBCrwX7AA). The price is **€55 per person**.
+The social dinner took place at [Trattoria Baldini](https://maps.app.goo.gl/XGwPFq5TvBCrwX7AA). It cost **€55 per person**.
 
 ### Menu
 
@@ -22,7 +22,7 @@ The social dinner will take place at [Trattoria Baldini](https://maps.app.goo.gl
 - *Bocconcini di vitella con patate in umido* – Stewed veal with potatoes
 - *Torta della nonna* – Traditional Italian custard tart with pine nuts
 
-Water, house Chianti and coffee are included. Vegetarian, vegan and other alternatives will be provided to accommodate individual dietary requirements.
+Water, house Chianti and coffee were included. Vegetarian, vegan and other alternatives were available to accommodate individual dietary requirements.
 
 ## How to get to Florence
 

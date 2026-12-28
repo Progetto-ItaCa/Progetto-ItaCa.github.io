@@ -10,7 +10,7 @@
 
 {% include workshop/committees.html %}
 
-{% if page.contact %}
+{% if page.contact and archived == false %}
   <h2 id="contacts">Contacts</h2>
   <p>{{ page.contact | escape }}</p>
 {% endif %}
