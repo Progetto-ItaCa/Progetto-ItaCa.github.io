@@ -1,5 +1,6 @@
 ---
-title: ItaCa
+title: ItaCa · The Italian community of category theorists
+description: Find our annual workshop, watch ItaCa Fest seminars, or study category theory in Italian with 26 free lectures and a book in progress.
 elephant: true
 ---
 
